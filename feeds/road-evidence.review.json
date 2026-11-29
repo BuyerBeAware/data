@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T19:00:26.677990+00:00",
+  "generatedAt": "2026-11-29T19:27:25.389883+00:00",
   "records": [
     {
       "recordID": "fdot-446808-2",
       "title": "Blanding Boulevard (State Road 21) Intersection Improvements from South of Wells Road to the Ortega River",
       "counties": "Clay, Duval",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5580",
-      "sourceCheckedAt": "2026-11-28T19:00:22.595488+00:00",
-      "sourceSHA256": "6988b473f89955c590bbc55e2fa86c8fa4749d3bd7b5c2728b48c110c95315d8",
+      "sourceCheckedAt": "2026-11-29T19:27:21.258703+00:00",
+      "sourceSHA256": "ba60f0cc26db86ceb14204eb1cd4ae04d9293dd87771fdf110936f63669c8fa9",
       "sourceProjectNumber": "446808-2",
       "financialProjectIDs": [
         "446808-2"
@@ -27,8 +27,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5580",
           "isActualActivityVerified": false,
           "sourceField": "Project Start",
-          "sourceCheckedAt": "2026-11-28T19:00:22.595488+00:00",
-          "sourceSHA256": "6988b473f89955c590bbc55e2fa86c8fa4749d3bd7b5c2728b48c110c95315d8"
+          "sourceCheckedAt": "2026-11-29T19:27:21.258703+00:00",
+          "sourceSHA256": "ba60f0cc26db86ceb14204eb1cd4ae04d9293dd87771fdf110936f63669c8fa9"
         },
         {
           "event": "project_expected_completion",
@@ -42,8 +42,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5580",
           "isActualActivityVerified": false,
           "sourceField": "Expected Completion",
-          "sourceCheckedAt": "2026-11-28T19:00:22.595488+00:00",
-          "sourceSHA256": "6988b473f89955c590bbc55e2fa86c8fa4749d3bd7b5c2728b48c110c95315d8"
+          "sourceCheckedAt": "2026-11-29T19:27:21.258703+00:00",
+          "sourceSHA256": "ba60f0cc26db86ceb14204eb1cd4ae04d9293dd87771fdf110936f63669c8fa9"
         }
       ],
       "sourceSchedule": {
@@ -66,8 +66,8 @@
       "title": "First Coast Expressway \u2013 East of CR 2209 to East of CR 16A",
       "counties": "St. Johns",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5605",
-      "sourceCheckedAt": "2026-11-28T19:00:22.576850+00:00",
-      "sourceSHA256": "9b9935dee4c32572bc5b76a98c044225bde66481ce347c0e8c025a652398e233",
+      "sourceCheckedAt": "2026-11-29T19:27:21.239612+00:00",
+      "sourceSHA256": "f6b870f3398b6b6ca3f1a50eb9873213cd83fed133c13c291147b85b3c60f074",
       "sourceProjectNumber": "422938-8",
       "financialProjectIDs": [
         "422938-8"
@@ -86,8 +86,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5605",
           "isActualActivityVerified": false,
           "sourceField": "Project Start",
-          "sourceCheckedAt": "2026-11-28T19:00:22.576850+00:00",
-          "sourceSHA256": "9b9935dee4c32572bc5b76a98c044225bde66481ce347c0e8c025a652398e233"
+          "sourceCheckedAt": "2026-11-29T19:27:21.239612+00:00",
+          "sourceSHA256": "f6b870f3398b6b6ca3f1a50eb9873213cd83fed133c13c291147b85b3c60f074"
         },
         {
           "event": "project_expected_completion",
@@ -101,8 +101,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5605",
           "isActualActivityVerified": false,
           "sourceField": "Expected Completion",
-          "sourceCheckedAt": "2026-11-28T19:00:22.576850+00:00",
-          "sourceSHA256": "9b9935dee4c32572bc5b76a98c044225bde66481ce347c0e8c025a652398e233"
+          "sourceCheckedAt": "2026-11-29T19:27:21.239612+00:00",
+          "sourceSHA256": "f6b870f3398b6b6ca3f1a50eb9873213cd83fed133c13c291147b85b3c60f074"
         }
       ],
       "sourceSchedule": {
@@ -140,8 +140,8 @@
       "title": "First Coast Expressway \u2013 I-95 to East of CR 2209",
       "counties": "St. Johns",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5639",
-      "sourceCheckedAt": "2026-11-28T19:00:22.550999+00:00",
-      "sourceSHA256": "a56d3464cdf60d5529e2e37b13c2e363c71f81f2b722cef903b802e46ccbe58d",
+      "sourceCheckedAt": "2026-11-29T19:27:21.278827+00:00",
+      "sourceSHA256": "a1d5c54b0bb2aa488443a5c968b54627b680311b210f7411bd0abc5728433f7d",
       "sourceProjectNumber": "4530701",
       "financialProjectIDs": [
         "453070-1"
@@ -160,8 +160,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5639",
           "isActualActivityVerified": false,
           "sourceField": "Project Start",
-          "sourceCheckedAt": "2026-11-28T19:00:22.550999+00:00",
-          "sourceSHA256": "a56d3464cdf60d5529e2e37b13c2e363c71f81f2b722cef903b802e46ccbe58d"
+          "sourceCheckedAt": "2026-11-29T19:27:21.278827+00:00",
+          "sourceSHA256": "a1d5c54b0bb2aa488443a5c968b54627b680311b210f7411bd0abc5728433f7d"
         },
         {
           "event": "project_expected_completion",
@@ -176,8 +176,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5639",
           "isActualActivityVerified": false,
           "sourceField": "Expected Completion",
-          "sourceCheckedAt": "2026-11-28T19:00:22.550999+00:00",
-          "sourceSHA256": "a56d3464cdf60d5529e2e37b13c2e363c71f81f2b722cef903b802e46ccbe58d"
+          "sourceCheckedAt": "2026-11-29T19:27:21.278827+00:00",
+          "sourceSHA256": "a1d5c54b0bb2aa488443a5c968b54627b680311b210f7411bd0abc5728433f7d"
         }
       ],
       "sourceSchedule": {
@@ -217,8 +217,8 @@
       "title": "First Coast Expressway \u2013 New St. Johns River Bridge",
       "counties": "Clay, St. Johns",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5136",
-      "sourceCheckedAt": "2026-11-28T19:00:22.587551+00:00",
-      "sourceSHA256": "e2376c712466653752a6a9a5c45ec194fc2e7a4a04a7288bbb4e8e9f3d0cb7aa",
+      "sourceCheckedAt": "2026-11-29T19:27:21.302953+00:00",
+      "sourceSHA256": "a0f7b22c8c1661ca5a103f2df5a43b226f11b9fddaf29e0716f26e01d89c603d",
       "sourceProjectNumber": "422938-7",
       "financialProjectIDs": [
         "422938-7"
@@ -237,8 +237,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5136",
           "isActualActivityVerified": false,
           "sourceField": "Project Start",
-          "sourceCheckedAt": "2026-11-28T19:00:22.587551+00:00",
-          "sourceSHA256": "e2376c712466653752a6a9a5c45ec194fc2e7a4a04a7288bbb4e8e9f3d0cb7aa"
+          "sourceCheckedAt": "2026-11-29T19:27:21.302953+00:00",
+          "sourceSHA256": "a0f7b22c8c1661ca5a103f2df5a43b226f11b9fddaf29e0716f26e01d89c603d"
         },
         {
           "event": "project_expected_completion",
@@ -252,8 +252,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5136",
           "isActualActivityVerified": false,
           "sourceField": "Expected Completion",
-          "sourceCheckedAt": "2026-11-28T19:00:22.587551+00:00",
-          "sourceSHA256": "e2376c712466653752a6a9a5c45ec194fc2e7a4a04a7288bbb4e8e9f3d0cb7aa"
+          "sourceCheckedAt": "2026-11-29T19:27:21.302953+00:00",
+          "sourceSHA256": "a0f7b22c8c1661ca5a103f2df5a43b226f11b9fddaf29e0716f26e01d89c603d"
         }
       ],
       "sourceSchedule": {
@@ -291,8 +291,8 @@
       "title": "I-295 at U.S. 17 Interchange Improvements",
       "counties": "Clay, Duval",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5064",
-      "sourceCheckedAt": "2026-11-28T19:00:22.787201+00:00",
-      "sourceSHA256": "a293fcabb4ed9978ba925262777f91c9fc897ea4dd8f3a8cadfe5d1321f12636",
+      "sourceCheckedAt": "2026-11-29T19:27:21.550050+00:00",
+      "sourceSHA256": "75c5108befc93596b9b7cadd05ff6fed9cb884b5ab0423becbd09dc874e2309a",
       "sourceProjectNumber": "4355751",
       "financialProjectIDs": [
         "435575-1"
@@ -311,8 +311,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5064",
           "isActualActivityVerified": false,
           "sourceField": "Project Start",
-          "sourceCheckedAt": "2026-11-28T19:00:22.787201+00:00",
-          "sourceSHA256": "a293fcabb4ed9978ba925262777f91c9fc897ea4dd8f3a8cadfe5d1321f12636"
+          "sourceCheckedAt": "2026-11-29T19:27:21.550050+00:00",
+          "sourceSHA256": "75c5108befc93596b9b7cadd05ff6fed9cb884b5ab0423becbd09dc874e2309a"
         },
         {
           "event": "project_expected_completion",
@@ -326,8 +326,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5064",
           "isActualActivityVerified": false,
           "sourceField": "Expected Completion",
-          "sourceCheckedAt": "2026-11-28T19:00:22.787201+00:00",
-          "sourceSHA256": "a293fcabb4ed9978ba925262777f91c9fc897ea4dd8f3a8cadfe5d1321f12636"
+          "sourceCheckedAt": "2026-11-29T19:27:21.550050+00:00",
+          "sourceSHA256": "75c5108befc93596b9b7cadd05ff6fed9cb884b5ab0423becbd09dc874e2309a"
         }
       ],
       "sourceSchedule": {
@@ -350,8 +350,8 @@
       "title": "King Street Bridge over San Sebastian River Rehabilitation",
       "counties": "St. Johns",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5461",
-      "sourceCheckedAt": "2026-11-28T19:00:22.820503+00:00",
-      "sourceSHA256": "d1fffe111e822184a62b4187d747864c18a9a216b8171f4f7125635d94a091d9",
+      "sourceCheckedAt": "2026-11-29T19:27:21.537292+00:00",
+      "sourceSHA256": "d2e36efd67bd7d18ae30c0643662c5d311ed62a4ff1981b601c7b9877c8acbc9",
       "sourceProjectNumber": "437428-1",
       "financialProjectIDs": [
         "437428-1"
@@ -370,8 +370,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5461",
           "isActualActivityVerified": false,
           "sourceField": "Project Start",
-          "sourceCheckedAt": "2026-11-28T19:00:22.820503+00:00",
-          "sourceSHA256": "d1fffe111e822184a62b4187d747864c18a9a216b8171f4f7125635d94a091d9"
+          "sourceCheckedAt": "2026-11-29T19:27:21.537292+00:00",
+          "sourceSHA256": "d2e36efd67bd7d18ae30c0643662c5d311ed62a4ff1981b601c7b9877c8acbc9"
         },
         {
           "event": "project_expected_completion",
@@ -385,8 +385,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5461",
           "isActualActivityVerified": false,
           "sourceField": "Expected Completion",
-          "sourceCheckedAt": "2026-11-28T19:00:22.820503+00:00",
-          "sourceSHA256": "d1fffe111e822184a62b4187d747864c18a9a216b8171f4f7125635d94a091d9"
+          "sourceCheckedAt": "2026-11-29T19:27:21.537292+00:00",
+          "sourceSHA256": "d2e36efd67bd7d18ae30c0643662c5d311ed62a4ff1981b601c7b9877c8acbc9"
         }
       ],
       "sourceSchedule": {
@@ -409,8 +409,8 @@
       "title": "Park Avenue (U.S. 17) from Doctors Inlet to Wells Road resurfacing",
       "counties": "Clay",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=6101",
-      "sourceCheckedAt": "2026-11-28T19:00:22.835896+00:00",
-      "sourceSHA256": "3bddaf18a01109f61d8756315e69e3966f0359f05309fd07cf50ffb7ed2138ae",
+      "sourceCheckedAt": "2026-11-29T19:27:21.494639+00:00",
+      "sourceSHA256": "1bfe83dcaa5b0e5781ba09afbf68d71a1cdd1997e40de3c7f60f47bc88acd9c0",
       "sourceProjectNumber": "208228-3",
       "financialProjectIDs": [
         "208228-3"
@@ -429,8 +429,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=6101",
           "isActualActivityVerified": false,
           "sourceField": "Project Start",
-          "sourceCheckedAt": "2026-11-28T19:00:22.835896+00:00",
-          "sourceSHA256": "3bddaf18a01109f61d8756315e69e3966f0359f05309fd07cf50ffb7ed2138ae"
+          "sourceCheckedAt": "2026-11-29T19:27:21.494639+00:00",
+          "sourceSHA256": "1bfe83dcaa5b0e5781ba09afbf68d71a1cdd1997e40de3c7f60f47bc88acd9c0"
         },
         {
           "event": "project_expected_completion",
@@ -444,8 +444,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=6101",
           "isActualActivityVerified": false,
           "sourceField": "Expected Completion",
-          "sourceCheckedAt": "2026-11-28T19:00:22.835896+00:00",
-          "sourceSHA256": "3bddaf18a01109f61d8756315e69e3966f0359f05309fd07cf50ffb7ed2138ae"
+          "sourceCheckedAt": "2026-11-29T19:27:21.494639+00:00",
+          "sourceSHA256": "1bfe83dcaa5b0e5781ba09afbf68d71a1cdd1997e40de3c7f60f47bc88acd9c0"
         }
       ],
       "sourceSchedule": {
@@ -468,8 +468,8 @@
       "title": "State Road 16 from State Road 21 to U.S. 17 resurfacing",
       "counties": "Clay",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5883",
-      "sourceCheckedAt": "2026-11-28T19:00:22.812605+00:00",
-      "sourceSHA256": "1948b1afa11a908669aabe61e192728d969773f6e19027177d87471d9ec982ac",
+      "sourceCheckedAt": "2026-11-29T19:27:21.547377+00:00",
+      "sourceSHA256": "90f470af0908f71670e8b63b1460045cd610120265ee63350ac9167d24fc1c7d",
       "sourceProjectNumber": "208200-5",
       "financialProjectIDs": [
         "208200-5"
@@ -488,8 +488,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5883",
           "isActualActivityVerified": false,
           "sourceField": "Project Start",
-          "sourceCheckedAt": "2026-11-28T19:00:22.812605+00:00",
-          "sourceSHA256": "1948b1afa11a908669aabe61e192728d969773f6e19027177d87471d9ec982ac"
+          "sourceCheckedAt": "2026-11-29T19:27:21.547377+00:00",
+          "sourceSHA256": "90f470af0908f71670e8b63b1460045cd610120265ee63350ac9167d24fc1c7d"
         },
         {
           "event": "project_expected_completion",
@@ -503,8 +503,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5883",
           "isActualActivityVerified": false,
           "sourceField": "Expected Completion",
-          "sourceCheckedAt": "2026-11-28T19:00:22.812605+00:00",
-          "sourceSHA256": "1948b1afa11a908669aabe61e192728d969773f6e19027177d87471d9ec982ac"
+          "sourceCheckedAt": "2026-11-29T19:27:21.547377+00:00",
+          "sourceSHA256": "90f470af0908f71670e8b63b1460045cd610120265ee63350ac9167d24fc1c7d"
         }
       ],
       "sourceSchedule": {
@@ -527,8 +527,8 @@
       "title": "State Road A1A from Bridge of Lions to Charlotte Street Seawall Replacement",
       "counties": "St. Johns",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5612",
-      "sourceCheckedAt": "2026-11-28T19:00:23.038851+00:00",
-      "sourceSHA256": "d002b78ab80d3dcf7db9230780c0edf854e792c155b5f9a717e1c1627ebd0452",
+      "sourceCheckedAt": "2026-11-29T19:27:21.780273+00:00",
+      "sourceSHA256": "79fe9b85a4b1d98f5f5f73316c78c7c65cea2aea060fa3efa6d95ca1e5c0bd76",
       "sourceProjectNumber": "428271-2",
       "financialProjectIDs": [
         "428271-2"
@@ -547,8 +547,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5612",
           "isActualActivityVerified": false,
           "sourceField": "Project Start",
-          "sourceCheckedAt": "2026-11-28T19:00:23.038851+00:00",
-          "sourceSHA256": "d002b78ab80d3dcf7db9230780c0edf854e792c155b5f9a717e1c1627ebd0452"
+          "sourceCheckedAt": "2026-11-29T19:27:21.780273+00:00",
+          "sourceSHA256": "79fe9b85a4b1d98f5f5f73316c78c7c65cea2aea060fa3efa6d95ca1e5c0bd76"
         },
         {
           "event": "project_expected_completion",
@@ -562,8 +562,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5612",
           "isActualActivityVerified": false,
           "sourceField": "Expected Completion",
-          "sourceCheckedAt": "2026-11-28T19:00:23.038851+00:00",
-          "sourceSHA256": "d002b78ab80d3dcf7db9230780c0edf854e792c155b5f9a717e1c1627ebd0452"
+          "sourceCheckedAt": "2026-11-29T19:27:21.780273+00:00",
+          "sourceSHA256": "79fe9b85a4b1d98f5f5f73316c78c7c65cea2aea060fa3efa6d95ca1e5c0bd76"
         }
       ],
       "sourceSchedule": {
@@ -586,8 +586,8 @@
       "title": "State Road A1A Pedestrian Safety Improvements",
       "counties": "St. Johns",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5621",
-      "sourceCheckedAt": "2026-11-28T19:00:23.132084+00:00",
-      "sourceSHA256": "0fc298d7852eec934449dd4c4de74b39338e57b8e24a9e20a27539ca69bb313c",
+      "sourceCheckedAt": "2026-11-29T19:27:21.830047+00:00",
+      "sourceSHA256": "eedb9b700e2b2b1a846cd93d0f00db4ab5cd273a8fdc48d760b29cf2761d5827",
       "sourceProjectNumber": "409311-6-52-01",
       "financialProjectIDs": [
         "409311-6-52-01"
@@ -606,8 +606,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5621",
           "isActualActivityVerified": false,
           "sourceField": "Project Start",
-          "sourceCheckedAt": "2026-11-28T19:00:23.132084+00:00",
-          "sourceSHA256": "0fc298d7852eec934449dd4c4de74b39338e57b8e24a9e20a27539ca69bb313c"
+          "sourceCheckedAt": "2026-11-29T19:27:21.830047+00:00",
+          "sourceSHA256": "eedb9b700e2b2b1a846cd93d0f00db4ab5cd273a8fdc48d760b29cf2761d5827"
         },
         {
           "event": "project_expected_completion",
@@ -621,8 +621,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5621",
           "isActualActivityVerified": false,
           "sourceField": "Expected Completion",
-          "sourceCheckedAt": "2026-11-28T19:00:23.132084+00:00",
-          "sourceSHA256": "0fc298d7852eec934449dd4c4de74b39338e57b8e24a9e20a27539ca69bb313c"
+          "sourceCheckedAt": "2026-11-29T19:27:21.830047+00:00",
+          "sourceSHA256": "eedb9b700e2b2b1a846cd93d0f00db4ab5cd273a8fdc48d760b29cf2761d5827"
         }
       ],
       "sourceSchedule": {
@@ -645,8 +645,8 @@
       "title": "U.S. 17 (State Road 15) from Oak Street to Black Creek Roadway Improvements",
       "counties": "Clay",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5591",
-      "sourceCheckedAt": "2026-11-28T19:00:23.100897+00:00",
-      "sourceSHA256": "227a90f00c499bf004e1cd3b3c935987f8781db7ea3476ec12c11251331d84a4",
+      "sourceCheckedAt": "2026-11-29T19:27:21.809198+00:00",
+      "sourceSHA256": "ba63bd83d5f8f1eff01c55d4332ef9e48e1c57691c5a8712f2dbfb15f089efbf",
       "sourceProjectNumber": "208202-5",
       "financialProjectIDs": [
         "208202-5"
@@ -665,8 +665,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5591",
           "isActualActivityVerified": false,
           "sourceField": "Project Start",
-          "sourceCheckedAt": "2026-11-28T19:00:23.100897+00:00",
-          "sourceSHA256": "227a90f00c499bf004e1cd3b3c935987f8781db7ea3476ec12c11251331d84a4"
+          "sourceCheckedAt": "2026-11-29T19:27:21.809198+00:00",
+          "sourceSHA256": "ba63bd83d5f8f1eff01c55d4332ef9e48e1c57691c5a8712f2dbfb15f089efbf"
         },
         {
           "event": "project_expected_completion",
@@ -680,8 +680,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5591",
           "isActualActivityVerified": false,
           "sourceField": "Expected Completion",
-          "sourceCheckedAt": "2026-11-28T19:00:23.100897+00:00",
-          "sourceSHA256": "227a90f00c499bf004e1cd3b3c935987f8781db7ea3476ec12c11251331d84a4"
+          "sourceCheckedAt": "2026-11-29T19:27:21.809198+00:00",
+          "sourceSHA256": "ba63bd83d5f8f1eff01c55d4332ef9e48e1c57691c5a8712f2dbfb15f089efbf"
         }
       ],
       "sourceSchedule": {
@@ -704,8 +704,8 @@
       "title": "Blanding Boulevard (State Road 21) at Henley Road Proposed Access Changes",
       "counties": "Clay",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=6114",
-      "sourceCheckedAt": "2026-11-28T19:00:23.091469+00:00",
-      "sourceSHA256": "70277a51edf1f824f944423db94b456575586ef6c2d20ddc07d6121f712a7b60",
+      "sourceCheckedAt": "2026-11-29T19:27:21.839907+00:00",
+      "sourceSHA256": "845296f0accb8015b63423c580a335f27c074c4e849d0c8631e8207c6f0c2c31",
       "sourceProjectNumber": null,
       "financialProjectIDs": [],
       "sourcePhase": "Not provided",
@@ -730,8 +730,8 @@
       "title": "Blanding Boulevard south of Knight Boxx Road median modification",
       "counties": "Clay",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5597",
-      "sourceCheckedAt": "2026-11-28T19:00:23.229091+00:00",
-      "sourceSHA256": "ea62908cd5fb901a4fbacfb0bdeb31ffd935c6e97f056a059bb5d8797ed015f0",
+      "sourceCheckedAt": "2026-11-29T19:27:22.050212+00:00",
+      "sourceSHA256": "261f8b6cac30f36976a1db09493a359ec170c592f4e53aebb82827850042b614",
       "sourceProjectNumber": null,
       "financialProjectIDs": [],
       "sourcePhase": "Not provided",
@@ -756,8 +756,8 @@
       "title": "Coastal Highway from SR A1A to 24th Street drainage improvements & shared use path construction",
       "counties": "St. Johns",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5690",
-      "sourceCheckedAt": "2026-11-28T19:00:23.369917+00:00",
-      "sourceSHA256": "b06a4ac46a0a7dfc2ea5c09bf2e570f44fa523dbf47d618708d79bcd185d5b18",
+      "sourceCheckedAt": "2026-11-29T19:27:22.096359+00:00",
+      "sourceSHA256": "979a7b09b82f919e48ebff2af0bee7128f7cae7e1eee9af5ecb634aeb825e616",
       "sourceProjectNumber": "429931-1, 429931-2",
       "financialProjectIDs": [
         "429931-1",
@@ -777,8 +777,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5690",
           "isActualActivityVerified": false,
           "sourceField": "Project Start",
-          "sourceCheckedAt": "2026-11-28T19:00:23.369917+00:00",
-          "sourceSHA256": "b06a4ac46a0a7dfc2ea5c09bf2e570f44fa523dbf47d618708d79bcd185d5b18"
+          "sourceCheckedAt": "2026-11-29T19:27:22.096359+00:00",
+          "sourceSHA256": "979a7b09b82f919e48ebff2af0bee7128f7cae7e1eee9af5ecb634aeb825e616"
         }
       ],
       "sourceSchedule": {
@@ -803,8 +803,8 @@
       "title": "County Road 220 PD&E Study",
       "counties": "Clay",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5185",
-      "sourceCheckedAt": "2026-11-28T19:00:23.382482+00:00",
-      "sourceSHA256": "a15031af2031061e17047c760475b0a8d81841910c281b187bf4e2fc91eecb2f",
+      "sourceCheckedAt": "2026-11-29T19:27:22.127485+00:00",
+      "sourceSHA256": "a4e7757f7000efdcf723c135a4b90f8a83d839c699292a1564d7a301a626f265",
       "sourceProjectNumber": "430719-2",
       "financialProjectIDs": [
         "430719-2"
@@ -831,8 +831,8 @@
       "title": "CR 210 at CR 2209 (St. Johns Parkway) Intersection Access Management Improvements",
       "counties": "St. Johns",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=6090",
-      "sourceCheckedAt": "2026-11-28T19:00:23.361372+00:00",
-      "sourceSHA256": "3a7c9a7857da4b584ec25bec18738aecde72e512dd6ad6e59b8d84a34c2a6671",
+      "sourceCheckedAt": "2026-11-29T19:27:22.098983+00:00",
+      "sourceSHA256": "d8a1b4ba871f6c22304be7fc8f04d942d1c2980f6f65fa69ad002e98f63e8964",
       "sourceProjectNumber": "441371-1",
       "financialProjectIDs": [
         "441371-1"
@@ -859,8 +859,8 @@
       "title": "S.R. A1A Trail from Pope Road to Red Cox Drive",
       "counties": "St. Johns",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5672",
-      "sourceCheckedAt": "2026-11-28T19:00:23.668749+00:00",
-      "sourceSHA256": "2d4f33ccf991d05e9b4163e99c9d0871e502b9475dc349eb98d8cdd767818dcd",
+      "sourceCheckedAt": "2026-11-29T19:27:22.421516+00:00",
+      "sourceSHA256": "73793cc852a8e0c533167e2a75e6e4851e662bca06892dc23c65b0d92b28ebd2",
       "sourceProjectNumber": "447060-1",
       "financialProjectIDs": [
         "447060-1"
@@ -887,8 +887,8 @@
       "title": "SR 16 from IGP to I-95 PDE Study",
       "counties": "St. Johns",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5615",
-      "sourceCheckedAt": "2026-11-28T19:00:23.710711+00:00",
-      "sourceSHA256": "03be68eb7ac8ef8354a3e41949c72d12a1fdba8da98da790d7bb247d90ff79e0",
+      "sourceCheckedAt": "2026-11-29T19:27:22.354306+00:00",
+      "sourceSHA256": "3ce125e9d4935d131e86faea63aaeab3b7e652d1e7f7bba7b6553de85e84ff3c",
       "sourceProjectNumber": "210447-5-32-01",
       "financialProjectIDs": [
         "210447-5-32-01"
@@ -915,8 +915,8 @@
       "title": "SR A1A Trail",
       "counties": "St. Johns",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5601",
-      "sourceCheckedAt": "2026-11-28T19:00:23.686473+00:00",
-      "sourceSHA256": "c0286ba263d79ea25cf1baa4914b8a8e5a95ca48d1d7a7e633d99d907a3c940b",
+      "sourceCheckedAt": "2026-11-29T19:27:22.557477+00:00",
+      "sourceSHA256": "6c924cf76ede223baba32e53b194d7716e15be5c785ef98ebc3565599a5d270f",
       "sourceProjectNumber": "447736-1",
       "financialProjectIDs": [
         "447736-1"
@@ -943,8 +943,8 @@
       "title": "State Road 16 at Green Acres Road Proposed Median Modification",
       "counties": "St. Johns",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=6128",
-      "sourceCheckedAt": "2026-11-28T19:00:23.894510+00:00",
-      "sourceSHA256": "6753d20af032f064569a70d5aab64b54496ce2cfe008d52a439cdaa18543d2df",
+      "sourceCheckedAt": "2026-11-29T19:27:22.647533+00:00",
+      "sourceSHA256": "ac419011e44ab449407c4dc824adf1b88d6e3af831c4b6478ed835c95d43b455",
       "sourceProjectNumber": null,
       "financialProjectIDs": [],
       "sourcePhase": "Not provided",
@@ -961,8 +961,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=6128",
           "isActualActivityVerified": false,
           "sourceField": "Project Start",
-          "sourceCheckedAt": "2026-11-28T19:00:23.894510+00:00",
-          "sourceSHA256": "6753d20af032f064569a70d5aab64b54496ce2cfe008d52a439cdaa18543d2df"
+          "sourceCheckedAt": "2026-11-29T19:27:22.647533+00:00",
+          "sourceSHA256": "ac419011e44ab449407c4dc824adf1b88d6e3af831c4b6478ed835c95d43b455"
         },
         {
           "event": "project_expected_completion",
@@ -976,8 +976,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=6128",
           "isActualActivityVerified": false,
           "sourceField": "Expected Completion",
-          "sourceCheckedAt": "2026-11-28T19:00:23.894510+00:00",
-          "sourceSHA256": "6753d20af032f064569a70d5aab64b54496ce2cfe008d52a439cdaa18543d2df"
+          "sourceCheckedAt": "2026-11-29T19:27:22.647533+00:00",
+          "sourceSHA256": "ac419011e44ab449407c4dc824adf1b88d6e3af831c4b6478ed835c95d43b455"
         }
       ],
       "sourceSchedule": {
@@ -1000,8 +1000,8 @@
       "title": "State Road A1A (Avenida Menendez) at State Road 5A (King Street/Cathedral Place) Intersection Improvement",
       "counties": "St. Johns",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5602",
-      "sourceCheckedAt": "2026-11-28T19:00:23.919577+00:00",
-      "sourceSHA256": "19f16bc121bde78ded1aceafb58bdb7d1236580f1f755dfe86ba90e6f067998a",
+      "sourceCheckedAt": "2026-11-29T19:27:22.617487+00:00",
+      "sourceSHA256": "cc2a5a1dc0ae62d2c635088240c722f09bcb24d6476efb74174ea19bb9298e51",
       "sourceProjectNumber": "430897-4",
       "financialProjectIDs": [
         "430897-4"
@@ -1028,8 +1028,8 @@
       "title": "State Road A1A from E Magnolia Avenue to Flagler County line resurfacing",
       "counties": "St. Johns",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=6118",
-      "sourceCheckedAt": "2026-11-28T19:00:24.036518+00:00",
-      "sourceSHA256": "4c35e48a044c524f49add20f028e11ca0cc80306f0fa1f146528cde61a3ae23b",
+      "sourceCheckedAt": "2026-11-29T19:27:22.826400+00:00",
+      "sourceSHA256": "e72d55dc6da853d361118809b3407b8e6fcda7fea176972c5509c0483b3ab57a",
       "sourceProjectNumber": "210265-9",
       "financialProjectIDs": [
         "210265-9"
@@ -1048,8 +1048,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=6118",
           "isActualActivityVerified": false,
           "sourceField": "Project Start",
-          "sourceCheckedAt": "2026-11-28T19:00:24.036518+00:00",
-          "sourceSHA256": "4c35e48a044c524f49add20f028e11ca0cc80306f0fa1f146528cde61a3ae23b"
+          "sourceCheckedAt": "2026-11-29T19:27:22.826400+00:00",
+          "sourceSHA256": "e72d55dc6da853d361118809b3407b8e6fcda7fea176972c5509c0483b3ab57a"
         }
       ],
       "sourceSchedule": {
@@ -1072,8 +1072,8 @@
       "title": "State Road A1A from Gnarled Oaks Drive to the Duval County line Proposed Operational Improvements",
       "counties": "St. Johns",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=6105",
-      "sourceCheckedAt": "2026-11-28T19:00:24.071849+00:00",
-      "sourceSHA256": "acdd8b056f5a5d4931e517accfbda77605a59e024d645372adf94b0841702297",
+      "sourceCheckedAt": "2026-11-29T19:27:22.863065+00:00",
+      "sourceSHA256": "bda41089ba94a7ba74ff2b80cac1da79bed23862a683d73f862281038da9657e",
       "sourceProjectNumber": "210404-4",
       "financialProjectIDs": [
         "210404-4"
@@ -1100,8 +1100,8 @@
       "title": "State Road A1A from Matanzas Inlet Bridge to State Road 206 trail construction",
       "counties": "St. Johns",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5670",
-      "sourceCheckedAt": "2026-11-28T19:00:24.129930+00:00",
-      "sourceSHA256": "795436d767684e4da0fb3dd1d4503d6b77dbf96e487cb9324d597e06295b2f54",
+      "sourceCheckedAt": "2026-11-29T19:27:22.862467+00:00",
+      "sourceSHA256": "1887e9c6f9a68993034cc8ba9d8f6cf07bbd0a157e013c87ddb771d60a398a9a",
       "sourceProjectNumber": "447063-1",
       "financialProjectIDs": [
         "447063-1"
@@ -1120,8 +1120,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5670",
           "isActualActivityVerified": false,
           "sourceField": "Project Start",
-          "sourceCheckedAt": "2026-11-28T19:00:24.129930+00:00",
-          "sourceSHA256": "795436d767684e4da0fb3dd1d4503d6b77dbf96e487cb9324d597e06295b2f54"
+          "sourceCheckedAt": "2026-11-29T19:27:22.862467+00:00",
+          "sourceSHA256": "1887e9c6f9a68993034cc8ba9d8f6cf07bbd0a157e013c87ddb771d60a398a9a"
         }
       ],
       "sourceSchedule": {
@@ -1144,8 +1144,8 @@
       "title": "State Road A1A from State Road 206 to A1A Beach Boulevard trail construction",
       "counties": "St. Johns",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5671",
-      "sourceCheckedAt": "2026-11-28T19:00:24.152534+00:00",
-      "sourceSHA256": "73a550f3f2a3185a016922ceeda3173b80825bced101992d9a08c7cac302fad9",
+      "sourceCheckedAt": "2026-11-29T19:27:22.878218+00:00",
+      "sourceSHA256": "04f691bef98c844d7020a8ea03044947f4d3ba6149683be1c490f4a137933159",
       "sourceProjectNumber": "447062-1",
       "financialProjectIDs": [
         "447062-1"
@@ -1164,8 +1164,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5671",
           "isActualActivityVerified": false,
           "sourceField": "Project Start",
-          "sourceCheckedAt": "2026-11-28T19:00:24.152534+00:00",
-          "sourceSHA256": "73a550f3f2a3185a016922ceeda3173b80825bced101992d9a08c7cac302fad9"
+          "sourceCheckedAt": "2026-11-29T19:27:22.878218+00:00",
+          "sourceSHA256": "04f691bef98c844d7020a8ea03044947f4d3ba6149683be1c490f4a137933159"
         }
       ],
       "sourceSchedule": {
@@ -1188,8 +1188,8 @@
       "title": "State Road A1A from State Road 312 to E Magnolia Avenue resurfacing",
       "counties": "St. Johns",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=6117",
-      "sourceCheckedAt": "2026-11-28T19:00:24.203745+00:00",
-      "sourceSHA256": "113b674392ceaad14e8c8546259666fd4d8f8c978a67019069a4e3a294e20096",
+      "sourceCheckedAt": "2026-11-29T19:27:23.076768+00:00",
+      "sourceSHA256": "0a0cadf18c174042966eb30d815f34ede6978829b9c6df15a64119864af4755f",
       "sourceProjectNumber": "210265-8",
       "financialProjectIDs": [
         "210265-8"
@@ -1208,8 +1208,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=6117",
           "isActualActivityVerified": false,
           "sourceField": "Project Start",
-          "sourceCheckedAt": "2026-11-28T19:00:24.203745+00:00",
-          "sourceSHA256": "113b674392ceaad14e8c8546259666fd4d8f8c978a67019069a4e3a294e20096"
+          "sourceCheckedAt": "2026-11-29T19:27:23.076768+00:00",
+          "sourceSHA256": "0a0cadf18c174042966eb30d815f34ede6978829b9c6df15a64119864af4755f"
         }
       ],
       "sourceSchedule": {
@@ -1232,8 +1232,8 @@
       "title": "State Road A1A Trail from Marineland to the Matanzas Inlet Bridge",
       "counties": "St. Johns",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5548",
-      "sourceCheckedAt": "2026-11-28T19:00:24.330645+00:00",
-      "sourceSHA256": "941f684f9d8e023a88f7e480381a8303a4b540b5e09f3c89e59d5ecf39b1a524",
+      "sourceCheckedAt": "2026-11-29T19:27:23.128148+00:00",
+      "sourceSHA256": "2b121e150c2e31051b6d9f006f7450718a1c6a2ed5465785f7105e35bde03081",
       "sourceProjectNumber": "447064-1",
       "financialProjectIDs": [
         "447064-1"
@@ -1252,8 +1252,8 @@
           "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5548",
           "isActualActivityVerified": false,
           "sourceField": "Project Start",
-          "sourceCheckedAt": "2026-11-28T19:00:24.330645+00:00",
-          "sourceSHA256": "941f684f9d8e023a88f7e480381a8303a4b540b5e09f3c89e59d5ecf39b1a524"
+          "sourceCheckedAt": "2026-11-29T19:27:23.128148+00:00",
+          "sourceSHA256": "2b121e150c2e31051b6d9f006f7450718a1c6a2ed5465785f7105e35bde03081"
         }
       ],
       "sourceSchedule": {
@@ -1276,8 +1276,8 @@
       "title": "U.S. 1 at Camacha Park Drive proposed traffic signal",
       "counties": "St. Johns",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=6144",
-      "sourceCheckedAt": "2026-11-28T19:00:24.304862+00:00",
-      "sourceSHA256": "053587d02af6422c48a8a54d0c22bbeabacdfd99b7e70a6a0b7c5e613fa9f91e",
+      "sourceCheckedAt": "2026-11-29T19:27:23.126480+00:00",
+      "sourceSHA256": "3b3fe664d497cadf3d2b8e70253efcd115e0d284ad8a0ce43b8f3519218aff3e",
       "sourceProjectNumber": null,
       "financialProjectIDs": [],
       "sourcePhase": "Not provided",
@@ -1302,8 +1302,8 @@
       "title": "U.S. 17 proposed median modification (5012 U.S. 17)",
       "counties": "Clay",
       "sourceURL": "https://nflroads.com/ProjectDetails.aspx?p=5489",
-      "sourceCheckedAt": "2026-11-28T19:00:24.338402+00:00",
-      "sourceSHA256": "a58b2cc81595530661b59eb1e763655168e9f239fd14cd12f99375601d671b8e",
+      "sourceCheckedAt": "2026-11-29T19:27:23.109301+00:00",
+      "sourceSHA256": "ddc897e5b7c7a1dde37814c213a2394948bb1d7f07f9e3ae3cc2928549d0a830",
       "sourceProjectNumber": null,
       "financialProjectIDs": [],
       "sourcePhase": "Not provided",
@@ -1328,7 +1328,7 @@
       "title": "U.S. 1 (S.R. 5) from Hibiscus Avenue to Ridgewood Avenue",
       "counties": "Flagler",
       "sourceURL": "https://www.cflroads.com/project/454194-1",
-      "sourceCheckedAt": "2026-11-28T19:00:25.488264+00:00",
+      "sourceCheckedAt": "2026-11-29T19:27:24.287132+00:00",
       "sourceSHA256": "445b6d570a80fb4da271e05ec8faf7ce287387494c6675cf615af1c693e42694",
       "sourceProjectNumber": "454194-1",
       "financialProjectIDs": [
@@ -1356,7 +1356,7 @@
       "title": "U.S. 1 (S.R. 5) over Pellicer Creek Bridge Replacement",
       "counties": "Flagler",
       "sourceURL": "https://www.cflroads.com/project/447118-1",
-      "sourceCheckedAt": "2026-11-28T19:00:26.272163+00:00",
+      "sourceCheckedAt": "2026-11-29T19:27:24.928305+00:00",
       "sourceSHA256": "21cbdb26ca69489bb8d061ce8a3a33c5f5e95982b05bf25f8448f0eb55d85dd2",
       "sourceProjectNumber": "447118-1",
       "financialProjectIDs": [
@@ -1376,7 +1376,7 @@
           "sourceURL": "https://www.cflroads.com/project/447118-1",
           "isActualActivityVerified": false,
           "sourceField": "Est. Completion",
-          "sourceCheckedAt": "2026-11-28T19:00:26.272163+00:00",
+          "sourceCheckedAt": "2026-11-29T19:27:24.928305+00:00",
           "sourceSHA256": "21cbdb26ca69489bb8d061ce8a3a33c5f5e95982b05bf25f8448f0eb55d85dd2"
         }
       ],
