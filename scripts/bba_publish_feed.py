@@ -101,7 +101,9 @@ def sjc_records(s,stamp):
     reviews,safe=apply_gate(candidates,projects)
     rings=county_boundary(s,SJC);out=[]
     for r in safe:
-        p=geometry_candidate({'x':r['longitude'],'y':r['latitude']},rings)
+merged=enrich(merged,evidence)
+    from bba_timing_policy import apply_file as apply_timing
+    merged=apply_timing(merged,root)        p=geometry_candidate({'x':r['longitude'],'y':r['latitude']},rings)
         if not p:continue
         r.update(countyID=SJC,locationPrecision='estimated',locationEstimateBasis='Official county tracker point for this exact application, checked inside St Johns County. This locates the application area; the specific building or work footprint is not verified.',
             locationEvidenceURLs=[r['sourceURL'],r['locationSourceRef']],locationReviewedAt=stamp,
