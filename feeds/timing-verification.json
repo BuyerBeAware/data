@@ -221,17 +221,134 @@
         "FL-12035:palm-coast-capital:1c699992-4c59-48f8-943c-41ee30a0faf1:232",
         "1c699992-4c59-48f8-943c-41ee30a0faf1"
       ]
+    },
+    "FL-12019:clay-bonded-roads:3:4": {
+      "fingerprint": "24aa9847d6494e44baaf184c4667a9bc8ea242cbd9ef56c47a43e4c632eac0ad",
+      "countyID": "FL-12019",
+      "title": "3. County Road 209 from Sandridge Rd to CR 315B",
+      "state": "candidate_needs_review",
+      "checkedAt": "2026-11-30T12:57:56.568695+00:00",
+      "nextCheckAt": "2026-12-30T12:57:56.568695+00:00",
+      "accepted": [],
+      "review": [
+        {
+          "kind": "actual_start",
+          "date": "2024-Summer",
+          "sourceURL": "https://www.claycountygov.com/government/bonded-transportation-program/cr-209-from-sandridge-road-to-cr-315b?utm_source=openai",
+          "reason": "HTTPError"
+        },
+        {
+          "kind": "planned_completion",
+          "date": "2026-Summer",
+          "sourceURL": "https://www.claycountygov.com/government/bonded-transportation-program/cr-209-from-sandridge-road-to-cr-315b?utm_source=openai",
+          "reason": "HTTPError"
+        },
+        {
+          "kind": "actual_completion",
+          "date": "2026-05-19",
+          "sourceURL": "https://www.claycountygov.com/government/engineering/road-projects?utm_source=openai",
+          "reason": "HTTPError"
+        },
+        {
+          "kind": "hearing",
+          "date": "2026-06-15",
+          "sourceURL": "https://www.claycountygov.com/government/engineering/road-projects?utm_source=openai",
+          "reason": "HTTPError"
+        }
+      ],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-bonded-roads:3:4"
+      ]
+    },
+    "FL-12035:palm-coast-capital:20568a16-ea0e-4440-b29c-8a1a2d804331:229": {
+      "fingerprint": "7acb1a92eb871b60f57c5fc547ee36368782a14009120543d1ce6b027af3a333",
+      "countyID": "FL-12035",
+      "title": "WTP 2 - UF Backwash Piping- Relocate Chemical Feed Lines",
+      "state": "ai_unavailable",
+      "checkedAt": "2026-11-30T12:57:56.568695+00:00",
+      "nextCheckAt": "2026-12-01T12:57:56.568695+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [
+        "TypeError"
+      ],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:20568a16-ea0e-4440-b29c-8a1a2d804331:229",
+        "20568a16-ea0e-4440-b29c-8a1a2d804331"
+      ]
+    },
+    "COMM2026000087": {
+      "fingerprint": "1d209ac9f7e11b4973e4f23e278fa5041a65eed0a32a7631e55ee2142e470982",
+      "countyID": "FL-12109",
+      "title": "Moses Creek Animal Hospital",
+      "state": "candidate_needs_review",
+      "checkedAt": "2026-11-30T12:57:56.568695+00:00",
+      "nextCheckAt": "2026-12-30T12:57:56.568695+00:00",
+      "accepted": [],
+      "review": [
+        {
+          "kind": "filing",
+          "date": "2026-08-21",
+          "sourceURL": "https://webapp.sjcfl.us/CSubmitalWeb/AppPicklist?ApplType=COMM&View=Apps&utm_source=openai",
+          "reason": "Quote not in fetched source"
+        }
+      ],
+      "errors": [],
+      "searchIdentities": [
+        "COMM2026000087",
+        "COMM 2026-87",
+        "COMM 2026-087"
+      ]
+    },
+    "FL-12019:clay-bonded-roads:4:3": {
+      "fingerprint": "79c8be021875951e6d0b01676c1bb79e4d55d994ff251c17d6309cd7eb5a8810",
+      "countyID": "FL-12019",
+      "title": "4. Sandridge Road from Henley Rd to CR 209",
+      "state": "candidate_needs_review",
+      "checkedAt": "2026-11-30T12:57:56.568695+00:00",
+      "nextCheckAt": "2026-12-30T12:57:56.568695+00:00",
+      "accepted": [],
+      "review": [
+        {
+          "kind": "planned_completion",
+          "date": "2025",
+          "sourceURL": "https://www.news4jax.com/news/local/2024/09/18/it-is-hell-lake-asbury-residents-are-beyond-frustrated-with-ongoing-road-construction/?utm_source=openai",
+          "reason": "Outside primary authority allowlist"
+        }
+      ],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-bonded-roads:4:3"
+      ]
+    },
+    "FL-12035:palm-coast-capital:27441ce9-2ad6-4025-be44-3fcd5aaee4ad:501": {
+      "fingerprint": "d8b0cba0d0d76f32b4541dccdd52963d2a892d4130cc3ed11fb5d8d1355ddd1c",
+      "countyID": "FL-12035",
+      "title": "WWTF #1 PS 34-1  Upgrade",
+      "state": "ai_unavailable",
+      "checkedAt": "2026-11-30T12:57:56.568695+00:00",
+      "nextCheckAt": "2026-12-01T12:57:56.568695+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [
+        "TypeError"
+      ],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:27441ce9-2ad6-4025-be44-3fcd5aaee4ad:501",
+        "27441ce9-2ad6-4025-be44-3fcd5aaee4ad"
+      ]
     }
   },
-  "generatedAt": "2026-11-30T12:33:19.479618+00:00",
+  "generatedAt": "2026-11-30T12:57:56.568695+00:00",
   "lastRun": {
     "aiRequested": true,
-    "aiStatus": "authentication_failed",
-    "aiProjectsAttempted": 1,
+    "aiStatus": "partial_source_or_model_error",
+    "aiProjectsAttempted": 5,
     "model": "gpt-4.1",
     "selected": 5,
     "processed": 5,
-    "textSourcesChecked": 0,
+    "textSourcesChecked": 1,
     "structuredSourceChecks": [
       {
         "sourceURL": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&returnGeometry=false&f=json",
@@ -240,7 +357,8 @@
       }
     ],
     "outcomes": {
-      "ai_unavailable": 5
+      "candidate_needs_review": 3,
+      "ai_unavailable": 2
     },
     "mapCoordinatesChanged": 0,
     "policy": "No schedule is invented. Application events are separate from physical work; accepted work claims need exact identity and phase evidence."
