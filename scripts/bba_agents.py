@@ -96,7 +96,7 @@ def news_sources():
     """Google News RSS provides leads only, not geographic proof."""
     from xml.etree import ElementTree as ET
     leads = []
-    tasks = long_range_review()['search_tasks']
+    tasks = timing_followup_tasks(ROOT) + long_range_review()['search_tasks']
     registry=json.loads((ROOT/'config/project-evidence.json').read_text())
     tasks = [{'query':'\"'+alias+'\" Florida development approval construction'} for entry in registry['projects'] for alias in entry['aliases']] + tasks
     research_queries = [t['query'] for t in tasks[:14] if isinstance(t.get('query'), str)]
