@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "audience": "bba-beta",
-  "generatedAt": "2026-11-30T12:58:28.163209+00:00",
-  "revision": "8ec8459a42c3418eed531d4957e066434a1028609fb657765c50d59a20f6684d",
+  "generatedAt": "2026-11-30T13:05:39.604511+00:00",
+  "revision": "023f09089b6b5d0f7700356e914c347cc08cd9bb1ada723ad3942a170c72b456",
   "counties": [
     "FL-12109",
     "FL-12035",
@@ -24439,7 +24439,14 @@
       "coordinateVerification": "official_project_area_estimate",
       "evidenceConfidence": "official_geometry_estimated_work_location",
       "projectHorizon": "unknown",
-      "locationSourceRef": "https://services9.arcgis.com/pH6fw9gU2oojPvt8/arcgis/rest/services/Clay_County_Bonding_Projects_GIS_Viewer_WFL1/FeatureServer/3/query?objectIds=1&outFields=FID%2CId%2CProject%2CProjectNo%2CProject_Name&outSR=4326&f=pjson"
+      "locationSourceRef": "https://services9.arcgis.com/pH6fw9gU2oojPvt8/arcgis/rest/services/Clay_County_Bonding_Projects_GIS_Viewer_WFL1/FeatureServer/3/query?objectIds=1&outFields=FID%2CId%2CProject%2CProjectNo%2CProject_Name&outSR=4326&f=pjson",
+      "researchContext": "Timing verification: 2026-11-30 — No construction schedule found in the sources checked. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "no_work_schedule_found_in_checked_sources",
+        "checkedAt": "2026-11-30T13:05:31.004604+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12019:clay-bonded-roads:1:2",

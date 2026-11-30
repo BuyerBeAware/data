@@ -338,17 +338,31 @@
         "FL-12035:palm-coast-capital:27441ce9-2ad6-4025-be44-3fcd5aaee4ad:501",
         "27441ce9-2ad6-4025-be44-3fcd5aaee4ad"
       ]
+    },
+    "FL-12019:clay-bonded-roads:5:1": {
+      "fingerprint": "3334cd95f16f3e0f30cb7363b7efbbc13df5b9a47856620c29bc264fa1fb49b1",
+      "countyID": "FL-12019",
+      "title": "5. County Road 220 from Baxley Rd to Henley Rd",
+      "state": "no_work_schedule_found_in_checked_sources",
+      "checkedAt": "2026-11-30T13:05:31.004604+00:00",
+      "nextCheckAt": "2026-12-30T13:05:31.004604+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-bonded-roads:5:1"
+      ]
     }
   },
-  "generatedAt": "2026-11-30T12:57:56.568695+00:00",
+  "generatedAt": "2026-11-30T13:05:31.004604+00:00",
   "lastRun": {
     "aiRequested": true,
-    "aiStatus": "partial_source_or_model_error",
-    "aiProjectsAttempted": 5,
+    "aiStatus": "working",
+    "aiProjectsAttempted": 1,
     "model": "gpt-4.1",
-    "selected": 5,
-    "processed": 5,
-    "textSourcesChecked": 1,
+    "selected": 1,
+    "processed": 1,
+    "textSourcesChecked": 0,
     "structuredSourceChecks": [
       {
         "sourceURL": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&returnGeometry=false&f=json",
@@ -357,8 +371,7 @@
       }
     ],
     "outcomes": {
-      "candidate_needs_review": 3,
-      "ai_unavailable": 2
+      "no_work_schedule_found_in_checked_sources": 1
     },
     "mapCoordinatesChanged": 0,
     "policy": "No schedule is invented. Application events are separate from physical work; accepted work claims need exact identity and phase evidence."
