@@ -101,9 +101,7 @@ def sjc_records(s,stamp):
     reviews,safe=apply_gate(candidates,projects)
     rings=county_boundary(s,SJC);out=[]
     for r in safe:
-merged=enrich(merged,evidence)
-    from bba_timing_policy import apply_file as apply_timing
-    merged=apply_timing(merged,root)        p=geometry_candidate({'x':r['longitude'],'y':r['latitude']},rings)
+        p=geometry_candidate({'x':r['longitude'],'y':r['latitude']},rings)
         if not p:continue
         r.update(countyID=SJC,locationPrecision='estimated',locationEstimateBasis='Official county tracker point for this exact application, checked inside St Johns County. This locates the application area; the specific building or work footprint is not verified.',
             locationEvidenceURLs=[r['sourceURL'],r['locationSourceRef']],locationReviewedAt=stamp,
@@ -180,6 +178,8 @@ def run(root,artifacts):
     if evidence is not None:
         from bba_project_evidence import enrich
         merged=enrich(merged,evidence)
+    from bba_timing_policy import apply_file as apply_timing
+    merged=apply_timing(merged,root)
     # Keep unresolved historical records across rotating report windows. A newly
     # qualified exact identity leaves this list when it gains a map location.
     saved_research=json.loads(target.read_text()).get('researchProjects',[]) if target.exists() else []
