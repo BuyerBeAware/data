@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "audience": "bba-beta",
-  "generatedAt": "2026-11-29T18:52:44.732720+00:00",
-  "revision": "300fc20a60fa2fa550f7033370c7ae89d52f598c7b7484425ec336d64fae697d",
+  "generatedAt": "2026-11-30T04:44:47.173030+00:00",
+  "revision": "79adf53922b0751878649ba0777ab11fb2f68b1460e38b2e82d281f86601d5bb",
   "counties": [
     "FL-12109",
     "FL-12035"
@@ -1638,7 +1638,14 @@
       ],
       "locationReviewedAt": "2026-11-29T18:52:44.732720+00:00",
       "evidenceConfidence": "official_geometry_estimated_work_location",
-      "coordinateVerification": "official_project_area_estimate"
+      "coordinateVerification": "official_project_area_estimate",
+      "researchContext": "Timing verification: 2026-11-30 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "ai_unavailable",
+        "checkedAt": "2026-11-30T04:44:45.560461+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "Cabbage Hammock Development",
@@ -12869,9 +12876,9 @@
       "title": "Tennis Center Reroof Clubhouse",
       "type": "Development Application",
       "status": "Official project listed; physical construction status not verified",
-      "plannedYear": "Not provided",
+      "plannedYear": "2021",
       "details": "Replacement of existing roof with new on the Tennis Center Clubhouse\nAgency record status (not confirmation of physical completion): Not provided",
-      "schedule": "Work dates not verified",
+      "schedule": "Construction completed: 2021-05-12 (agency-reported)",
       "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
       "latitude": 29.49532040084615,
       "longitude": -81.21740487110564,
@@ -12891,7 +12898,34 @@
       "projectHorizon": "unknown",
       "locationSourceRef": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?objectIds=147&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&outSR=4326&f=pjson",
       "agencyProjectPhase": "Complete",
-      "agencyPhaseStatus": "Complete"
+      "agencyPhaseStatus": "Complete",
+      "timingVerificationBaseline": {
+        "plannedYear": "Not provided",
+        "schedule": "Work dates not verified"
+      },
+      "projectedCompletionDate": "2021-05-12",
+      "dateSourceURL": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&returnGeometry=false&f=json",
+      "dateCheckedAt": "2026-11-30T04:44:45.560461+00:00",
+      "dateCheckStatus": "Source-verified physical work dates; planned dates are tentative",
+      "constructionStatus": "Completed",
+      "timingVerificationProducer": "dedicated_timing_verifier_v1",
+      "evidenceEvents": [
+        {
+          "date": "2021-05-12",
+          "kind": "Construction completed",
+          "summary": "Construction completed: 2021-05-12. Source-reported event; not independent field inspection.",
+          "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+          "checkedAt": "2026-11-30T04:44:45.560461+00:00",
+          "applicationID": "FL-12035:palm-coast-capital:b3317c73-8efe-43c1-b69a-6638eed2557f:147"
+        }
+      ],
+      "researchContext": "Timing verification: 2026-11-30 — Source-supported construction dates recorded. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "verified_work_dates",
+        "checkedAt": "2026-11-30T04:44:45.560461+00:00",
+        "acceptedWorkClaims": 1,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-capital:394d03ca-c77c-44df-aae7-b48caae66d5d:148",
@@ -16217,9 +16251,9 @@
       "title": "Cigar Lake Water Quality Improvements",
       "type": "Development Application",
       "status": "Official project listed; physical construction status not verified",
-      "plannedYear": "Not provided",
+      "plannedYear": "2023",
       "details": "Install additional piping and equipment to allow for increased usage of the reclaimed water in the area.\nAgency record status (not confirmation of physical completion): Project Initiation",
-      "schedule": "Work dates not verified",
+      "schedule": "Construction completed: 2023-10-19 (agency-reported)",
       "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
       "latitude": 29.5056634588061,
       "longitude": -81.20038809415621,
@@ -16239,7 +16273,34 @@
       "projectHorizon": "unknown",
       "locationSourceRef": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?objectIds=408&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&outSR=4326&f=pjson",
       "agencyProjectPhase": "Complete",
-      "agencyPhaseStatus": "Complete"
+      "agencyPhaseStatus": "Complete",
+      "timingVerificationBaseline": {
+        "plannedYear": "Not provided",
+        "schedule": "Work dates not verified"
+      },
+      "projectedCompletionDate": "2023-10-19",
+      "dateSourceURL": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&returnGeometry=false&f=json",
+      "dateCheckedAt": "2026-11-30T04:44:45.560461+00:00",
+      "dateCheckStatus": "Source-verified physical work dates; planned dates are tentative",
+      "constructionStatus": "Completed",
+      "timingVerificationProducer": "dedicated_timing_verifier_v1",
+      "evidenceEvents": [
+        {
+          "date": "2023-10-19",
+          "kind": "Construction completed",
+          "summary": "Construction completed: 2023-10-19. Source-reported event; not independent field inspection.",
+          "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+          "checkedAt": "2026-11-30T04:44:45.560461+00:00",
+          "applicationID": "FL-12035:palm-coast-capital:bde39b68-a269-4811-ab66-1251d4357fe8:408"
+        }
+      ],
+      "researchContext": "Timing verification: 2026-11-30 — Source-supported construction dates recorded. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "verified_work_dates",
+        "checkedAt": "2026-11-30T04:44:45.560461+00:00",
+        "acceptedWorkClaims": 1,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-capital:3619ede5-9d5c-41a5-b78e-52b2430888a9:409",
@@ -17891,7 +17952,14 @@
       "projectHorizon": "unknown",
       "locationSourceRef": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?objectIds=499&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&outSR=4326&f=pjson",
       "agencyProjectPhase": "Design",
-      "agencyPhaseStatus": "In Design"
+      "agencyPhaseStatus": "In Design",
+      "researchContext": "Timing verification: 2026-11-30 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "ai_unavailable",
+        "checkedAt": "2026-11-30T04:44:45.560461+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-capital:2fd0cda3-1da1-4723-ab16-d398d452b99c:500",
@@ -18159,7 +18227,14 @@
       "projectHorizon": "unknown",
       "locationSourceRef": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?objectIds=516&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&outSR=4326&f=pjson",
       "agencyProjectPhase": "PreDesign",
-      "agencyPhaseStatus": "In Design"
+      "agencyPhaseStatus": "In Design",
+      "researchContext": "Timing verification: 2026-11-30 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "ai_unavailable",
+        "checkedAt": "2026-11-30T04:44:45.560461+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-capital:8683a3fb-78d6-44b4-9de2-307f11a644fd:517",

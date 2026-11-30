@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "records": {
+    "FL-12019:clay-bonded-roads:2:5": {
+      "fingerprint": "0eff304e266e05937d2ffded7aef4fcd8c4af15153d4839b1521cc9323355b7a",
+      "countyID": "FL-12019",
+      "title": "2. County Road 209 from CR 315B to Highway 17",
+      "state": "ai_unavailable",
+      "checkedAt": "2026-11-30T04:44:45.560461+00:00",
+      "nextCheckAt": "2026-12-01T04:44:45.560461+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [
+        "AuthenticationError"
+      ],
+      "searchIdentities": [
+        "FL-12019:clay-bonded-roads:2:5"
+      ]
+    },
+    "FL-12035:palm-coast-capital:0215860f-22d4-4439-9db0-754496660ce0:516": {
+      "fingerprint": "576f56ba5d78bee36b61d8d9a457e2f0a8c68c726017ed6eed88287f5f8a978e",
+      "countyID": "FL-12035",
+      "title": "Graham Swamp Boardwalk Structural Assessment",
+      "state": "ai_unavailable",
+      "checkedAt": "2026-11-30T04:44:45.560461+00:00",
+      "nextCheckAt": "2026-12-01T04:44:45.560461+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:0215860f-22d4-4439-9db0-754496660ce0:516",
+        "0215860f-22d4-4439-9db0-754496660ce0"
+      ]
+    },
+    "COMM2026000009": {
+      "fingerprint": "e683ca35671ca8b6f9d3cad6666bbe70eb5132e26b275bc4223b3ccd6226dab3",
+      "countyID": "FL-12109",
+      "title": "Bushranger Brewing",
+      "state": "ai_unavailable",
+      "checkedAt": "2026-11-30T04:44:45.560461+00:00",
+      "nextCheckAt": "2026-12-01T04:44:45.560461+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "COMM2026000009",
+        "COMM 2026-9",
+        "COMM 2026-09",
+        "COMM 2026-009"
+      ]
+    },
+    "FL-12019:clay-bonded-roads:6:6": {
+      "fingerprint": "cc94e833a5ef580acbb49c9412aab3abb0cf0e32434c52d49524d15424cf4b2c",
+      "countyID": "FL-12019",
+      "title": "6B. First Coast Connector from SR 23 to CR 315 - DB",
+      "state": "ai_unavailable",
+      "checkedAt": "2026-11-30T04:44:45.560461+00:00",
+      "nextCheckAt": "2026-12-01T04:44:45.560461+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-bonded-roads:6:6"
+      ]
+    },
+    "FL-12035:palm-coast-capital:0bba3f76-071b-42c9-830b-7e325f884aef:499": {
+      "fingerprint": "208101015a74bc62f0982941188d3095010bfa5be07a09b8c30586e8122a59b6",
+      "countyID": "FL-12035",
+      "title": "WTF #1 Wellfield Expansion- SW-24 & SW-25",
+      "state": "ai_unavailable",
+      "checkedAt": "2026-11-30T04:44:45.560461+00:00",
+      "nextCheckAt": "2026-12-01T04:44:45.560461+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:0bba3f76-071b-42c9-830b-7e325f884aef:499",
+        "0bba3f76-071b-42c9-830b-7e325f884aef"
+      ]
+    },
+    "FL-12035:palm-coast-capital:b3317c73-8efe-43c1-b69a-6638eed2557f:147": {
+      "fingerprint": "8a4934e7bedd18477d9e3405c39fda172d61a0ec7145b82ad148a1bb775f9df1",
+      "countyID": "FL-12035",
+      "title": "Tennis Center Reroof Clubhouse",
+      "state": "verified_work_dates",
+      "checkedAt": "2026-11-30T04:44:45.560461+00:00",
+      "nextCheckAt": "2026-12-07T04:44:45.560461+00:00",
+      "accepted": [
+        {
+          "applicationID": "FL-12035:palm-coast-capital:b3317c73-8efe-43c1-b69a-6638eed2557f:147",
+          "kind": "actual_completion",
+          "date": "2021-05-12",
+          "phase": "construction",
+          "sourceURL": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&returnGeometry=false&f=json",
+          "quote": "Dedicated agency phase and actual completion fields.",
+          "checkedAt": "2026-11-30T04:44:45.560461+00:00",
+          "sourceSHA256": "19f391ad49c7fc5a949c683b6d78dd4a3f6aad26dc4f50c463133b4d31b553fd",
+          "method": "official_structured_phase_dates",
+          "fields": {
+            "GlobalID": "b3317c73-8efe-43c1-b69a-6638eed2557f",
+            "projphase": "Complete",
+            "phasestatus": "Complete",
+            "actstart": null,
+            "actend": 1620792000000
+          }
+        }
+      ],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:b3317c73-8efe-43c1-b69a-6638eed2557f:147",
+        "b3317c73-8efe-43c1-b69a-6638eed2557f"
+      ]
+    },
+    "FL-12035:palm-coast-capital:bde39b68-a269-4811-ab66-1251d4357fe8:408": {
+      "fingerprint": "0a9c44db852793ab33f685415bdc5c6ce6e646096cd6ca14324734de416a2265",
+      "countyID": "FL-12035",
+      "title": "Cigar Lake Water Quality Improvements",
+      "state": "verified_work_dates",
+      "checkedAt": "2026-11-30T04:44:45.560461+00:00",
+      "nextCheckAt": "2026-12-07T04:44:45.560461+00:00",
+      "accepted": [
+        {
+          "applicationID": "FL-12035:palm-coast-capital:bde39b68-a269-4811-ab66-1251d4357fe8:408",
+          "kind": "actual_completion",
+          "date": "2023-10-19",
+          "phase": "construction",
+          "sourceURL": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&returnGeometry=false&f=json",
+          "quote": "Dedicated agency phase and actual completion fields.",
+          "checkedAt": "2026-11-30T04:44:45.560461+00:00",
+          "sourceSHA256": "19f391ad49c7fc5a949c683b6d78dd4a3f6aad26dc4f50c463133b4d31b553fd",
+          "method": "official_structured_phase_dates",
+          "fields": {
+            "GlobalID": "bde39b68-a269-4811-ab66-1251d4357fe8",
+            "projphase": "Complete",
+            "phasestatus": "Complete",
+            "actstart": null,
+            "actend": 1697688000000
+          }
+        }
+      ],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:bde39b68-a269-4811-ab66-1251d4357fe8:408",
+        "bde39b68-a269-4811-ab66-1251d4357fe8"
+      ]
+    }
+  },
+  "generatedAt": "2026-11-30T04:44:45.560461+00:00",
+  "lastRun": {
+    "aiRequested": true,
+    "aiStatus": "authentication_failed",
+    "aiProjectsAttempted": 1,
+    "model": "gpt-4.1",
+    "selected": 5,
+    "processed": 7,
+    "textSourcesChecked": 0,
+    "structuredSourceChecks": [
+      {
+        "sourceURL": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&returnGeometry=false&f=json",
+        "status": "checked",
+        "sourceSHA256": "19f391ad49c7fc5a949c683b6d78dd4a3f6aad26dc4f50c463133b4d31b553fd"
+      }
+    ],
+    "outcomes": {
+      "ai_unavailable": 5,
+      "verified_work_dates": 2
+    },
+    "mapCoordinatesChanged": 0,
+    "policy": "No schedule is invented. Application events are separate from physical work; accepted work claims need exact identity and phase evidence."
+  }
+}
