@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "audience": "bba-beta",
-  "generatedAt": "2026-11-30T04:58:15.266507+00:00",
-  "revision": "8de742897071f06a0c20f1843a09df9bd7ed71f577b7856bfdb8a303e0da26d5",
+  "generatedAt": "2026-11-30T12:33:21.657920+00:00",
+  "revision": "b422456d540429cf5dd5a24b9e1fd8861c2ea5c9734bd443f607a61cd2c97ae7",
   "counties": [
     "FL-12109",
     "FL-12035"
@@ -5357,7 +5357,14 @@
       ],
       "locationReviewedAt": "2026-11-30T04:58:15.266507+00:00",
       "evidenceConfidence": "official_geometry_estimated_work_location",
-      "coordinateVerification": "official_project_area_estimate"
+      "coordinateVerification": "official_project_area_estimate",
+      "researchContext": "Timing verification: 2026-11-30 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "ai_unavailable",
+        "checkedAt": "2026-11-30T12:33:19.479618+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "Sharer Family Property",
@@ -12876,9 +12883,7 @@
       "title": "Tennis Center Reroof Clubhouse",
       "type": "Development Application",
       "status": "Official project listed; physical construction status not verified",
-      "plannedYear": "2021",
       "details": "Replacement of existing roof with new on the Tennis Center Clubhouse\nAgency record status (not confirmation of physical completion): Not provided",
-      "schedule": "Construction completed: 2021-05-12 (agency-reported)",
       "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
       "latitude": 29.49532040084615,
       "longitude": -81.21740487110564,
@@ -12899,16 +12904,6 @@
       "locationSourceRef": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?objectIds=147&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&outSR=4326&f=pjson",
       "agencyProjectPhase": "Complete",
       "agencyPhaseStatus": "Complete",
-      "timingVerificationBaseline": {
-        "plannedYear": "Not provided",
-        "schedule": "Work dates not verified"
-      },
-      "projectedCompletionDate": "2021-05-12",
-      "dateSourceURL": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&returnGeometry=false&f=json",
-      "dateCheckedAt": "2026-11-30T04:44:45.560461+00:00",
-      "dateCheckStatus": "Source-verified physical work dates; planned dates are tentative",
-      "constructionStatus": "Completed",
-      "timingVerificationProducer": "dedicated_timing_verifier_v1",
       "evidenceEvents": [
         {
           "date": "2021-05-12",
@@ -12925,7 +12920,19 @@
         "checkedAt": "2026-11-30T04:44:45.560461+00:00",
         "acceptedWorkClaims": 1,
         "conflicts": []
-      }
+      },
+      "plannedYear": "2021",
+      "schedule": "Construction completed: 2021-05-12 (agency-reported)",
+      "timingVerificationBaseline": {
+        "plannedYear": "Not provided",
+        "schedule": "Work dates not verified"
+      },
+      "projectedCompletionDate": "2021-05-12",
+      "dateSourceURL": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&returnGeometry=false&f=json",
+      "dateCheckedAt": "2026-11-30T04:44:45.560461+00:00",
+      "dateCheckStatus": "Source-verified physical work dates; planned dates are tentative",
+      "constructionStatus": "Completed",
+      "timingVerificationProducer": "dedicated_timing_verifier_v1"
     },
     {
       "projectId": "FL-12035:palm-coast-capital:394d03ca-c77c-44df-aae7-b48caae66d5d:148",
@@ -14247,7 +14254,14 @@
       "projectHorizon": "unknown",
       "locationSourceRef": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?objectIds=232&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&outSR=4326&f=pjson",
       "agencyProjectPhase": "Complete",
-      "agencyPhaseStatus": "Complete"
+      "agencyPhaseStatus": "Complete",
+      "researchContext": "Timing verification: 2026-11-30 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "ai_unavailable",
+        "checkedAt": "2026-11-30T12:33:19.479618+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-capital:661798c3-a8e8-4895-a5a9-e82495b26521:233",
@@ -16251,9 +16265,7 @@
       "title": "Cigar Lake Water Quality Improvements",
       "type": "Development Application",
       "status": "Official project listed; physical construction status not verified",
-      "plannedYear": "2023",
       "details": "Install additional piping and equipment to allow for increased usage of the reclaimed water in the area.\nAgency record status (not confirmation of physical completion): Project Initiation",
-      "schedule": "Construction completed: 2023-10-19 (agency-reported)",
       "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
       "latitude": 29.5056634588061,
       "longitude": -81.20038809415621,
@@ -16274,16 +16286,6 @@
       "locationSourceRef": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?objectIds=408&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&outSR=4326&f=pjson",
       "agencyProjectPhase": "Complete",
       "agencyPhaseStatus": "Complete",
-      "timingVerificationBaseline": {
-        "plannedYear": "Not provided",
-        "schedule": "Work dates not verified"
-      },
-      "projectedCompletionDate": "2023-10-19",
-      "dateSourceURL": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&returnGeometry=false&f=json",
-      "dateCheckedAt": "2026-11-30T04:44:45.560461+00:00",
-      "dateCheckStatus": "Source-verified physical work dates; planned dates are tentative",
-      "constructionStatus": "Completed",
-      "timingVerificationProducer": "dedicated_timing_verifier_v1",
       "evidenceEvents": [
         {
           "date": "2023-10-19",
@@ -16300,7 +16302,19 @@
         "checkedAt": "2026-11-30T04:44:45.560461+00:00",
         "acceptedWorkClaims": 1,
         "conflicts": []
-      }
+      },
+      "plannedYear": "2023",
+      "schedule": "Construction completed: 2023-10-19 (agency-reported)",
+      "timingVerificationBaseline": {
+        "plannedYear": "Not provided",
+        "schedule": "Work dates not verified"
+      },
+      "projectedCompletionDate": "2023-10-19",
+      "dateSourceURL": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&returnGeometry=false&f=json",
+      "dateCheckedAt": "2026-11-30T04:44:45.560461+00:00",
+      "dateCheckStatus": "Source-verified physical work dates; planned dates are tentative",
+      "constructionStatus": "Completed",
+      "timingVerificationProducer": "dedicated_timing_verifier_v1"
     },
     {
       "projectId": "FL-12035:palm-coast-capital:3619ede5-9d5c-41a5-b78e-52b2430888a9:409",
@@ -16566,7 +16580,14 @@
       "projectHorizon": "unknown",
       "locationSourceRef": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?objectIds=419&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&outSR=4326&f=pjson",
       "agencyProjectPhase": "Complete",
-      "agencyPhaseStatus": "Complete"
+      "agencyPhaseStatus": "Complete",
+      "researchContext": "Timing verification: 2026-11-30 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "ai_unavailable",
+        "checkedAt": "2026-11-30T12:33:19.479618+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-capital:f8318c7a-abbc-4783-b210-189309e03d5c:420",

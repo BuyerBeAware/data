@@ -145,16 +145,92 @@
         "FL-12035:palm-coast-capital:bde39b68-a269-4811-ab66-1251d4357fe8:408",
         "bde39b68-a269-4811-ab66-1251d4357fe8"
       ]
+    },
+    "FL-12019:clay-bonded-roads:6:8": {
+      "fingerprint": "51b2a476569240d7208e74d12f904fa52a3164f2f849feb458aeacec08fe2dfd",
+      "countyID": "FL-12019",
+      "title": "6A. First Coast Connector from US 17 to CR 315 - Group 2",
+      "state": "ai_unavailable",
+      "checkedAt": "2026-11-30T12:33:19.479618+00:00",
+      "nextCheckAt": "2026-12-01T12:33:19.479618+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [
+        "AuthenticationError"
+      ],
+      "searchIdentities": [
+        "FL-12019:clay-bonded-roads:6:8"
+      ]
+    },
+    "FL-12035:palm-coast-capital:14c1b1f4-d44b-4c04-be56-2c9bde9877f0:419": {
+      "fingerprint": "15d9331934e8e4228a88ed6d45feed0d8c036cd6589f34d6fc90bd47e74b0267",
+      "countyID": "FL-12035",
+      "title": "PEP System Upgrades (B-Section)",
+      "state": "ai_unavailable",
+      "checkedAt": "2026-11-30T12:33:19.479618+00:00",
+      "nextCheckAt": "2026-12-01T12:33:19.479618+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:14c1b1f4-d44b-4c04-be56-2c9bde9877f0:419",
+        "14c1b1f4-d44b-4c04-be56-2c9bde9877f0"
+      ]
+    },
+    "COMM2026000077": {
+      "fingerprint": "d997d6d9cca09c813fc9dae295297928b7035afe5b757106456024aee7805b22",
+      "countyID": "FL-12109",
+      "title": "SGCC Golf Course Improvements",
+      "state": "ai_unavailable",
+      "checkedAt": "2026-11-30T12:33:19.479618+00:00",
+      "nextCheckAt": "2026-12-01T12:33:19.479618+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "COMM2026000077",
+        "COMM 2026-77",
+        "COMM 2026-077"
+      ]
+    },
+    "FL-12019:clay-bonded-roads:1:2": {
+      "fingerprint": "2adec39921f06ac6a93513752144f71be777336bee7ae6ad5e1a3c98700e2038",
+      "countyID": "FL-12019",
+      "title": "1. County Road 218 from Pine Tree Ln to Cosmos Ave",
+      "state": "ai_unavailable",
+      "checkedAt": "2026-11-30T12:33:19.479618+00:00",
+      "nextCheckAt": "2026-12-01T12:33:19.479618+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-bonded-roads:1:2"
+      ]
+    },
+    "FL-12035:palm-coast-capital:1c699992-4c59-48f8-943c-41ee30a0faf1:232": {
+      "fingerprint": "e5ab975d48d5fe86e94a4938faefa76ab9512b24b0a653074ff85711127f8019",
+      "countyID": "FL-12035",
+      "title": "WWTP 1 - Centrifuge Replacement (with Screw Press)",
+      "state": "ai_unavailable",
+      "checkedAt": "2026-11-30T12:33:19.479618+00:00",
+      "nextCheckAt": "2026-12-01T12:33:19.479618+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:1c699992-4c59-48f8-943c-41ee30a0faf1:232",
+        "1c699992-4c59-48f8-943c-41ee30a0faf1"
+      ]
     }
   },
-  "generatedAt": "2026-11-30T04:44:45.560461+00:00",
+  "generatedAt": "2026-11-30T12:33:19.479618+00:00",
   "lastRun": {
     "aiRequested": true,
     "aiStatus": "authentication_failed",
     "aiProjectsAttempted": 1,
     "model": "gpt-4.1",
     "selected": 5,
-    "processed": 7,
+    "processed": 5,
     "textSourcesChecked": 0,
     "structuredSourceChecks": [
       {
@@ -164,8 +240,7 @@
       }
     ],
     "outcomes": {
-      "ai_unavailable": 5,
-      "verified_work_dates": 2
+      "ai_unavailable": 5
     },
     "mapCoordinatesChanged": 0,
     "policy": "No schedule is invented. Application events are separate from physical work; accepted work claims need exact identity and phase evidence."
