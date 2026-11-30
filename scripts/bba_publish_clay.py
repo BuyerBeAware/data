@@ -47,9 +47,7 @@ def clay_records(report,county,s,stamp):
         record['locationSourceRef']=next(u for u in row['source_urls'] if u.startswith(cfg['url']+'/query?'))
         records.append(record)
     if not records:raise ValueError('No qualified Clay records; preserve previous v2 feed')
-merged,changes=core.merge(baseline,incoming)
-    from bba_timing_policy import apply_file as apply_timing
-    merged=apply_timing(merged,root)    return records,{'accepted':len(records),'withheld':held,'scope':'Current/prior two ordinance years plus public bonded road project alignments; not full permit/pending case coverage'}
+    return records,{'accepted':len(records),'withheld':held,'scope':'Current/prior two ordinance years plus public bonded road project alignments; not full permit/pending case coverage'}
 
 
 def run(root,artifacts):
@@ -68,6 +66,8 @@ def run(root,artifacts):
         if len(matches)!=1:raise ValueError('Configured document identity not in current snapshot')
         incoming[matches[0]]=enrich(incoming[matches[0]],document,session(),stamp)
     merged,changes=core.merge(baseline,incoming)
+    from bba_timing_policy import apply_file as apply_timing
+    merged=apply_timing(merged,root)
     research=legacy.get('researchProjects',[])
     output={'schemaVersion':1,'audience':'bba-beta','generatedAt':stamp,'revision':core.digest({'projects':merged,'researchProjects':research} if research else merged),
         'counties':[core.SJC,core.FLAGLER,CLAY],'projects':merged,'researchProjects':legacy.get('researchProjects',[]),
