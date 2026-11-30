@@ -47,7 +47,9 @@ def clay_records(report,county,s,stamp):
         record['locationSourceRef']=next(u for u in row['source_urls'] if u.startswith(cfg['url']+'/query?'))
         records.append(record)
     if not records:raise ValueError('No qualified Clay records; preserve previous v2 feed')
-    return records,{'accepted':len(records),'withheld':held,'scope':'Current/prior two ordinance years plus public bonded road project alignments; not full permit/pending case coverage'}
+merged,changes=core.merge(baseline,incoming)
+    from bba_timing_policy import apply_file as apply_timing
+    merged=apply_timing(merged,root)    return records,{'accepted':len(records),'withheld':held,'scope':'Current/prior two ordinance years plus public bonded road project alignments; not full permit/pending case coverage'}
 
 
 def run(root,artifacts):
