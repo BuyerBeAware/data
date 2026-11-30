@@ -16,6 +16,7 @@ from bs4 import BeautifulSoup
 from bba_road_sources import run as discover_official_roads
 from bba_rail_sources import run as discover_rail_sources
 from bba_approval_sources import run as discover_approval_sources
+from bba_timing_policy import followup_tasks as timing_followup_tasks
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'research-output'
