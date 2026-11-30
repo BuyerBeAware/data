@@ -57,7 +57,11 @@ def authorities(config):
 def official(url,county,config):
     try:
         p=urlsplit(url);hosts,_=authorities(config)
-        return p.scheme=='https' and p.hostname in hosts.get(county,set()) and p.username is None and p.password is None and p.port in (None,443)
+        valid=p.scheme=='https' and p.hostname in hosts.get(county,set()) and p.username is None and p.password is None and p.port in (None,443)
+        if valid and (p.hostname or '').endswith('.arcgis.com'):
+            cfg=next((c for c in config['counties'] if c['id']==county),{})
+            valid=any((p.scheme+'://'+p.netloc+p.path).startswith(g['url'].rstrip('/')+'/') or p.scheme+'://'+p.netloc+p.path==g['url'].rstrip('/') for g in cfg.get('gis',[]))
+        return valid
     except (ValueError,TypeError):return False
 
 
@@ -113,9 +117,17 @@ def check_claim(row,claim,config,at=None):
     if not date_in_quote(claim['date'],quote,row):raise ValueError('Date/precision not in source passage')
     if claim['kind'] in WORK:
         if claim.get('phase')!='construction':raise ValueError('Wrong phase')
+        if claim['kind'].startswith('planned_') and re.search(r'denied|withdrawn|cancelled|canceled|superseded',row.get('status',''),re.I):raise ValueError('Negative application disposition needs resolution')
+        context=row.get('researchContext','').lower();year=str(parts[0])
+        if claim['kind'].startswith('planned_') and 'historical' in context and 'not a current' in context and year in context:raise ValueError('Historical target is not a current schedule')
         if re.search(r'\b(?:phase|segment)\s+[0-9ivx]+\b',quote,re.I) and not any(norm(x.group()) in norm(row['title']) for x in re.finditer(r'\b(?:phase|segment)\s+[0-9ivx]+\b',quote,re.I)):
             raise ValueError('Subphase not matched to pin')
         text=quote.lower();planned=bool(re.search(r'\b(?:planned|scheduled|expected|anticipated|target|tentative|will|would|proposed)\b',text))
+        if re.search(r'\b(?:existing|previous|original|historic|historical)\b',text):raise ValueError('Existing/previous project phase needs scope review')
+        host=urlsplit(claim['sourceURL']).hostname
+        if host in ('fdot.gov','www.fdot.gov','nflroads.com','www.nflroads.com') and not row.get('fdotFinancialProjectIDs'):
+            county_name=next((c.get('name','') for c in config['counties'] if c['id']==county),'')
+            if not county_name or norm(county_name) not in norm(quote):raise ValueError('Statewide source lacks county identity')
         if not re.search(r'\b(?:construction|groundbreaking)\b',text):raise ValueError('Construction phase not explicit')
         if re.search(r'\bfy\s*\d|\bfiscal\b|\b(?:design|drawings|survey|engineering)\b',text):raise ValueError('Funding/design phase needs separate construction evidence')
         if claim['kind'].startswith('actual_') and planned:raise ValueError('Tentative statement labeled actual')
@@ -148,6 +160,7 @@ def enrich(rows,ledger,config,at=None):
             try:check_claim(r,claim,config,at);accepted.append(claim)
             except (ValueError,KeyError,TypeError,OverflowError):continue
         work=[c for c in accepted if c['kind'] in WORK];conflicts=[]
+        if work and any(c['kind']=='approval' and re.search(r'denied|withdrawn|cancelled|superseded',c.get('quote',''),re.I) for c in accepted):conflicts.append('Negative decision evidence requires disposition review')
         for kind in WORK:
             if len({c['date'] for c in work if c['kind']==kind})>1:conflicts.append('Sources disagree on '+kind)
         start=next((c for c in work if c['kind']=='actual_start'),None) or next((c for c in work if c['kind']=='planned_start'),None)
