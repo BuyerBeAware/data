@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "counties": [
+    {
+      "id": "FL-12031",
+      "state": "FL",
+      "name": "Duval County",
+      "geoid": "12031",
+      "gis": [
+        {
+          "id": "jacksonville-capital-points",
+          "authority": "City of Jacksonville capital projects dashboard",
+          "url": "https://maps.coj.net/coj/rest/services/CapitalProjects/CapitalProjects/MapServer/2",
+          "trust_url": "https://www.jacksonville.gov/mayor/transparency-dashboards/infrastructure-public-works/capital-improvement-projects-dashboard",
+          "map_url": "https://maps.coj.net/capitalprojects/",
+          "oid": "OBJECTID",
+          "identity": "OBJECTID",
+          "name": "PROJNAME",
+          "description": "PROJDESC",
+          "status": "PROJPHASE",
+          "link": "NoLink",
+          "fields": [
+            "OBJECTID",
+            "GlobalID",
+            "PROJID",
+            "PROJNAME",
+            "PROJCAT",
+            "PROJPHASE",
+            "PROJLOC",
+            "PROJDESC",
+            "SCOPE",
+            "PROJCOMPLETIONDATE",
+            "PROJDESIGNATION",
+            "EXCLUDED"
+          ]
+        }
+      ],
+      "official_pages": [
+        "https://www.jacksonville.gov/mayor/transparency-dashboards/infrastructure-public-works/capital-improvement-projects-dashboard",
+        "https://www.jacksonville.gov/departments/planning-department/current-planning-division/"
+      ],
+      "news_domains": [
+        "jaxdailyrecord.com",
+        "jaxtoday.org",
+        "news4jax.com",
+        "firstcoastnews.com"
+      ],
+      "queries": [
+        "Jacksonville Duval County development construction project opening",
+        "Jacksonville Duval County capital projects road fire station utilities"
+      ],
+      "agency_queries": [
+        "site:nflroads.com Duval project",
+        "site:jea.com capital project",
+        "site:jtafla.com construction project"
+      ],
+      "coverage_gaps": [
+        "Pilot: official capital-project point layer plus indexed news/community/developer leads only",
+        "Full Jacksonville zoning/building permits and the Beaches/Baldwin municipal systems not integrated",
+        "Agency phase/completion labels require current work-schedule review",
+        "Points are agency representative project areas, not surveyed work limits; no new map pins from this pilot",
+        "63 of310 observed source rows have no GlobalID; pilot identities use official service OBJECTID and are not legal permit numbers or cross-service project matches"
+      ]
+    }
+  ]
+}
