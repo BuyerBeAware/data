@@ -1,0 +1,356 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-01T12:26:37.072479+00:00",
+  "scope": "Experimental multi-source findings; estimates and leads require review. No map, status or schedule fields changed.",
+  "projects": [
+    {
+      "id": "fords-garage-cr210",
+      "title": "Ford\u2019s Garage \u00b7 CR 210",
+      "county": "St Johns County",
+      "claims": [
+        {
+          "id": "0015d18ce882d37c2ffd",
+          "title": "Status: Permit SJC-BP-12515106 for Ford's Garage at 450 County Road 210 W was issued on December 19, 2025, but there is no confirmation construction has begun as of October 2026.",
+          "applicationID": "SJC-BP-12515106",
+          "statement": "Permit SJC-BP-12515106 for Ford's Garage at 450 County Road 210 W was issued on December 19, 2025, but there is no confirmation construction has begun as of October 2026.",
+          "reasoning": "Official records and press coverage confirm the permit issue date. Project trackers note later plan filings but cannot establish the start of construction work.",
+          "uncertainty": "Physical construction status is unknown due to lack of inspection, contractor, or site work evidence in sources. The project may be in an administrative or pre-construction phase.",
+          "date": "",
+          "label": "Unverified lead",
+          "sources": [
+            {
+              "url": "https://www.jaxdailyrecord.com/news/2025/dec/24/fords-garage-permitted-in-beachwalk/",
+              "quote": "St. Johns County issued a permit for auto-themed restaurant Ford\u2019s Garage",
+              "sha256": "a23010844cd4d871baf98214eaece8841eaa34464b45e9c5ddc4c36238746221",
+              "checkedAt": "2026-12-01T12:26:37.072479+00:00",
+              "origin": "jaxdailyrecord.com",
+              "kind": "External report"
+            }
+          ],
+          "review": [
+            "Exact short passage not in independently fetched source",
+            "Exact short passage not in independently fetched source"
+          ],
+          "independentSources": 1
+        },
+        {
+          "id": "1c292a0a5d270aba89d5",
+          "title": "Location: The permitted project is at 450 County Road 210 W, Beachwalk, about two miles east of I-95, in front of Lowe's.",
+          "applicationID": "SJC-BP-12515106",
+          "statement": "The permitted project is at 450 County Road 210 W, Beachwalk, about two miles east of I-95, in front of Lowe's.",
+          "reasoning": "Both the permit database and credible news outlets give the location as 450 County Road 210 W, with additional context on its placement in Beachwalk.",
+          "uncertainty": "While precise placement on the parcel is unresolved, the street address is verified and uncontested.",
+          "date": "",
+          "label": "Unverified lead",
+          "sources": [],
+          "review": [
+            "Exact short passage not in independently fetched source"
+          ],
+          "independentSources": 0
+        },
+        {
+          "id": "6365f3ca6d370793ca30",
+          "title": "Timing: Permit SJC-BP-12515106 was issued December 19, 2025. A project tracker noted restaurant plans filed October 21, 2026, with projected opening between December 2026 and April 2027.",
+          "applicationID": "SJC-BP-12515106",
+          "statement": "Permit SJC-BP-12515106 was issued December 19, 2025. A project tracker noted restaurant plans filed October 21, 2026, with projected opening between December 2026 and April 2027.",
+          "reasoning": "Permit issuance is confirmed by official and media sources; later filings and projected opening are reported by the project tracker.",
+          "uncertainty": "Opening projections are based on typical timelines, not direct evidence of work completed. The actual opening could be later.",
+          "date": "",
+          "label": "Unverified lead",
+          "sources": [],
+          "review": [
+            "Exact short passage not in independently fetched source",
+            "Exact short passage not in independently fetched source"
+          ],
+          "independentSources": 0
+        },
+        {
+          "id": "162c355288924b3c2413",
+          "title": "Identity: The project is an auto-themed Ford's Garage restaurant, documented as 7,438 sq ft, with contractor Ken Franklin Homes, at 450 County Road 210 W.",
+          "applicationID": "SJC-BP-12515106",
+          "statement": "The project is an auto-themed Ford's Garage restaurant, documented as 7,438 sq ft, with contractor Ken Franklin Homes, at 450 County Road 210 W.",
+          "reasoning": "Fact pattern is repeatedly referenced across permit, news, and tracking sites, including named contractor and restaurant size.",
+          "uncertainty": "The exact building footprint on the site remains unresolved; area cited is restaurant interior per permit.",
+          "date": "",
+          "label": "Unverified lead",
+          "sources": [],
+          "review": [
+            "Exact short passage not in independently fetched source"
+          ],
+          "independentSources": 0
+        },
+        {
+          "id": "0902382f1408c2b88bf9",
+          "title": "Status: As of November 2026, plans are approved, but there is no public record of Ford's Garage being built out or open at 450 County Road 210 W.",
+          "applicationID": "SJC-BP-12515106",
+          "statement": "As of November 2026, plans are approved, but there is no public record of Ford's Garage being built out or open at 450 County Road 210 W.",
+          "reasoning": "Project tracker marks 'plans approved' in November 2026, and explicitly says 'nothing we check shows it open yet.' No construction or opening confirmation is found.",
+          "uncertainty": "Public records could still update; no direct evidence from inspections or occupancy issued.",
+          "date": "",
+          "label": "Unverified lead",
+          "sources": [],
+          "review": [
+            "Exact short passage not in independently fetched source"
+          ],
+          "independentSources": 0
+        }
+      ],
+      "sourceErrors": [],
+      "checkedAt": "2026-12-01T12:26:37.072479+00:00",
+      "publicationEligible": false
+    },
+    {
+      "id": "water-lily-family",
+      "title": "Water Lily / Tocoi River Estates",
+      "county": "St Johns County",
+      "claims": [
+        {
+          "id": "a53a8e2bcb247524f08e",
+          "title": "Status: The Planning and Zoning Agency unanimously recommended denial of the Water Lily FLUM amendment; this was an advisory recommendation, not a final county decision.",
+          "applicationID": "COMPAMD2024000005",
+          "statement": "The Planning and Zoning Agency unanimously recommended denial of the Water Lily FLUM amendment; this was an advisory recommendation, not a final county decision.",
+          "reasoning": "The PZA's 5\u20130 vote to recommend denial of COMPAMD 2024-05 Water Lily does not reflect a county commission decision; only an advisory stance for next steps.",
+          "uncertainty": "No record found of a subsequent Board of County Commissioners vote on this application. Recommendations and decisions for later or related applications are separate.",
+          "date": "2025-04-03",
+          "label": "Unverified lead",
+          "sources": [],
+          "review": [
+            "Exact short passage not in independently fetched source"
+          ],
+          "independentSources": 0
+        },
+        {
+          "id": "46163b6de08fcaaadec4",
+          "title": "Status: The Board of County Commissioners denied MAJMOD 2025-07 (Tocoi River Estates, 205 homes) by unanimous 5\u20130 vote.",
+          "applicationID": "MAJMOD2025000007",
+          "statement": "The Board of County Commissioners denied MAJMOD 2025-07 (Tocoi River Estates, 205 homes) by unanimous 5\u20130 vote.",
+          "reasoning": "Official minutes record a Board vote to deny the 205-home Tocoi River Estates application (MAJMOD 2025-07); this is a final BOCC decision for that application only.",
+          "uncertainty": "This denial applies to MAJMOD2025000007 only. The impact on any related or previous filings is unclear and should not be conflated.",
+          "date": "2025-11-04",
+          "label": "Unverified lead",
+          "sources": [],
+          "review": [
+            "Tentative date precision needs review"
+          ],
+          "independentSources": 0
+        },
+        {
+          "id": "c0f6136b8310f368bb9a",
+          "title": "Status: The Tocoi River Estates developer initiated a court challenge to the denial; no public record verifies a court resolution or reversal.",
+          "applicationID": "MAJMOD2025000007",
+          "statement": "The Tocoi River Estates developer initiated a court challenge to the denial; no public record verifies a court resolution or reversal.",
+          "reasoning": "Media reports the developer is 'challenging that decision in court.' There is no record in county minutes or news of a court outcome, so project status remains unresolved.",
+          "uncertainty": "No verifiable source establishes a court outcome or approval following litigation; the timeline and future outcome are unknown.",
+          "date": "2025-12-17",
+          "label": "Unverified lead",
+          "sources": [],
+          "review": [
+            "Source identity does not match this legal application"
+          ],
+          "independentSources": 0
+        },
+        {
+          "id": "b94713d02aadbe19010a",
+          "title": "Timing: A 2038 build-out date for Water Lily was reported as a developer projection, not county approval or binding schedule.",
+          "applicationID": "COMPAMD2024000005",
+          "statement": "A 2038 build-out date for Water Lily was reported as a developer projection, not county approval or binding schedule.",
+          "reasoning": "Press coverage explicitly attributes the 2038 build-out to developer statements, not adopted county timelines or conditions.",
+          "uncertainty": "No official record ties construction or completion to this date; timing should be considered speculative for planning purposes.",
+          "date": "",
+          "label": "Unverified lead",
+          "sources": [],
+          "review": [
+            "Source identity does not match this legal application"
+          ],
+          "independentSources": 0
+        },
+        {
+          "id": "763233960585dccdd709",
+          "title": "Identity: Tocoi River Estates (MAJMOD2025000007) and Water Lily (COMPAMD2024000005) are legally distinct applications, despite similar themes and developer overlap.",
+          "applicationID": "MAJMOD2025000007",
+          "statement": "Tocoi River Estates (MAJMOD2025000007) and Water Lily (COMPAMD2024000005) are legally distinct applications, despite similar themes and developer overlap.",
+          "reasoning": "Filings, decisions, and meeting minutes treat these as separate legal items, not a single application or amendment-to-modification continuum.",
+          "uncertainty": "Public petitions, advocacy, and news sometimes conflate the proposals, but official sources clearly distinguish them by application number and process.",
+          "date": "",
+          "label": "Unverified lead",
+          "sources": [],
+          "review": [
+            "Exact short passage not in independently fetched source",
+            "Exact short passage not in independently fetched source"
+          ],
+          "independentSources": 0
+        },
+        {
+          "id": "water-lily-reviewed-0",
+          "title": "PZA recommended denial of transmittal of the original Water Lily FLUM amendment, 5\u20130. This was a recommendation, not a final county-commission decision.",
+          "applicationID": "COMPAMD2024000005",
+          "statement": "PZA recommended denial of transmittal of the original Water Lily FLUM amendment, 5\u20130. This was a recommendation, not a final county-commission decision.",
+          "reasoning": "Exact reviewed agency record independently rechecked.",
+          "uncertainty": "Different legal applications and recommendations/decisions remain separate. Later court outcome and physical construction schedule are not established.",
+          "date": "2025-04-03",
+          "label": "Confirmed",
+          "sources": [
+            {
+              "url": "https://www.sjcfl.us/wp-content/uploads/2024/11/ada-04.03.25-pza-signed-minutes.pdf",
+              "quote": "",
+              "sha256": "1f276f0df488ec04aee0e5e22963b6ea09c1e2601c5a169d325191d37baf47f7",
+              "checkedAt": "2026-12-01T12:26:37.072479+00:00",
+              "origin": "Agency record",
+              "kind": "Primary source"
+            }
+          ],
+          "review": [],
+          "independentSources": 1
+        },
+        {
+          "id": "water-lily-reviewed-1",
+          "title": "County commissioners denied MAJMOD 2025-07, the revised 205-home Tocoi River Estates proposal, 5\u20130. This decision belongs to that separate application.",
+          "applicationID": "MAJMOD2025000007",
+          "statement": "County commissioners denied MAJMOD 2025-07, the revised 205-home Tocoi River Estates proposal, 5\u20130. This decision belongs to that separate application.",
+          "reasoning": "Exact reviewed agency record independently rechecked.",
+          "uncertainty": "Different legal applications and recommendations/decisions remain separate. Later court outcome and physical construction schedule are not established.",
+          "date": "2025-11-04",
+          "label": "Confirmed",
+          "sources": [
+            {
+              "url": "https://stjohnsclerk.com/wp-content/uploads/2025/11/110425mrbcc.pdf",
+              "quote": "",
+              "sha256": "eb012f90daaf2baadf96660d989a1aa8bcea45739db1dac517c45d8ff9a81ae7",
+              "checkedAt": "2026-12-01T12:26:37.072479+00:00",
+              "origin": "Agency record",
+              "kind": "Primary source"
+            }
+          ],
+          "review": [],
+          "independentSources": 1
+        }
+      ],
+      "sourceErrors": [],
+      "checkedAt": "2026-12-01T12:26:37.072479+00:00",
+      "publicationEligible": false
+    },
+    {
+      "id": "riverfront-plaza-duval",
+      "title": "Riverfront Plaza \u00b7 Jacksonville",
+      "county": "Duval County",
+      "claims": [
+        {
+          "id": "15bc77251aee4debb0bd",
+          "title": "Timing: Phase 1 of Riverfront Plaza opened December 5, 2025, after construction began July 11, 2023.",
+          "applicationID": "DUVAL-RIVERFRONT-PLAZA-PILOT",
+          "statement": "Phase 1 of Riverfront Plaza opened December 5, 2025, after construction began July 11, 2023.",
+          "reasoning": "Multiple official and local sources confirm the start and opening date for Phase 1, referencing both construction commencement and ribbon-cutting events.",
+          "uncertainty": "Phase completion is well-documented; only minor ambiguity is whether any amenities lagged or if any further punchlist-type work remained.",
+          "date": "",
+          "label": "Unverified lead",
+          "sources": [
+            {
+              "url": "https://dia.jacksonville.gov/news/construction-begins-at-riverfront-plaza",
+              "quote": "Construction crews began work Monday, July 11",
+              "sha256": "a772f0305919bd82a975f394a39cf1d26e3282af74b54d6ea808fc96af8ed30e",
+              "checkedAt": "2026-12-01T12:26:37.072479+00:00",
+              "origin": "DIA/City of Jacksonville",
+              "kind": "Primary source"
+            }
+          ],
+          "review": [
+            "Exact short passage not in independently fetched source"
+          ],
+          "independentSources": 1
+        },
+        {
+          "id": "9ec37980ec886387ebea",
+          "title": "Status: Phase 2 construction is scheduled to begin in 2026 and estimated to finish by December 2027 or January 2028, but remains unfunded as of April 2024.",
+          "applicationID": "DUVAL-RIVERFRONT-PLAZA-PILOT",
+          "statement": "Phase 2 construction is scheduled to begin in 2026 and estimated to finish by December 2027 or January 2028, but remains unfunded as of April 2024.",
+          "reasoning": "Phase 2's future dates are cited in official outlooks, but a news source clarifies the project's funding had not been secured as of April 2024.",
+          "uncertainty": "Timelines are contingent on securing funds; delays are likely if funding or approvals stall.",
+          "date": "",
+          "label": "Unverified lead",
+          "sources": [],
+          "review": [
+            "Exact short passage not in independently fetched source",
+            "Passage is not near the project identity"
+          ],
+          "independentSources": 0
+        },
+        {
+          "id": "b769f8b80cc864d1f9a9",
+          "title": "Location: Riverfront Plaza occupies the former Jacksonville Landing site on the Northbank of downtown Jacksonville.",
+          "applicationID": "DUVAL-RIVERFRONT-PLAZA-PILOT",
+          "statement": "Riverfront Plaza occupies the former Jacksonville Landing site on the Northbank of downtown Jacksonville.",
+          "reasoning": "Official sources and local coverage describe the siting relative to the Landing and Northbank waterfront.",
+          "uncertainty": "No meaningful uncertainty; this is corroborated in all project documentation.",
+          "date": "",
+          "label": "Unverified lead",
+          "sources": [
+            {
+              "url": "https://www.jaxdailyrecord.com/news/2024/apr/10/citizens-call-for-preserving-more-green-space-at-riverfront-plaza/",
+              "quote": "Riverfront Plaza is the park at the former site of The Jacksonville Landing.",
+              "sha256": "cb054c89f8ed84fd8370de00d9ef52c18d49443bd2a146bcdf6ce605808b7c63",
+              "checkedAt": "2026-12-01T12:26:37.072479+00:00",
+              "origin": "Jax Daily Record",
+              "kind": "External report"
+            }
+          ],
+          "review": [
+            "Exact short passage not in independently fetched source"
+          ],
+          "independentSources": 1
+        },
+        {
+          "id": "fcd657b43d152944c7e9",
+          "title": "Status: A proposed restaurant pad (~19,000 sq ft) is set for lease disposition with DIA constructing the shell; separate mixed-use tower plans are conceptually approved but lack final approvals.",
+          "applicationID": "DUVAL-RIVERFRONT-PLAZA-PILOT",
+          "statement": "A proposed restaurant pad (~19,000 sq ft) is set for lease disposition with DIA constructing the shell; separate mixed-use tower plans are conceptually approved but lack final approvals.",
+          "reasoning": "DIA action and public records confirm intent to lease a restaurant site as well as status of a larger private development still pending.",
+          "uncertainty": "Restaurant operator not yet selected; tower proposal has only conceptual approval, no set timeline or certainty it will proceed.",
+          "date": "",
+          "label": "Unverified lead",
+          "sources": [],
+          "review": [
+            "Exact short passage not in independently fetched source",
+            "KeyError"
+          ],
+          "independentSources": 0
+        },
+        {
+          "id": "b5d99d89c0af50dc251b",
+          "title": "Identity: Phase 1 park amenities include an elevated playground atop a pavilion building, event lawn, restrooms, improved riverwalk, plaza, and caf\u00e9 space.",
+          "applicationID": "DUVAL-RIVERFRONT-PLAZA-PILOT",
+          "statement": "Phase 1 park amenities include an elevated playground atop a pavilion building, event lawn, restrooms, improved riverwalk, plaza, and caf\u00e9 space.",
+          "reasoning": "Multiple official descriptions of Phase 1 enumerate these features and align closely.",
+          "uncertainty": "The caf\u00e9 space is present but may not be fully open yet; essential amenities confirmed.",
+          "date": "",
+          "label": "Unverified lead",
+          "sources": [
+            {
+              "url": "https://dia.jacksonville.gov/news/jacksonville-debuts-first-phase-of-riverfront-plaza",
+              "quote": "playground on top of a pavilion building, an event lawn, improved Riverwalk, plaza space",
+              "sha256": "16750350c59bbfb5979b606c23400712282dc1939a28e444846b1f3f88972a32",
+              "checkedAt": "2026-12-01T12:26:37.072479+00:00",
+              "origin": "DIA",
+              "kind": "Primary source"
+            }
+          ],
+          "review": [
+            "Exact short passage not in independently fetched source"
+          ],
+          "independentSources": 1
+        }
+      ],
+      "sourceErrors": [
+        {
+          "url": "https://dia.jacksonville.gov/cms/getattachment/fc7048ef-37a5-4047-89b1-473b566dff28/R-2022-02-08-BID-and-CRA-Adoption-EXECUTED?utm_source=openai#page=142",
+          "reason": "Source exceeds pilot byte budget"
+        },
+        {
+          "url": "https://invest.dtjax.com/poi/riverfront-plaza-pad-b/?utm_source=openai",
+          "reason": "HTTPError"
+        }
+      ],
+      "checkedAt": "2026-12-01T12:26:37.072479+00:00",
+      "publicationEligible": false
+    }
+  ]
+}
