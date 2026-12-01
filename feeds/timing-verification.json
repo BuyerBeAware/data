@@ -352,26 +352,443 @@
       "searchIdentities": [
         "FL-12019:clay-bonded-roads:5:1"
       ]
+    },
+    "FL-12019:clay-zoning-ordinances:PUD -0923-00012:3116": {
+      "fingerprint": "5cfecee22fe90de48e8bedc6c8b557579c83f96a57b619f62d5fc12ca0c6fcdb",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: PUD -0923-00012",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-01T03:54:32.246157+00:00",
+      "nextCheckAt": "2026-12-02T03:54:32.246157+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:PUD -0923-00012:3116",
+        "PUD -0923-00012"
+      ]
+    },
+    "FL-12035:palm-coast-capital:2c9e7b63-4684-49a1-b5d1-027790a02458:8": {
+      "fingerprint": "530d625e8de67245b2998b44ffa86f06d70c8a9f7947b626cb358f71fc676b27",
+      "countyID": "FL-12035",
+      "title": "London Waterway Expansion",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-01T03:54:32.246157+00:00",
+      "nextCheckAt": "2026-12-02T03:54:32.246157+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:2c9e7b63-4684-49a1-b5d1-027790a02458:8",
+        "2c9e7b63-4684-49a1-b5d1-027790a02458"
+      ]
+    },
+    "COMM2026000098": {
+      "fingerprint": "5fe97a8e5ba2336a437702881eb86f4934ff3af67bd16119e0a0df16f63025a7",
+      "countyID": "FL-12109",
+      "title": "Medical Examiner Building Addition",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-01T03:54:32.246157+00:00",
+      "nextCheckAt": "2026-12-02T03:54:32.246157+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "COMM2026000098",
+        "COMM 2026-98",
+        "COMM 2026-098"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:PUD 24-0002:3124": {
+      "fingerprint": "2341d11d6d1902294d92449eb8bce9ad528179b9eeab49ed7f0e011eac100b8c",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: PUD 24-0002",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-01T03:54:32.246157+00:00",
+      "nextCheckAt": "2026-12-02T03:54:32.246157+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:PUD 24-0002:3124",
+        "PUD 24-0002"
+      ]
+    },
+    "FL-12035:palm-coast-capital:391705c8-52c8-4ea7-9068-ea53e74a7c78:496": {
+      "fingerprint": "ca0f75597ed25835d799783bcaf669cdf52cf29e2552d26368ca9e55460f28ae",
+      "countyID": "FL-12035",
+      "title": "WTF #3 Plant Expansion to 3.0 - 6.0 MGD",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-01T03:54:32.246157+00:00",
+      "nextCheckAt": "2026-12-02T03:54:32.246157+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:391705c8-52c8-4ea7-9068-ea53e74a7c78:496",
+        "391705c8-52c8-4ea7-9068-ea53e74a7c78"
+      ]
+    },
+    "COMM2026000099": {
+      "fingerprint": "5b7c772fdd82f0c20c6790499f44e85808525a9a4eb59a044334bf183ae2fe90",
+      "countyID": "FL-12109",
+      "title": "Encompass Health Rehabilitation Hospital of St. Augustine Expansion",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-01T03:54:32.246157+00:00",
+      "nextCheckAt": "2026-12-02T03:54:32.246157+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "COMM2026000099",
+        "COMM 2026-99",
+        "COMM 2026-099"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:PUD 24-0003:3115": {
+      "fingerprint": "b22ea498ae1fb024b475df1628ddf21f7913727b520402eaa10863d046778bef",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: PUD 24-0003",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-01T03:54:32.246157+00:00",
+      "nextCheckAt": "2026-12-02T03:54:32.246157+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:PUD 24-0003:3115",
+        "PUD 24-0003"
+      ]
+    },
+    "FL-12035:palm-coast-capital:6f21b460-4eb7-48bc-817a-ab2fac9e2cfc:476": {
+      "fingerprint": "2542d33155108cda2e5a42b074d2fac6efb60a2fbff03073dde3c962f074fefa",
+      "countyID": "FL-12035",
+      "title": "Upgrade PS 57-4",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-01T03:54:32.246157+00:00",
+      "nextCheckAt": "2026-12-02T03:54:32.246157+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:6f21b460-4eb7-48bc-817a-ab2fac9e2cfc:476",
+        "6f21b460-4eb7-48bc-817a-ab2fac9e2cfc"
+      ]
+    },
+    "ENCERT2026000014": {
+      "fingerprint": "18227c47d91c34e297270f399ae75caafa9a48295815f039ebc955a0ea5bbce2",
+      "countyID": "FL-12109",
+      "title": "Agricultural Enclave Certification (Osceola Lakes North) (WITHDRAWN)",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-01T03:54:32.246157+00:00",
+      "nextCheckAt": "2026-12-02T03:54:32.246157+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "ENCERT2026000014",
+        "ENCERT 2026-14",
+        "ENCERT 2026-014"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:PUD 25-0001:3139": {
+      "fingerprint": "87e4b197b8e1188d441dcf9b6d2df6baf574987bfd4d9e41c4677c113e5c484f",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: PUD 25-0001",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-01T03:54:32.246157+00:00",
+      "nextCheckAt": "2026-12-02T03:54:32.246157+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:PUD 25-0001:3139",
+        "PUD 25-0001"
+      ]
+    },
+    "FL-12035:palm-coast-capital:7a1852a9-10ff-42ff-ae4f-a6033b627807:135": {
+      "fingerprint": "2c3b889c393f3d5b4c143bcc2989e65c48a823ee6cfee9e497f10827572f354c",
+      "countyID": "FL-12035",
+      "title": "Citation Pkwy. Improvements",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-01T03:54:32.246157+00:00",
+      "nextCheckAt": "2026-12-02T03:54:32.246157+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:7a1852a9-10ff-42ff-ae4f-a6033b627807:135",
+        "7a1852a9-10ff-42ff-ae4f-a6033b627807"
+      ]
+    },
+    "ENCERT2026000015": {
+      "fingerprint": "7ebf645820dcaa7722094682af981343081c83b493db6b3f3b022a70c8b86ee1",
+      "countyID": "FL-12109",
+      "title": "Agricultural Enclave Certification (Osceola Lakes South) (WITHDRAWN)",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-01T03:54:32.246157+00:00",
+      "nextCheckAt": "2026-12-02T03:54:32.246157+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "ENCERT2026000015",
+        "ENCERT 2026-15",
+        "ENCERT 2026-015"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:PUD 25-0002:3137": {
+      "fingerprint": "eff752974aeb23f4f6b587f19ab190b4358b1482edfaaafdccaa3ef74735541c",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: PUD 25-0002",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-01T03:54:32.246157+00:00",
+      "nextCheckAt": "2026-12-02T03:54:32.246157+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:PUD 25-0002:3137",
+        "PUD 25-0002"
+      ]
+    },
+    "FL-12035:palm-coast-capital:89206d6c-65e6-4c9c-b5fe-c0f4c5ab2467:455": {
+      "fingerprint": "3cc9b1af918bf8fe85b9166e546fad7a290d809952ce6ed786f38ef5c68b15c4",
+      "countyID": "FL-12035",
+      "title": "(Developer) Water Main Ext- OKR S Widening Ph 2 (Oak Trails to Southern Spray Field Entrance)",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-01T03:54:32.246157+00:00",
+      "nextCheckAt": "2026-12-02T03:54:32.246157+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:89206d6c-65e6-4c9c-b5fe-c0f4c5ab2467:455",
+        "89206d6c-65e6-4c9c-b5fe-c0f4c5ab2467"
+      ]
+    },
+    "MAJMOD2026000011": {
+      "fingerprint": "0c08cf1421723de39d01e96c4cf87219f6988957da9c3c47626a59ceb9219a0f",
+      "countyID": "FL-12109",
+      "title": "Hanania Auto Group",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-01T03:54:32.246157+00:00",
+      "nextCheckAt": "2026-12-02T03:54:32.246157+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "MAJMOD2026000011",
+        "MAJMOD 2026-11",
+        "MAJMOD 2026-011"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:PUD 25-0006:3148": {
+      "fingerprint": "61b07967381bc7d5de424661817b088e367bb34148f2519eb6583a1c4ce04f0a",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: PUD 25-0006",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-01T03:54:32.246157+00:00",
+      "nextCheckAt": "2026-12-02T03:54:32.246157+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:PUD 25-0006:3148",
+        "PUD 25-0006"
+      ]
+    },
+    "FL-12035:palm-coast-capital:a537fdc1-a7e5-4d6e-9fa4-97bb34239499:403": {
+      "fingerprint": "864df25ab53117b02e21c4743608e2a1ade598ef2e3d6f22da93a527ccc1c4ad",
+      "countyID": "FL-12035",
+      "title": "WWTP 1 - Odor Control System",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-01T03:54:32.246157+00:00",
+      "nextCheckAt": "2026-12-02T03:54:32.246157+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:a537fdc1-a7e5-4d6e-9fa4-97bb34239499:403",
+        "a537fdc1-a7e5-4d6e-9fa4-97bb34239499"
+      ]
+    },
+    "MDP2026000039": {
+      "fingerprint": "0d60658c496a138442f37e33ca77e8a94feede9e2af75f76cba99d8b3301bb4a",
+      "countyID": "FL-12109",
+      "title": "Encompass Health Expansion",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-01T03:54:32.246157+00:00",
+      "nextCheckAt": "2026-12-02T03:54:32.246157+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "MDP2026000039",
+        "MDP 2026-39",
+        "MDP 2026-039"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:PUD 25-0008:3150": {
+      "fingerprint": "9e50ba13ac42f2ca78e15f8fd72a0094f15256e5b220ca40cbc822ced82c1a3a",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: PUD 25-0008",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-01T03:54:32.246157+00:00",
+      "nextCheckAt": "2026-12-02T03:54:32.246157+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:PUD 25-0008:3150",
+        "PUD 25-0008"
+      ]
+    },
+    "FL-12035:palm-coast-capital:c68a0aee-2d9e-4b5d-b6c6-b88a3549625f:411": {
+      "fingerprint": "f93491d6738b3d30a24ebd0d031dce874de1a70b783f448aebaebd21b2ffc3d3",
+      "countyID": "FL-12035",
+      "title": "WTP 2 - Filtrate Ammonia Reduction",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-01T03:54:32.246157+00:00",
+      "nextCheckAt": "2026-12-02T03:54:32.246157+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:c68a0aee-2d9e-4b5d-b6c6-b88a3549625f:411",
+        "c68a0aee-2d9e-4b5d-b6c6-b88a3549625f"
+      ]
+    },
+    "MODCP2026000088": {
+      "fingerprint": "9392a6e98ea74e8f7fcf1622042675a5df15edcf9b9ce0d1afb8db87bba088d4",
+      "countyID": "FL-12109",
+      "title": "Church of Eleven22 - Utility Tie-In",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-01T03:54:32.246157+00:00",
+      "nextCheckAt": "2026-12-02T03:54:32.246157+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "MODCP2026000088",
+        "MODCP 2026-88",
+        "MODCP 2026-088"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:PUD 25-009:3169": {
+      "fingerprint": "bb5b052f1ac1d84e8bf31e3c60699a35afa54bbf75de547e43235d53e6f5108b",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: PUD 25-009",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-01T03:54:32.246157+00:00",
+      "nextCheckAt": "2026-12-02T03:54:32.246157+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:PUD 25-009:3169",
+        "PUD 25-009"
+      ]
+    },
+    "FL-12035:palm-coast-capital:cd786fc0-852a-4e3c-8919-dc4c88d047ab:453": {
+      "fingerprint": "da70c725d197c1a1a6320cbcf946bdcd512377b6002206cb73e25d87d911b61a",
+      "countyID": "FL-12035",
+      "title": "Existing Fire Station 22 Renovation and Parking Expansion",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-01T03:54:32.246157+00:00",
+      "nextCheckAt": "2026-12-02T03:54:32.246157+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:cd786fc0-852a-4e3c-8919-dc4c88d047ab:453",
+        "cd786fc0-852a-4e3c-8919-dc4c88d047ab"
+      ]
+    },
+    "MODCP2026000136": {
+      "fingerprint": "22e1723fc837077df3229393bcdc7991706c1edb93a4083747c70ac9c0320e11",
+      "countyID": "FL-12109",
+      "title": "AdventHealth St. Johns Freestanding Emergency Department",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-01T03:54:32.246157+00:00",
+      "nextCheckAt": "2026-12-02T03:54:32.246157+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "MODCP2026000136",
+        "MODCP 2026-136"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:PUD 26-0001:3159": {
+      "fingerprint": "e16d04a5d47abb1b275cffcab8fa5b385c989e1e13d1a4b071f14e36f7756e12",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: PUD 26-0001",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-01T03:54:32.246157+00:00",
+      "nextCheckAt": "2026-12-02T03:54:32.246157+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:PUD 26-0001:3159",
+        "PUD 26-0001"
+      ]
+    },
+    "FL-12035:palm-coast-capital:67e9918b-aff6-4b6d-a1b0-fe53aba19c94:171": {
+      "fingerprint": "87b47e20cfdc671461311fdf170afc454293fd87d9fe38df332e6176aa0066d2",
+      "countyID": "FL-12035",
+      "title": "Waterfront Park - Water Access Ph 2 Park7.6.26g Lot",
+      "state": "verified_work_dates",
+      "checkedAt": "2026-12-01T03:54:32.246157+00:00",
+      "nextCheckAt": "2026-12-08T03:54:32.246157+00:00",
+      "accepted": [
+        {
+          "applicationID": "FL-12035:palm-coast-capital:67e9918b-aff6-4b6d-a1b0-fe53aba19c94:171",
+          "kind": "actual_completion",
+          "date": "2026-09-30",
+          "phase": "construction",
+          "sourceURL": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&returnGeometry=false&f=json",
+          "quote": "Dedicated agency phase and actual completion fields.",
+          "checkedAt": "2026-12-01T03:54:32.246157+00:00",
+          "sourceSHA256": "cb412306d36336765161c108729d2d5423bfd16b977875b845badbc6bf8d65f7",
+          "method": "official_structured_phase_dates",
+          "fields": {
+            "GlobalID": "67e9918b-aff6-4b6d-a1b0-fe53aba19c94",
+            "projphase": "Complete",
+            "phasestatus": "Complete",
+            "actstart": 1763614800000,
+            "actend": 1790789109166
+          }
+        }
+      ],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:67e9918b-aff6-4b6d-a1b0-fe53aba19c94:171",
+        "67e9918b-aff6-4b6d-a1b0-fe53aba19c94"
+      ]
     }
   },
-  "generatedAt": "2026-11-30T13:05:31.004604+00:00",
+  "generatedAt": "2026-12-01T03:54:32.246157+00:00",
   "lastRun": {
-    "aiRequested": true,
-    "aiStatus": "working",
-    "aiProjectsAttempted": 1,
+    "aiRequested": false,
+    "aiStatus": "not_requested",
+    "aiProjectsAttempted": 0,
     "model": "gpt-4.1",
-    "selected": 1,
-    "processed": 1,
+    "selected": 25,
+    "processed": 26,
     "textSourcesChecked": 0,
     "structuredSourceChecks": [
       {
         "sourceURL": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&returnGeometry=false&f=json",
         "status": "checked",
-        "sourceSHA256": "19f391ad49c7fc5a949c683b6d78dd4a3f6aad26dc4f50c463133b4d31b553fd"
+        "sourceSHA256": "cb412306d36336765161c108729d2d5423bfd16b977875b845badbc6bf8d65f7"
       }
     ],
     "outcomes": {
-      "no_work_schedule_found_in_checked_sources": 1
+      "awaiting_ai_research": 25,
+      "verified_work_dates": 1
     },
     "mapCoordinatesChanged": 0,
     "policy": "No schedule is invented. Application events are separate from physical work; accepted work claims need exact identity and phase evidence."
