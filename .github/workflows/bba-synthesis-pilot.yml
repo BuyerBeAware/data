@@ -1,0 +1,56 @@
+name: BBA Multi-source Synthesis Pilot
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: Projects to synthesize (1 to3, paid API)
+        type: number
+        default: 3
+permissions:
+  contents: write
+concurrency:
+  group: synthesis-pilot
+  cancel-in-progress: false
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Test research and pin safety rules
+        run: python -m unittest discover -s scripts -p 'test_*.py'
+      - name: Synthesize bounded review findings
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          PILOT_LIMIT: ${{ inputs.limit }}
+        run: python scripts/bba_synthesis_pilot.py --limit "$PILOT_LIMIT"
+      - name: First Duval pass using existing county agents
+        run: python scripts/bba_county_discovery.py --county FL-12031 --config config/duval-pilot.json
+      - name: Protect every existing map and production file
+        if: always()
+        run: git diff --exit-code -- projects.json feeds
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bba-synthesis-duval-pilot
+          path: research-output
+          retention-days: 30
+      - name: Save review report for inspection (no map publication)
+        run: |
+          mkdir -p research-reports/pilot
+          cp research-output/synthesis-pilot.json research-reports/pilot/
+          cp research-output/county-discovery/FL-12031.review.json research-reports/pilot/
+          cp research-output/county-discovery/FL-12031.pin-candidates.json research-reports/pilot/
+          git config user.name 'BBA Research Pilot'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- research-reports/pilot
+          if ! git diff --cached --quiet; then
+            git commit -m "Save multi-source findings and Duval pilot review"
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
+          fi
