@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "projects": [
+    {
+      "id": "fords-garage-cr210",
+      "title": "Ford’s Garage · CR 210",
+      "county": "St Johns County",
+      "applicationIDs": [
+        "SJC-BP-12515106"
+      ],
+      "identityAnchors": {
+        "SJC-BP-12515106": [
+          [
+            "12515106"
+          ],
+          [
+            "Ford",
+            "Garage",
+            "210"
+          ]
+        ]
+      },
+      "primaryHosts": [
+        "webapp.sjcfl.us",
+        "fordsgarageusa.com",
+        "www.fordsgarageusa.com"
+      ],
+      "seedSources": [
+        "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12515106&PopUp=1"
+      ],
+      "context": "Restaurant 7438 SF ( FORD'S GARAGE ) Site: 450 COUNTY ROAD 210 W. Permit issued 2025-12-19. Exact restaurant footprint is unresolved; do not infer one from a broad multipart parcel."
+    },
+    {
+      "id": "water-lily-family",
+      "title": "Water Lily / Tocoi River Estates",
+      "county": "St Johns County",
+      "applicationIDs": [
+        "COMPAMD2024000005",
+        "MAJMOD2025000007"
+      ],
+      "identityAnchors": {
+        "COMPAMD2024000005": [
+          [
+            "COMPAMD",
+            "2024-05",
+            "Water Lily"
+          ],
+          [
+            "COMPAMD2024000005"
+          ]
+        ],
+        "MAJMOD2025000007": [
+          [
+            "MAJMOD",
+            "2025-07",
+            "Tocoi"
+          ],
+          [
+            "MAJMOD2025000007"
+          ]
+        ]
+      },
+      "primaryHosts": [
+        "www.sjcfl.us",
+        "sjcfl.us",
+        "stjohnsclerk.com"
+      ],
+      "seedSources": [
+        "https://www.sjcfl.us/wp-content/uploads/2024/11/ada-04.03.25-pza-signed-minutes.pdf",
+        "https://stjohnsclerk.com/wp-content/uploads/2025/11/110425mrbcc.pdf",
+        "https://www.actionnewsjax.com/news/local/developer-is-taking-legal-action-after-st-johns-county-denied-planned-rural-development/KHODM6NFKBFWLGTEJ3BWGKZO4U/?outputType=amp"
+      ],
+      "context": "Related proposal names and applications are shown separately. The original proposal’s reported 2038 build-out target is historical, not a current approved construction schedule. Current litigation outcome and later approvals remain unverified.",
+      "verifiedFacts": [
+        {
+          "id": "water-lily-reviewed-0",
+          "statement": "PZA recommended denial of transmittal of the original Water Lily FLUM amendment, 5–0. This was a recommendation, not a final county-commission decision.",
+          "applicationID": "COMPAMD2024000005",
+          "url": "https://www.sjcfl.us/wp-content/uploads/2024/11/ada-04.03.25-pza-signed-minutes.pdf",
+          "date": "2025-04-03",
+          "requiredTerms": [
+            "recommend denial of the transmittal of COMPAMD 2024-05 Water Lily",
+            "carries 5/0"
+          ],
+          "uncertainty": "Different legal applications and recommendations/decisions remain separate. Later court outcome and physical construction schedule are not established."
+        },
+        {
+          "id": "water-lily-reviewed-1",
+          "statement": "County commissioners denied MAJMOD 2025-07, the revised 205-home Tocoi River Estates proposal, 5–0. This decision belongs to that separate application.",
+          "applicationID": "MAJMOD2025000007",
+          "url": "https://stjohnsclerk.com/wp-content/uploads/2025/11/110425mrbcc.pdf",
+          "date": "2025-11-04",
+          "requiredTerms": [
+            "carried 5/0, to deny MAJMOD 2025-07",
+            "205-unit residential subdivision"
+          ],
+          "uncertainty": "Different legal applications and recommendations/decisions remain separate. Later court outcome and physical construction schedule are not established."
+        }
+      ]
+    },
+    {
+      "id": "riverfront-plaza-duval",
+      "title": "Riverfront Plaza · Jacksonville",
+      "county": "Duval County",
+      "applicationIDs": [
+        "DUVAL-RIVERFRONT-PLAZA-PILOT"
+      ],
+      "identityAnchors": {
+        "DUVAL-RIVERFRONT-PLAZA-PILOT": [
+          [
+            "Riverfront",
+            "Plaza",
+            "Jacksonville"
+          ]
+        ]
+      },
+      "primaryHosts": [
+        "www.jacksonville.gov",
+        "jacksonville.gov",
+        "dia.jacksonville.gov",
+        "maps.coj.net"
+      ],
+      "seedSources": [
+        "https://maps.coj.net/capitalprojects/"
+      ],
+      "context": "First Duval synthesis sample. Distinguish park phases, private pad development, playground, restaurant and opening. This pilot ID is a research case, not a permit or approval number."
+    }
+  ]
+}
