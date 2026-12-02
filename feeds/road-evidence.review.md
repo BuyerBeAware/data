@@ -1,6 +1,6 @@
 # BBA road evidence review
 
-Generated: 2026-12-01T00:11:23.395162+00:00
+Generated: 2026-12-02T09:11:28.744561+00:00
 
 Source-specific project schedules are subject to change. These are review records; construction activity and map locations are not established by this report. Funding/approval years are not work dates.
 
@@ -26,6 +26,7 @@ Source-specific project schedules are subject to change. These are review record
 | [SR 16 from IGP to I-95 PDE Study](https://nflroads.com/ProjectDetails.aspx?p=5615) | TBD | TBD | 210447-5-32-01 | Verify exact project geometry and construction phase |
 | [SR A1A Trail](https://nflroads.com/ProjectDetails.aspx?p=5601) | TBD | TBD | 447736-1 | Verify exact project geometry and construction phase |
 | [State Road 16 at Green Acres Road Proposed Median Modification](https://nflroads.com/ProjectDetails.aspx?p=6128) | Spring 2027 | Spring 2028 | Not stated | Resolve official financial ID |
+| [State Road 230 from St. Clair Street to State Road 16 resurfacing](https://nflroads.com/ProjectDetails.aspx?p=6146) | Early 2027 | Fall 2027 | 208203-3, 424482-3 | Multiple financial IDs; schedule is not automatically assigned to each phase |
 | [State Road A1A (Avenida Menendez) at State Road 5A (King Street/Cathedral Place) Intersection Improvement](https://nflroads.com/ProjectDetails.aspx?p=5602) | TBD | TBD | 430897-4 | Verify exact project geometry and construction phase |
 | [State Road A1A from E Magnolia Avenue to Flagler County line resurfacing](https://nflroads.com/ProjectDetails.aspx?p=6118) | Late 2026 | TBD | 210265-9 | Verify exact project geometry and construction phase |
 | [State Road A1A from Gnarled Oaks Drive to the Duval County line Proposed Operational Improvements](https://nflroads.com/ProjectDetails.aspx?p=6105) | TBD | TBD | 210404-4 | Verify exact project geometry and construction phase |
