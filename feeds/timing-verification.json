@@ -768,27 +768,403 @@
         "FL-12035:palm-coast-capital:67e9918b-aff6-4b6d-a1b0-fe53aba19c94:171",
         "67e9918b-aff6-4b6d-a1b0-fe53aba19c94"
       ]
+    },
+    "FL-12019:clay-zoning-ordinances:PUD 26-0002:3158": {
+      "fingerprint": "da8ba451bf9f2f3c3bacf2e0c0becae3b86cb1bade42664da1008e572396da36",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: PUD 26-0002",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+      "nextCheckAt": "2026-12-03T11:50:42.219162+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:PUD 26-0002:3158",
+        "PUD 26-0002"
+      ]
+    },
+    "FL-12035:palm-coast-capital:d0a701f2-b639-4a7c-984f-e7febb1230e3:472": {
+      "fingerprint": "a28d29e94ff2b286e7970f03ae186df551412de2a56768fb310ac38dd1891fb7",
+      "countyID": "FL-12035",
+      "title": "A1A Force Main Extension to Marineland (Phase 2)",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+      "nextCheckAt": "2026-12-03T11:50:42.219162+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:d0a701f2-b639-4a7c-984f-e7febb1230e3:472",
+        "d0a701f2-b639-4a7c-984f-e7febb1230e3"
+      ]
+    },
+    "MODCP2026000148": {
+      "fingerprint": "fe154b3b22c9fdabb056bddf55c09720613bd8320ac328d7525d9e90482e1454",
+      "countyID": "FL-12109",
+      "title": "Ayla's Acres",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+      "nextCheckAt": "2026-12-03T11:50:42.219162+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "MODCP2026000148",
+        "MODCP 2026-148"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:PUD 26-0003:3161": {
+      "fingerprint": "09d7f76fc0b034f3c5a0f5507e698938d7ce68083288d492a35406c28428e911",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: PUD 26-0003",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+      "nextCheckAt": "2026-12-03T11:50:42.219162+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:PUD 26-0003:3161",
+        "PUD 26-0003"
+      ]
+    },
+    "FL-12035:palm-coast-capital:f117e096-04e2-4214-b870-e339102e79e2:404": {
+      "fingerprint": "e584d19a194f2f5f27bf439940ab945d55e90da8afa11898044ac203c00048d6",
+      "countyID": "FL-12035",
+      "title": "WWTP 1 - Electrical Upgrades Study",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+      "nextCheckAt": "2026-12-03T11:50:42.219162+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:f117e096-04e2-4214-b870-e339102e79e2:404",
+        "f117e096-04e2-4214-b870-e339102e79e2"
+      ]
+    },
+    "NZVAR2026000029": {
+      "fingerprint": "039e8a063d501b94b8437257b16acd92e07c2226452c562ae4c7990570a599bb",
+      "countyID": "FL-12109",
+      "title": "Ascension St Vincent's",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+      "nextCheckAt": "2026-12-03T11:50:42.219162+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "NZVAR2026000029",
+        "NZVAR 2026-29",
+        "NZVAR 2026-029"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:PUD 26-0006:3168": {
+      "fingerprint": "29bb4bfc6855290a7eb7f3ef4a85949bd732753a406adc38cb5a8330014dc9bf",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: PUD 26-0006",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+      "nextCheckAt": "2026-12-03T11:50:42.219162+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:PUD 26-0006:3168",
+        "PUD 26-0006"
+      ]
+    },
+    "FL-12035:palm-coast-capital:fb5a9845-06b1-45d1-8e67-8ee50646c9bc:398": {
+      "fingerprint": "089a0b88a575879edaeede1994fc38b3c3d891015619c5e88fa3845a8fb76f88",
+      "countyID": "FL-12035",
+      "title": "(Seminole Palm CDD) - WTF#2 - Citation Blvd Ext (WTF#2 to Seminole Woods)",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+      "nextCheckAt": "2026-12-03T11:50:42.219162+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:fb5a9845-06b1-45d1-8e67-8ee50646c9bc:398",
+        "fb5a9845-06b1-45d1-8e67-8ee50646c9bc"
+      ]
+    },
+    "REZ2026000015": {
+      "fingerprint": "f2bf4e38a9d701ec6250f18df084fb65f88d9c5ac4e8b6da82a7622bc3752048",
+      "countyID": "FL-12109",
+      "title": "1245 Pine Island Road",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+      "nextCheckAt": "2026-12-03T11:50:42.219162+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "REZ2026000015",
+        "REZ 2026-15",
+        "REZ 2026-015"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:PUD 26-0007:3173": {
+      "fingerprint": "a70a45f0ca765161bf0943c5a9992ca48839075a68bac50ffccf764bf06f4954",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: PUD 26-0007",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+      "nextCheckAt": "2026-12-03T11:50:42.219162+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:PUD 26-0007:3173",
+        "PUD 26-0007"
+      ]
+    },
+    "FL-12035:palm-coast-planning:5806:340": {
+      "fingerprint": "391b7ac4c1b1574c5cf54cd4d4ee0c97059e06d76a68cdc9d544aa5a3400466c",
+      "countyID": "FL-12035",
+      "title": "Fire Station 22",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+      "nextCheckAt": "2026-12-03T11:50:42.219162+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-planning:5806:340"
+      ]
+    },
+    "SJC-BP-12604717": {
+      "fingerprint": "19ab6d7fb7ac417305b54768d0485d62dcb41c69963ddfc103ee3416657278d0",
+      "countyID": "FL-12109",
+      "title": "QSH Behavioral Health Hospital Renovation",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+      "nextCheckAt": "2026-12-03T11:50:42.219162+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12604717",
+        "12604717"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:PUD 26-0008:3171": {
+      "fingerprint": "99530f59966e8368a07d2b7200665043db14cba726f047f344dd664c766a9e7c",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: PUD 26-0008",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+      "nextCheckAt": "2026-12-03T11:50:42.219162+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:PUD 26-0008:3171",
+        "PUD 26-0008"
+      ]
+    },
+    "FL-12035:palm-coast-planning:5909:341": {
+      "fingerprint": "ecb7740fb93731656558711ecc43cd9cc21c74b2f1aee2e4eaa0d3559f7af85e",
+      "countyID": "FL-12035",
+      "title": "Fire Station 26",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+      "nextCheckAt": "2026-12-03T11:50:42.219162+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-planning:5909:341"
+      ]
+    },
+    "ZVAR2026000030": {
+      "fingerprint": "6f50fdd220f86c35abe82a3d28c05534fc0c44be6910562599e68683257da6fa",
+      "countyID": "FL-12109",
+      "title": "Hays Variance (3420 Coastal Highway)",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+      "nextCheckAt": "2026-12-03T11:50:42.219162+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "ZVAR2026000030",
+        "ZVAR 2026-30",
+        "ZVAR 2026-030"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:PUD 26-0009:3172": {
+      "fingerprint": "2803ffe08592ea6754e9d847eeac92277ee82080c652eda18a4f1f78fffd4155",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: PUD 26-0009",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+      "nextCheckAt": "2026-12-03T11:50:42.219162+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:PUD 26-0009:3172",
+        "PUD 26-0009"
+      ]
+    },
+    "FL-12035:flagler-development:0004d0ae-40b6-4264-8afd-212708bb420e:146": {
+      "fingerprint": "76ebe0411e8b1de5878db3461d67df2f23e94e141535e59766b5f504c6bd786d",
+      "countyID": "FL-12035",
+      "title": "Wexford Cove",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+      "nextCheckAt": "2026-12-03T11:50:42.219162+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:0004d0ae-40b6-4264-8afd-212708bb420e:146",
+        "0004d0ae-40b6-4264-8afd-212708bb420e"
+      ]
+    },
+    "ZVAR2026000034": {
+      "fingerprint": "fb5232d98cc348c43504df09ada1bd27a67dcdd3cbdc1821dd7988ba01022aad",
+      "countyID": "FL-12109",
+      "title": "Dufresne Residence",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+      "nextCheckAt": "2026-12-03T11:50:42.219162+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "ZVAR2026000034",
+        "ZVAR 2026-34",
+        "ZVAR 2026-034"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:PUD 26-0010:3155": {
+      "fingerprint": "1413ca4a9801f99d2c0cd681e0e7391db749119e2c6cb38e2d71aa9d2a366462",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: PUD 26-0010",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+      "nextCheckAt": "2026-12-03T11:50:42.219162+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:PUD 26-0010:3155",
+        "PUD 26-0010"
+      ]
+    },
+    "FL-12035:flagler-development:00f54469-4650-49d9-90b4-3c64e3b9ffb2:111": {
+      "fingerprint": "c7dd64993a08bdfc626f7f1e26eaf71372d912066f45c86ee79e8bef0d47e918",
+      "countyID": "FL-12035",
+      "title": "Sawmill Branch Phase 5",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+      "nextCheckAt": "2026-12-03T11:50:42.219162+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:00f54469-4650-49d9-90b4-3c64e3b9ffb2:111",
+        "00f54469-4650-49d9-90b4-3c64e3b9ffb2"
+      ]
+    },
+    "SJC-BP-12416714": {
+      "fingerprint": "e4cd02445603055f9f48b794adae8d64df97e2e639a58cdc09da4e171e200d80",
+      "countyID": "FL-12109",
+      "title": "Burger King",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+      "nextCheckAt": "2026-12-03T11:50:42.219162+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12416714",
+        "12416714"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:PUD 26-004:3160": {
+      "fingerprint": "b6f361e24f17fad92cfdf9759bf4da46d0b16e7cab307d1384ac712abfbd8e00",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: PUD 26-004",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+      "nextCheckAt": "2026-12-03T11:50:42.219162+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:PUD 26-004:3160",
+        "PUD 26-004"
+      ]
+    },
+    "FL-12035:flagler-development:0125e3ec-2172-448b-935d-77f294a27d99:60": {
+      "fingerprint": "c65235562612fdc3f97713d31dccea1bc65bf164f1bc92b6788b0c8c2616ab40",
+      "countyID": "FL-12035",
+      "title": "Lakeview Estates Tract 10",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+      "nextCheckAt": "2026-12-03T11:50:42.219162+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:0125e3ec-2172-448b-935d-77f294a27d99:60",
+        "0125e3ec-2172-448b-935d-77f294a27d99"
+      ]
+    },
+    "SJC-BP-12512808": {
+      "fingerprint": "a7d704ae238bc8658c53614ee22c3d8ab37381d71fdbed349d7d625078ede6f2",
+      "countyID": "FL-12109",
+      "title": "McDonalds Menu Board, Canopies & Clearance Bar",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+      "nextCheckAt": "2026-12-03T11:50:42.219162+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12512808",
+        "12512808"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:ZON 1023-00024:3110": {
+      "fingerprint": "28e0d001fe21bf1b8df3cded9b974cf8d3bc10462c121abf1aafe98fa79053b2",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: ZON 1023-00024",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+      "nextCheckAt": "2026-12-03T11:50:42.219162+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:ZON 1023-00024:3110",
+        "ZON 1023-00024"
+      ]
     }
   },
-  "generatedAt": "2026-12-01T03:54:32.246157+00:00",
+  "generatedAt": "2026-12-02T11:50:42.219162+00:00",
   "lastRun": {
     "aiRequested": false,
     "aiStatus": "not_requested",
     "aiProjectsAttempted": 0,
     "model": "gpt-4.1",
     "selected": 25,
-    "processed": 26,
+    "processed": 25,
     "textSourcesChecked": 0,
     "structuredSourceChecks": [
       {
         "sourceURL": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&returnGeometry=false&f=json",
         "status": "checked",
-        "sourceSHA256": "cb412306d36336765161c108729d2d5423bfd16b977875b845badbc6bf8d65f7"
+        "sourceSHA256": "715a3087d17c35c321a4eafe4dff148543d72b534399e4fdc2b0563633f2569d"
       }
     ],
     "outcomes": {
-      "awaiting_ai_research": 25,
-      "verified_work_dates": 1
+      "awaiting_ai_research": 25
     },
     "mapCoordinatesChanged": 0,
     "policy": "No schedule is invented. Application events are separate from physical work; accepted work claims need exact identity and phase evidence."

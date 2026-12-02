@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "audience": "bba-beta",
-  "generatedAt": "2026-12-02T08:11:30.566199+00:00",
-  "revision": "46b30e2338b0b216cdb21922164cbfd968dc0ab268d4154cfd96a3102bec6c6a",
+  "generatedAt": "2026-12-02T11:50:43.394340+00:00",
+  "revision": "8e7b0e51d3e21fd2933abe16829b590bf3b9a84c911e35401741c82ca87cf2b5",
   "counties": [
     "FL-12109",
     "FL-12035"
@@ -110,7 +110,14 @@
       ],
       "locationReviewedAt": "2026-12-02T08:11:30.566199+00:00",
       "evidenceConfidence": "official_geometry_estimated_work_location",
-      "coordinateVerification": "official_project_area_estimate"
+      "coordinateVerification": "official_project_area_estimate",
+      "researchContext": "Timing verification: 2026-12-02 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "125 Ashton Oaks (Private Helicopter Landing Site)",
@@ -1305,7 +1312,14 @@
       ],
       "locationReviewedAt": "2026-12-02T08:11:30.566199+00:00",
       "evidenceConfidence": "official_geometry_estimated_work_location",
-      "coordinateVerification": "official_project_area_estimate"
+      "coordinateVerification": "official_project_area_estimate",
+      "researchContext": "Timing verification: 2026-12-02 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "Ballroom Atelier Dance Alday",
@@ -2303,7 +2317,14 @@
       ],
       "locationReviewedAt": "2026-12-02T08:11:30.566199+00:00",
       "evidenceConfidence": "official_geometry_estimated_work_location",
-      "coordinateVerification": "official_project_area_estimate"
+      "coordinateVerification": "official_project_area_estimate",
+      "researchContext": "Timing verification: 2026-12-02 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "Durbin Parcel 10C - Master Infrastructure",
@@ -3086,7 +3107,14 @@
       ],
       "locationReviewedAt": "2026-11-30T04:58:15.266507+00:00",
       "evidenceConfidence": "official_geometry_estimated_work_location",
-      "coordinateVerification": "official_project_area_estimate"
+      "coordinateVerification": "official_project_area_estimate",
+      "researchContext": "Timing verification: 2026-12-02 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "Helen - San Marco Street R/W Vacation",
@@ -8122,7 +8150,14 @@
       ],
       "locationReviewedAt": "2026-12-02T08:11:30.566199+00:00",
       "evidenceConfidence": "official_geometry_estimated_work_location",
-      "coordinateVerification": "official_project_area_estimate"
+      "coordinateVerification": "official_project_area_estimate",
+      "researchContext": "Timing verification: 2026-12-02 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "Baptist Primary Care - Ponte Vedra",
@@ -10658,7 +10693,14 @@
       "locationSourceKind": "Estimated representative project area; not a surveyed work footprint",
       "coordinateVerification": "official_project_area_estimate",
       "evidenceConfidence": "official_geometry_estimated_work_location",
-      "projectHorizon": "unknown"
+      "projectHorizon": "unknown",
+      "researchContext": "Timing verification: 2026-12-02 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-planning:5909:341",
@@ -10686,7 +10728,14 @@
       "locationSourceKind": "Estimated representative project area; not a surveyed work footprint",
       "coordinateVerification": "official_project_area_estimate",
       "evidenceConfidence": "official_geometry_estimated_work_location",
-      "projectHorizon": "unknown"
+      "projectHorizon": "unknown",
+      "researchContext": "Timing verification: 2026-12-02 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-planning:6035:343",
@@ -12960,9 +13009,7 @@
       "title": "Tennis Center Reroof Clubhouse",
       "type": "Development Application",
       "status": "Official project listed; physical construction status not verified",
-      "plannedYear": "2021",
       "details": "Replacement of existing roof with new on the Tennis Center Clubhouse\nAgency record status (not confirmation of physical completion): Not provided",
-      "schedule": "Construction completed: 2021-05-12 (agency-reported)",
       "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
       "latitude": 29.49532040084615,
       "longitude": -81.21740487110564,
@@ -12983,16 +13030,6 @@
       "locationSourceRef": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?objectIds=147&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&outSR=4326&f=pjson",
       "agencyProjectPhase": "Complete",
       "agencyPhaseStatus": "Complete",
-      "timingVerificationBaseline": {
-        "plannedYear": "Not provided",
-        "schedule": "Work dates not verified"
-      },
-      "projectedCompletionDate": "2021-05-12",
-      "dateSourceURL": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&returnGeometry=false&f=json",
-      "dateCheckedAt": "2026-11-30T04:44:45.560461+00:00",
-      "dateCheckStatus": "Source-verified physical work dates; planned dates are tentative",
-      "constructionStatus": "Completed",
-      "timingVerificationProducer": "dedicated_timing_verifier_v1",
       "evidenceEvents": [
         {
           "date": "2021-05-12",
@@ -13009,7 +13046,19 @@
         "checkedAt": "2026-11-30T04:44:45.560461+00:00",
         "acceptedWorkClaims": 1,
         "conflicts": []
-      }
+      },
+      "plannedYear": "2021",
+      "schedule": "Construction completed: 2021-05-12 (agency-reported)",
+      "timingVerificationBaseline": {
+        "plannedYear": "Not provided",
+        "schedule": "Work dates not verified"
+      },
+      "projectedCompletionDate": "2021-05-12",
+      "dateSourceURL": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&returnGeometry=false&f=json",
+      "dateCheckedAt": "2026-11-30T04:44:45.560461+00:00",
+      "dateCheckStatus": "Source-verified physical work dates; planned dates are tentative",
+      "constructionStatus": "Completed",
+      "timingVerificationProducer": "dedicated_timing_verifier_v1"
     },
     {
       "projectId": "FL-12035:palm-coast-capital:394d03ca-c77c-44df-aae7-b48caae66d5d:148",
@@ -13529,9 +13578,7 @@
       "title": "Waterfront Park - Water Access Ph 2 Park7.6.26g Lot",
       "type": "Development Application",
       "status": "Official project listed; physical construction status not verified",
-      "plannedYear": "2026",
       "details": "Finish Design only in 2022. Phase 2 of this project includes construction of an additional parking lot, connection to Waterfront Park Road, and a sidewalk connection to the existing sidewalk system. Parking lot to include spacing for towed trailers for boats and kayaks.\nAgency record status (not confirmation of physical completion): Not provided\nTiming review required: Planned end precedes planned start. No work dates inferred.",
-      "schedule": "Construction completed: 2026-09-30 (agency-reported)",
       "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
       "latitude": 29.558759023348898,
       "longitude": -81.17719542799715,
@@ -13555,16 +13602,6 @@
       "timingEvidenceConflicts": [
         "Planned end precedes planned start"
       ],
-      "timingVerificationBaseline": {
-        "plannedYear": "Not provided",
-        "schedule": "Work dates not verified"
-      },
-      "projectedCompletionDate": "2026-09-30",
-      "dateSourceURL": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&returnGeometry=false&f=json",
-      "dateCheckedAt": "2026-12-01T03:54:32.246157+00:00",
-      "dateCheckStatus": "Source-verified physical work dates; planned dates are tentative",
-      "constructionStatus": "Completed",
-      "timingVerificationProducer": "dedicated_timing_verifier_v1",
       "evidenceEvents": [
         {
           "date": "2026-09-30",
@@ -13581,7 +13618,19 @@
         "checkedAt": "2026-12-01T03:54:32.246157+00:00",
         "acceptedWorkClaims": 1,
         "conflicts": []
-      }
+      },
+      "plannedYear": "2026",
+      "schedule": "Construction completed: 2026-09-30 (agency-reported)",
+      "timingVerificationBaseline": {
+        "plannedYear": "Not provided",
+        "schedule": "Work dates not verified"
+      },
+      "projectedCompletionDate": "2026-09-30",
+      "dateSourceURL": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&returnGeometry=false&f=json",
+      "dateCheckedAt": "2026-12-01T03:54:32.246157+00:00",
+      "dateCheckStatus": "Source-verified physical work dates; planned dates are tentative",
+      "constructionStatus": "Completed",
+      "timingVerificationProducer": "dedicated_timing_verifier_v1"
     },
     {
       "projectId": "FL-12035:palm-coast-capital:bd16b4e6-3f53-4328-9163-81037982cc73:173",
@@ -16132,7 +16181,14 @@
       "projectHorizon": "unknown",
       "locationSourceRef": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?objectIds=398&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&outSR=4326&f=pjson",
       "agencyProjectPhase": "PreDesign",
-      "agencyPhaseStatus": "Other"
+      "agencyPhaseStatus": "Other",
+      "researchContext": "Timing verification: 2026-12-02 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-capital:17c3fc62-b6d5-41f4-bc4c-9feef10d9555:400",
@@ -16272,7 +16328,14 @@
       "projectHorizon": "unknown",
       "locationSourceRef": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?objectIds=404&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&outSR=4326&f=pjson",
       "agencyProjectPhase": "Complete",
-      "agencyPhaseStatus": "Complete"
+      "agencyPhaseStatus": "Complete",
+      "researchContext": "Timing verification: 2026-12-02 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-capital:138ac6a6-8832-4f7d-a522-1c7a1e4a5be8:405",
@@ -16383,9 +16446,7 @@
       "title": "Cigar Lake Water Quality Improvements",
       "type": "Development Application",
       "status": "Official project listed; physical construction status not verified",
-      "plannedYear": "2023",
       "details": "Install additional piping and equipment to allow for increased usage of the reclaimed water in the area.\nAgency record status (not confirmation of physical completion): Project Initiation",
-      "schedule": "Construction completed: 2023-10-19 (agency-reported)",
       "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
       "latitude": 29.5056634588061,
       "longitude": -81.20038809415621,
@@ -16406,16 +16467,6 @@
       "locationSourceRef": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?objectIds=408&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&outSR=4326&f=pjson",
       "agencyProjectPhase": "Complete",
       "agencyPhaseStatus": "Complete",
-      "timingVerificationBaseline": {
-        "plannedYear": "Not provided",
-        "schedule": "Work dates not verified"
-      },
-      "projectedCompletionDate": "2023-10-19",
-      "dateSourceURL": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&returnGeometry=false&f=json",
-      "dateCheckedAt": "2026-11-30T04:44:45.560461+00:00",
-      "dateCheckStatus": "Source-verified physical work dates; planned dates are tentative",
-      "constructionStatus": "Completed",
-      "timingVerificationProducer": "dedicated_timing_verifier_v1",
       "evidenceEvents": [
         {
           "date": "2023-10-19",
@@ -16432,7 +16483,19 @@
         "checkedAt": "2026-11-30T04:44:45.560461+00:00",
         "acceptedWorkClaims": 1,
         "conflicts": []
-      }
+      },
+      "plannedYear": "2023",
+      "schedule": "Construction completed: 2023-10-19 (agency-reported)",
+      "timingVerificationBaseline": {
+        "plannedYear": "Not provided",
+        "schedule": "Work dates not verified"
+      },
+      "projectedCompletionDate": "2023-10-19",
+      "dateSourceURL": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&returnGeometry=false&f=json",
+      "dateCheckedAt": "2026-11-30T04:44:45.560461+00:00",
+      "dateCheckStatus": "Source-verified physical work dates; planned dates are tentative",
+      "constructionStatus": "Completed",
+      "timingVerificationProducer": "dedicated_timing_verifier_v1"
     },
     {
       "projectId": "FL-12035:palm-coast-capital:3619ede5-9d5c-41a5-b78e-52b2430888a9:409",
@@ -17519,7 +17582,14 @@
       "timingEvidenceConflicts": [
         "Planned end precedes planned start",
         "Ongoing construction has an expired planned work window; current activity needs corroboration"
-      ]
+      ],
+      "researchContext": "Timing verification: 2026-12-02 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-capital:e645ce64-6b0a-4e39-9def-31cb6e485628:473",
@@ -20001,7 +20071,14 @@
       "locationSourceKind": "Estimated representative project area; not a surveyed work footprint",
       "coordinateVerification": "official_project_area_estimate",
       "evidenceConfidence": "official_geometry_estimated_work_location",
-      "projectHorizon": "unknown"
+      "projectHorizon": "unknown",
+      "researchContext": "Timing verification: 2026-12-02 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:flagler-development:75e2b289-4510-4735-b9b8-a241751e9669:61",
@@ -21316,7 +21393,14 @@
       "locationSourceKind": "Estimated representative project area; not a surveyed work footprint",
       "coordinateVerification": "official_project_area_estimate",
       "evidenceConfidence": "official_geometry_estimated_work_location",
-      "projectHorizon": "unknown"
+      "projectHorizon": "unknown",
+      "researchContext": "Timing verification: 2026-12-02 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:flagler-development:e581a6e2-a30a-485d-baf3-7c7752974483:112",
@@ -22128,7 +22212,14 @@
       "locationSourceKind": "Estimated representative project area; not a surveyed work footprint",
       "coordinateVerification": "official_project_area_estimate",
       "evidenceConfidence": "official_geometry_estimated_work_location",
-      "projectHorizon": "unknown"
+      "projectHorizon": "unknown",
+      "researchContext": "Timing verification: 2026-12-02 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:flagler-development:a04097e7-4025-4b4c-ad3c-ce8ff4d4b10a:147",
@@ -23102,7 +23193,14 @@
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12512808&PopUp=1",
           "checkedAt": "2026-12-02T08:11:39.204796+00:00"
         }
-      ]
+      ],
+      "researchContext": "Timing verification: 2026-12-02 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "Bethel Pointe Community Center",
@@ -24241,7 +24339,14 @@
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12416714&PopUp=1",
           "checkedAt": "2026-11-29T18:52:55.131622+00:00"
         }
-      ]
+      ],
+      "researchContext": "Timing verification: 2026-12-02 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "Open Eye Ministries Open Carport",
@@ -25142,7 +25247,14 @@
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12604717&PopUp=1",
           "checkedAt": "2026-12-02T08:11:39.204796+00:00"
         }
-      ]
+      ],
+      "researchContext": "Timing verification: 2026-12-02 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-02T11:50:42.219162+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "Dunkin' Menu Board/Clearance Bar/Canopy Update",
