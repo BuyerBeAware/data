@@ -1145,9 +1145,384 @@
         "FL-12019:clay-zoning-ordinances:ZON 1023-00024:3110",
         "ZON 1023-00024"
       ]
+    },
+    "FL-12019:clay-zoning-ordinances:ZON 23-0027:3109": {
+      "fingerprint": "c0fe1c487c5448bdc3662139d7180bbc4d5bfe8f6bf2c88e85783990fc59d35e",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: ZON 23-0027",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
+      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:ZON 23-0027:3109",
+        "ZON 23-0027"
+      ]
+    },
+    "FL-12035:flagler-development:012e8eb0-9a07-4742-abeb-43100853c7a3:109": {
+      "fingerprint": "f3ea9e2570d08ca59fe7d8b8a0f08c890db6b03aa5fd42f3a21eb6ce80b5e70d",
+      "countyID": "FL-12035",
+      "title": "Sawmill Branch Phase 3",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
+      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:012e8eb0-9a07-4742-abeb-43100853c7a3:109",
+        "012e8eb0-9a07-4742-abeb-43100853c7a3"
+      ]
+    },
+    "SJC-BP-12613543": {
+      "fingerprint": "9ad5818e4f6a5887d4565c0557c5e4977bb93f0e5c97ad5f08ad8710a051e620",
+      "countyID": "FL-12109",
+      "title": "Medical Office Front Door Replacement",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
+      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12613543",
+        "12613543"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:ZON 23-0028:3113": {
+      "fingerprint": "7d00069ff555413c105997706b2ecc27f090eb0f117a17de89c8f6778bfc0766",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: ZON 23-0028",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
+      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:ZON 23-0028:3113",
+        "ZON 23-0028"
+      ]
+    },
+    "FL-12035:flagler-development:03751daf-ae71-44fb-9cd8-b0cfcf52bd59:47": {
+      "fingerprint": "da6adb95c76e12a8a0cc442ea9d826472fc7e34f64305c7d80fb1cdf0a5a1df1",
+      "countyID": "FL-12035",
+      "title": "Grand Reserve Phase 5",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
+      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:03751daf-ae71-44fb-9cd8-b0cfcf52bd59:47",
+        "03751daf-ae71-44fb-9cd8-b0cfcf52bd59"
+      ]
+    },
+    "SJC-BP-12507423": {
+      "fingerprint": "bd32a7c4b9f9447466cc681b504c158d0e409225bb4e46a97010dc51adf0d3e6",
+      "countyID": "FL-12109",
+      "title": "Waffle House Renovation",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
+      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12507423",
+        "12507423"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:ZON 24-0001:3118": {
+      "fingerprint": "6a5852d70b0703d9ade0ae20a75f9d4eb8ce8bb4567e9a2c34a389f861f14cf8",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: ZON 24-0001",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
+      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:ZON 24-0001:3118",
+        "ZON 24-0001"
+      ]
+    },
+    "FL-12035:flagler-development:03d1106c-8eb4-4839-8583-0f27b828edb7:144": {
+      "fingerprint": "6fcbb4859fda4bda62d40688a4667b4ebd8d365e7c43913de4050df2aad0ea47",
+      "countyID": "FL-12035",
+      "title": "Veranda Bay Phase 2B",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
+      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:03d1106c-8eb4-4839-8583-0f27b828edb7:144",
+        "03d1106c-8eb4-4839-8583-0f27b828edb7"
+      ]
+    },
+    "SJC-BP-12512854": {
+      "fingerprint": "82d0b8c648d709eefef2b4d954224526d7299f039559c5889cd6d96f82c2b93d",
+      "countyID": "FL-12109",
+      "title": "Saucy @ Julington",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
+      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12512854",
+        "12512854"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:ZON 24-0001:3119": {
+      "fingerprint": "a38a6f7c8d85568b1647f59ece1989061445629f614c2554683abf26f6e1ea70",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: ZON 24-0001",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
+      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:ZON 24-0001:3119",
+        "ZON 24-0001"
+      ]
+    },
+    "FL-12035:flagler-development:0545d79e-146d-4d55-a046-407f4f0c4fe3:15": {
+      "fingerprint": "05f8eedec0415d648f5d229e48f970c1b2c4f57e81a7bf90e2000216e4de7838",
+      "countyID": "FL-12035",
+      "title": "Cameron",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
+      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:0545d79e-146d-4d55-a046-407f4f0c4fe3:15",
+        "0545d79e-146d-4d55-a046-407f4f0c4fe3"
+      ]
+    },
+    "SJC-BP-12513891": {
+      "fingerprint": "50b661c934d421ef7dd6404d36ce09d89a1d936e35a31e680b75a02cb2be632c",
+      "countyID": "FL-12109",
+      "title": "RV There Yet Pole Barn",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
+      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12513891",
+        "12513891"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:ZON 24-0001:3120": {
+      "fingerprint": "7f2c1fcdb957c004096156fa896ac57e4c23efea55461a6fff5a63803f09e49b",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: ZON 24-0001",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
+      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:ZON 24-0001:3120",
+        "ZON 24-0001"
+      ]
+    },
+    "FL-12035:flagler-development:05febf23-1760-4dc3-9f2f-b1247a3acf0a:10": {
+      "fingerprint": "57854f498361216d4ea24a1b606da8696f22e6487085d0409155811c8e45cd3e",
+      "countyID": "FL-12035",
+      "title": "Beachwalk",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
+      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:05febf23-1760-4dc3-9f2f-b1247a3acf0a:10",
+        "05febf23-1760-4dc3-9f2f-b1247a3acf0a"
+      ]
+    },
+    "SJC-BP-12514492": {
+      "fingerprint": "d572d26d62f84e7a3fdce069a88f97534f97a55536b9868da7b3c65be78d43f9",
+      "countyID": "FL-12109",
+      "title": "Touch Tape LLC",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
+      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12514492",
+        "12514492"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:ZON 24-0001:3121": {
+      "fingerprint": "3dc26bd04ea4e47e86f18bd994b954fe291b640e9380ad32c60b870e2ac6401f",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: ZON 24-0001",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
+      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:ZON 24-0001:3121",
+        "ZON 24-0001"
+      ]
+    },
+    "FL-12035:flagler-development:0664cf6d-d012-4d2c-9c56-7a8dcaf05b3e:107": {
+      "fingerprint": "250aa48ba31c53793071508823ec2a2e1040df0834d7a98a5e495cd181ce4cea",
+      "countyID": "FL-12035",
+      "title": "Sawmill Branch Phase 2A Amenity Center",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
+      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:0664cf6d-d012-4d2c-9c56-7a8dcaf05b3e:107",
+        "0664cf6d-d012-4d2c-9c56-7a8dcaf05b3e"
+      ]
+    },
+    "SJC-BP-12514523": {
+      "fingerprint": "bd2886b5232f2fb402508b1bc324e7cd163680bbcef498ac4938ab8b831588c6",
+      "countyID": "FL-12109",
+      "title": "IT Office Reno",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
+      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12514523",
+        "12514523"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:ZON 24-0001:3122": {
+      "fingerprint": "1bcc2c6cd0fce20a41817aa0cc13d6fa0c01e54520ac0b0250def38ec59737ad",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: ZON 24-0001",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
+      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:ZON 24-0001:3122",
+        "ZON 24-0001"
+      ]
+    },
+    "FL-12035:flagler-development:079ede89-441e-48c3-aa5b-b32d5762fc56:96": {
+      "fingerprint": "94da9446c87b9ace0d587f48aeb7addb98846febe9054c4a68ceaa2d7724aa32",
+      "countyID": "FL-12035",
+      "title": "Reserve at Brookhaven",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
+      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:079ede89-441e-48c3-aa5b-b32d5762fc56:96",
+        "079ede89-441e-48c3-aa5b-b32d5762fc56"
+      ]
+    },
+    "SJC-BP-12514565": {
+      "fingerprint": "a184e566722e5ba0d7d23f147fba223297006b6bbe8fb99185e5d53bd62be640",
+      "countyID": "FL-12109",
+      "title": "Bethel Pointe Community Center",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
+      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12514565",
+        "12514565"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:ZON 24-0004:3117": {
+      "fingerprint": "ee88e8e87c9673deadd9b153c385405fdaa539281a6e7a2f8d821a33de9373a3",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: ZON 24-0004",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
+      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:ZON 24-0004:3117",
+        "ZON 24-0004"
+      ]
+    },
+    "FL-12035:flagler-development:0949908d-7ef0-4fd2-b7f2-9768f71fe739:73": {
+      "fingerprint": "e8387cc638cf278506778402a7be8067df662592ff11ea8b9da5a24cbcfe3baf",
+      "countyID": "FL-12035",
+      "title": "Oak Hammock Estates",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
+      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:0949908d-7ef0-4fd2-b7f2-9768f71fe739:73",
+        "0949908d-7ef0-4fd2-b7f2-9768f71fe739"
+      ]
+    },
+    "SJC-BP-12514634": {
+      "fingerprint": "bb3a5b113b7c89d4c39a134369bff84322a883abb06b21f697dafb2700f5e0d5",
+      "countyID": "FL-12109",
+      "title": "The House of Coffee / Herron Real Estate",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
+      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12514634",
+        "12514634"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:ZON 24-0008:3125": {
+      "fingerprint": "a1f3e9d68f837b2151eb8dba8704899e91bd8971e19b38d86fc9a61623223148",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: ZON 24-0008",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
+      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:ZON 24-0008:3125",
+        "ZON 24-0008"
+      ]
     }
   },
-  "generatedAt": "2026-12-02T11:50:42.219162+00:00",
+  "generatedAt": "2026-12-03T15:54:15.249853+00:00",
   "lastRun": {
     "aiRequested": false,
     "aiStatus": "not_requested",
