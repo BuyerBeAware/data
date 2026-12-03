@@ -1,0 +1,58 @@
+name: BBA St Johns Public Permit Search
+on:
+  workflow_dispatch:
+    inputs:
+      field:
+        description: Optional targeted field (leave blank for daily intake)
+        type: choice
+        options: ['', address, project_name, permit, parcel, clearance]
+      query:
+        description: Targeted search text
+        type: string
+      start:
+        description: Optional first issue date YYYY-MM-DD
+        type: string
+      end:
+        description: Optional last issue date YYYY-MM-DD
+        type: string
+  schedule:
+    - cron: '55 14 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: public-permit-search-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Test search, identity, date and completeness guards
+        run: python -m unittest discover -s scripts -p 'test_*.py'
+      - name: Search the public county form
+        env:
+          SEARCH_FIELD: ${{ inputs.field }}
+          SEARCH_QUERY: ${{ inputs.query }}
+          START_DATE: ${{ inputs.start }}
+          END_DATE: ${{ inputs.end }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          args=()
+          if [[ -n "$SEARCH_FIELD" || -n "$SEARCH_QUERY" ]]; then args+=(--field "$SEARCH_FIELD" --query "$SEARCH_QUERY"); fi
+          if [[ -n "$START_DATE" || -n "$END_DATE" ]]; then args+=(--start "$START_DATE" --end "$END_DATE"); fi
+          python scripts/bba_permit_search.py "${args[@]}"
+      - name: Preserve working app feeds
+        if: always()
+        run: git diff --exit-code -- projects.json feeds
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: st-johns-permit-search-review
+          path: research-output/permit-search/
+          if-no-files-found: error
