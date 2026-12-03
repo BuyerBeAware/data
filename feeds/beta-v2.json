@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "audience": "bba-beta",
-  "generatedAt": "2026-12-03T15:54:16.069023+00:00",
-  "revision": "388e802e39f8c77025195a3f62f6c916dd74b68383b3e8bf49d28a25a4000b88",
+  "generatedAt": "2026-12-03T22:50:30.823150+00:00",
+  "revision": "48871c9ba4a59b88f1b9f80e5d3a77a3d418ef17c8ca5958e49f6c925f370035",
   "counties": [
     "FL-12109",
     "FL-12035",
@@ -28232,6 +28232,42 @@
         "acceptedWorkClaims": 0,
         "conflicts": []
       }
+    },
+    {
+      "projectId": "FL-12019:community:laurelton-governors-park",
+      "countyID": "FL-12019",
+      "title": "Laurelton (Governors Park)",
+      "type": "Residential Development",
+      "status": "Developer reports community construction; individual phases and opening dates unverified",
+      "plannedYear": "Not provided",
+      "latitude": 29.93779079007053,
+      "longitude": -81.70869574357286,
+      "details": "Laurelton is the marketed community associated with Governors Park records. Its current community website describes construction underway. County planning records and Governors Park North/South district boundaries establish the legal-name connection. The pin represents part of the Governors Park South district, not the entire marketed community or its later expansion. Separate housing phases, amenities and neighboring Agricola applications require their own scope and schedule verification. No total completion year is inferred.",
+      "schedule": "Community development reported underway; phase-specific construction dates and completion year not verified.",
+      "sourceURL": "https://maps.claycountygov.com/portal/apps/mapviewer/index.html?webmap=196f11c3d78341e2bb18c3db36c4c552&center=-81.70869574357286,29.93779079007053&level=13",
+      "reviewOnly": true,
+      "publicationAllowed": false,
+      "locationPrecision": "estimated",
+      "locationEstimateBasis": "Representative interior of the official Clay County Governors Park South CDD polygon, checked inside Clay County and correlated to Laurelton using developer and district sources. District area is only part of the community; not a surveyed work footprint, road right-of-way or full expansion boundary.",
+      "locationEvidenceURLs": [
+        "https://maps.claycountygov.com/portal/apps/mapviewer/index.html?webmap=196f11c3d78341e2bb18c3db36c4c552&center=-81.70869574357286,29.93779079007053&level=13",
+        "https://laureltonfl.com/",
+        "https://governorsparksouthcdd.net/",
+        "https://claycountyfl-energovpub.tylerhost.net/apps/SelfService#/plan/fd984a46-63ee-4941-8ba0-a835b3b442c2"
+      ],
+      "locationReviewedAt": "2026-12-03T22:50:30.778107+00:00",
+      "coordinateVerification": "official_district_area_estimate_with_primary_name_corroboration",
+      "evidenceConfidence": "primary_developer_statement_and_official_district_geometry",
+      "constructionStatus": "construction",
+      "projectHorizon": "present",
+      "projectAliases": [
+        "Governors Park",
+        "Governors Park South",
+        "Laurelton"
+      ],
+      "researchContext": "Developer reports construction on the community website checked 2026-12-03. This is a source statement, not an independent site inspection. Plan approval/completion dates are not physical-work dates. North/South district and later expansion boundaries are distinct. County case PLAT0425-00014 links the Governors Park name to a Laurelton phase in its description; phase numbers differ and are not treated as interchangeable.",
+      "dateCheckedAt": "2026-12-03T22:50:30.778107+00:00",
+      "dateCheckStatus": "Primary developer reports ongoing community development; no exact physical-work dates assigned."
     }
   ],
   "researchProjects": [
