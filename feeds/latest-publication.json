@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04T19:20:56.265965+00:00",
-  "revision": "d8a9b346da995e727a159b2a1079c5b35bd01b1a0df1142242b35789c05fb03d",
-  "count": 908,
+  "generatedAt": "2026-12-05T18:52:24.732742+00:00",
+  "revision": "11293c4b22be44fe049137e9be58a0c223534547e02cc4de5ee62479dcdedf09",
+  "count": 917,
   "changes": {
-    "added": 20,
-    "updated": 781,
-    "retained": 888,
+    "added": 9,
+    "updated": 779,
+    "retained": 908,
     "withheld": [
       {
         "id": "COMM2026000102",
@@ -4100,7 +4100,7 @@
     ],
     "skipped": [
       {
-        "object_id": 229082,
+        "object_id": 229698,
         "reason": "identical duplicate application row merged"
       }
     ]
