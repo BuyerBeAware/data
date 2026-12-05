@@ -1895,9 +1895,384 @@
         "FL-12019:clay-zoning-ordinances:ZON 24-0036:3136",
         "ZON 24-0036"
       ]
+    },
+    "FL-12019:clay-zoning-ordinances:ZON 24-0037:3134": {
+      "fingerprint": "e0f2b52e68d3fe40da0086138eda98a110a6b01fb6ab5bbf8b4677145c6ae03d",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: ZON 24-0037",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-05T21:18:35.703725+00:00",
+      "nextCheckAt": "2026-12-06T21:18:35.703725+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:ZON 24-0037:3134",
+        "ZON 24-0037"
+      ]
+    },
+    "FL-12035:flagler-development:131c79fd-9f51-4e6c-8421-d18c294c3d4c:166": {
+      "fingerprint": "a2d7ffbecb4f58f7fb49a1155d7f5667a236dde62c93827f7af45b997b3f38fe",
+      "countyID": "FL-12035",
+      "title": "Town Center Medical Court",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-05T21:18:35.703725+00:00",
+      "nextCheckAt": "2026-12-06T21:18:35.703725+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:131c79fd-9f51-4e6c-8421-d18c294c3d4c:166",
+        "131c79fd-9f51-4e6c-8421-d18c294c3d4c"
+      ]
+    },
+    "SJC-BP-12515014": {
+      "fingerprint": "5034dda98b42cf2afd69f8d819e6436359eb6bc11000e19d9df6037ac811d0f4",
+      "countyID": "FL-12109",
+      "title": "Humane Society Training Center",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-05T21:18:35.703725+00:00",
+      "nextCheckAt": "2026-12-06T21:18:35.703725+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12515014",
+        "12515014"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:ZON 25-0001:3135": {
+      "fingerprint": "0a97663083b38477b26a6f4be29aea34663d51ab87d349599f782330e97d628a",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: ZON 25-0001",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-05T21:18:35.703725+00:00",
+      "nextCheckAt": "2026-12-06T21:18:35.703725+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:ZON 25-0001:3135",
+        "ZON 25-0001"
+      ]
+    },
+    "FL-12035:flagler-development:184a8378-ba22-4e2b-87a1-21f7f57482ed:88": {
+      "fingerprint": "9611eefae1aebb40852c9c3532505c4574cb5c3cd203840ebbdb58215adf4e81",
+      "countyID": "FL-12035",
+      "title": "Preserve at Flagler Beach",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-05T21:18:35.703725+00:00",
+      "nextCheckAt": "2026-12-06T21:18:35.703725+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:184a8378-ba22-4e2b-87a1-21f7f57482ed:88",
+        "184a8378-ba22-4e2b-87a1-21f7f57482ed"
+      ]
+    },
+    "SJC-BP-12515519": {
+      "fingerprint": "8b87c64374eebc4fcf8a491d00ebe839e674bf0fd8984f6f57cd31b027c93538",
+      "countyID": "FL-12109",
+      "title": "Shores Liquors (Interior Buildout)",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-05T21:18:35.703725+00:00",
+      "nextCheckAt": "2026-12-06T21:18:35.703725+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12515519",
+        "12515519"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:ZON 25-0005:3149": {
+      "fingerprint": "a68bccd922f18afddd4ef75cd04be90ba39bafd4c9ecf83cb4e73f94a7752e87",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: ZON 25-0005",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-05T21:18:35.703725+00:00",
+      "nextCheckAt": "2026-12-06T21:18:35.703725+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:ZON 25-0005:3149",
+        "ZON 25-0005"
+      ]
+    },
+    "FL-12035:flagler-development:187723c2-f517-4ded-9847-440e0cdd3fc4:103": {
+      "fingerprint": "415361c55c026a6aa1fae710f47456cf7f14d3e6bbfdc9c1aa442567b149d560",
+      "countyID": "FL-12035",
+      "title": "Ridgeside at Ormond Station",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-05T21:18:35.703725+00:00",
+      "nextCheckAt": "2026-12-06T21:18:35.703725+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:187723c2-f517-4ded-9847-440e0cdd3fc4:103",
+        "187723c2-f517-4ded-9847-440e0cdd3fc4"
+      ]
+    },
+    "SJC-BP-12600030": {
+      "fingerprint": "b85ec790723f00bd44c6274885649df962028d977518aa668ed99f90670090f2",
+      "countyID": "FL-12109",
+      "title": "Ste 5 Tenant Improvements",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-05T21:18:35.703725+00:00",
+      "nextCheckAt": "2026-12-06T21:18:35.703725+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12600030",
+        "12600030"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:ZON 25-0012:3138": {
+      "fingerprint": "cb7992e0459c62fbf40da0bd27cb574a69eb7c5b0d177be0528f53c5cb465fd2",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: ZON 25-0012",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-05T21:18:35.703725+00:00",
+      "nextCheckAt": "2026-12-06T21:18:35.703725+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:ZON 25-0012:3138",
+        "ZON 25-0012"
+      ]
+    },
+    "FL-12035:flagler-development:18eae12a-704e-4d9f-a1f2-64d3845b596a:55": {
+      "fingerprint": "55963130e8225c786760fa78df6faae5adb79d4ce45be8c3d3921950c16e7e32",
+      "countyID": "FL-12035",
+      "title": "Hunters Ridge at Town Center",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-05T21:18:35.703725+00:00",
+      "nextCheckAt": "2026-12-06T21:18:35.703725+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:18eae12a-704e-4d9f-a1f2-64d3845b596a:55",
+        "18eae12a-704e-4d9f-a1f2-64d3845b596a"
+      ]
+    },
+    "SJC-BP-12600137": {
+      "fingerprint": "bce94cb36da70ab699059ce377c9ab402de7056794f7062e0d647474e8458d88",
+      "countyID": "FL-12109",
+      "title": "Paladar Cuban Eatery Awning",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-05T21:18:35.703725+00:00",
+      "nextCheckAt": "2026-12-06T21:18:35.703725+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12600137",
+        "12600137"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:ZON 25-0014:3140": {
+      "fingerprint": "d3be50cbcc6c4c14c690795f2518256465d4e5a58624fc7bf7b6675d5e9bcac0",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: ZON 25-0014",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-05T21:18:35.703725+00:00",
+      "nextCheckAt": "2026-12-06T21:18:35.703725+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:ZON 25-0014:3140",
+        "ZON 25-0014"
+      ]
+    },
+    "FL-12035:flagler-development:1bd6e137-8296-439d-af5f-11e252adf5cf:101": {
+      "fingerprint": "c695f06d0f11ea433cc1be5c3ad6df6287412bf42366ddf938039f6abdff59b6",
+      "countyID": "FL-12035",
+      "title": "Reverie Phase 2",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-05T21:18:35.703725+00:00",
+      "nextCheckAt": "2026-12-06T21:18:35.703725+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:1bd6e137-8296-439d-af5f-11e252adf5cf:101",
+        "1bd6e137-8296-439d-af5f-11e252adf5cf"
+      ]
+    },
+    "SJC-BP-12600228": {
+      "fingerprint": "6a2277eaf7b9ee6b9e3d6d0a62e6caca106683b548259151609affb07554f4ac",
+      "countyID": "FL-12109",
+      "title": "Mikma Properties Drywall",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-05T21:18:35.703725+00:00",
+      "nextCheckAt": "2026-12-06T21:18:35.703725+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12600228",
+        "12600228"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:ZON 25-0014:3141": {
+      "fingerprint": "bf59a2c811ddeaeb79e6b6790f0e65622acff94773492a37437527a0ec677672",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: ZON 25-0014",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-05T21:18:35.703725+00:00",
+      "nextCheckAt": "2026-12-06T21:18:35.703725+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:ZON 25-0014:3141",
+        "ZON 25-0014"
+      ]
+    },
+    "FL-12035:flagler-development:201b43b5-9454-4cb6-be08-9e32d45a3e4e:207": {
+      "fingerprint": "d30b34bb05aa7511b33475924aa77a36eb50911b2373875d3ebf2bd5bc258dec",
+      "countyID": "FL-12035",
+      "title": "Evolve Palm Coast Phase 2",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-05T21:18:35.703725+00:00",
+      "nextCheckAt": "2026-12-06T21:18:35.703725+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:201b43b5-9454-4cb6-be08-9e32d45a3e4e:207",
+        "201b43b5-9454-4cb6-be08-9e32d45a3e4e"
+      ]
+    },
+    "SJC-BP-12600293": {
+      "fingerprint": "952f83098dccc0bc2969948183a16ecc56ec02f88e588e41ff8f9f967541325f",
+      "countyID": "FL-12109",
+      "title": "Total Salon Studios",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-05T21:18:35.703725+00:00",
+      "nextCheckAt": "2026-12-06T21:18:35.703725+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12600293",
+        "12600293"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:ZON 25-0016:3143": {
+      "fingerprint": "6414a3ca1d66c5cfb78cb91b9546daafd6ee3e31e0cc362a093fb32220d6cc66",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: ZON 25-0016",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-05T21:18:35.703725+00:00",
+      "nextCheckAt": "2026-12-06T21:18:35.703725+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:ZON 25-0016:3143",
+        "ZON 25-0016"
+      ]
+    },
+    "FL-12035:flagler-development:20a2352a-acfb-45b9-af55-83a5c66e708b:42": {
+      "fingerprint": "49e1046bcb0f640c164c3a12ad18ca4e4f82c5003cbddfd78c0a6b4a135ed484",
+      "countyID": "FL-12035",
+      "title": "Grand Landings Phase I",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-05T21:18:35.703725+00:00",
+      "nextCheckAt": "2026-12-06T21:18:35.703725+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:20a2352a-acfb-45b9-af55-83a5c66e708b:42",
+        "20a2352a-acfb-45b9-af55-83a5c66e708b"
+      ]
+    },
+    "SJC-BP-12600423": {
+      "fingerprint": "e90ae66de3f146f540a9f8ba061d7378a24278c33e572776e176ed8b68e7cda3",
+      "countyID": "FL-12109",
+      "title": "Salon MM",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-05T21:18:35.703725+00:00",
+      "nextCheckAt": "2026-12-06T21:18:35.703725+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12600423",
+        "12600423"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:ZON 25-0018:3144": {
+      "fingerprint": "948e031ff39a5bbe15f958eb8935b53e27f09ab530e5579d4306f2be8d8ab1f3",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: ZON 25-0018",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-05T21:18:35.703725+00:00",
+      "nextCheckAt": "2026-12-06T21:18:35.703725+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:ZON 25-0018:3144",
+        "ZON 25-0018"
+      ]
+    },
+    "FL-12035:flagler-development:20e2be54-6d03-4268-8ab3-d2b70e561874:71": {
+      "fingerprint": "a67ae2c7546751d7922c729d343792639d3f5305a81587b2b6438b412f893904",
+      "countyID": "FL-12035",
+      "title": "Matanzas West Dos Palmas",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-05T21:18:35.703725+00:00",
+      "nextCheckAt": "2026-12-06T21:18:35.703725+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:20e2be54-6d03-4268-8ab3-d2b70e561874:71",
+        "20e2be54-6d03-4268-8ab3-d2b70e561874"
+      ]
+    },
+    "SJC-BP-12600581": {
+      "fingerprint": "2bbda6e5baf7bf62577f1faa5bd009504ffe3d67a4e213a9ab8427f9c2fb4fef",
+      "countyID": "FL-12109",
+      "title": "MW Bldg 4",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-05T21:18:35.703725+00:00",
+      "nextCheckAt": "2026-12-06T21:18:35.703725+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12600581",
+        "12600581"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:ZON 25-0019:3146": {
+      "fingerprint": "cca2ffc7d85b396dd51edd855b955867ee7fc219cb7fb05ab0cbfe5b045e59f8",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: ZON 25-0019",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-05T21:18:35.703725+00:00",
+      "nextCheckAt": "2026-12-06T21:18:35.703725+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:ZON 25-0019:3146",
+        "ZON 25-0019"
+      ]
     }
   },
-  "generatedAt": "2026-12-04T21:29:58.994964+00:00",
+  "generatedAt": "2026-12-05T21:18:35.703725+00:00",
   "lastRun": {
     "aiRequested": false,
     "aiStatus": "not_requested",
