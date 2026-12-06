@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "countyID": "FL-12109",
+  "sourceLabel": "User-provided SJC News construction map dated2026-12-03; public post URL not supplied",
+  "authority": "unverified_public_community_leads",
+  "publicationAllowed": false,
+  "projects": [
+    {
+      "name": "Walmart Supercenter",
+      "claimAsPosted": "Building now",
+      "sourceDate": "2026-12-03"
+    },
+    {
+      "name": "Chipotle",
+      "claimAsPosted": "Opened Dec 3",
+      "sourceDate": "2026-12-03"
+    },
+    {
+      "name": "First Watch",
+      "claimAsPosted": "Building now",
+      "sourceDate": "2026-12-03"
+    },
+    {
+      "name": "Panda Express",
+      "claimAsPosted": "Opened Oct 27",
+      "sourceDate": "2026-12-03"
+    },
+    {
+      "name": "White Castle",
+      "claimAsPosted": "Permitted",
+      "sourceDate": "2026-12-03"
+    },
+    {
+      "name": "Legends Landing",
+      "claimAsPosted": "Proposed",
+      "sourceDate": "2026-12-03"
+    },
+    {
+      "name": "Taco Bell",
+      "claimAsPosted": "Wrapping up Dec",
+      "sourceDate": "2026-12-03"
+    },
+    {
+      "name": "Chick-fil-A",
+      "claimAsPosted": "In review",
+      "sourceDate": "2026-12-03"
+    },
+    {
+      "name": "Dutch Bros",
+      "claimAsPosted": "Summer 2027",
+      "sourceDate": "2026-12-03"
+    },
+    {
+      "name": "Daily\u2019s #2",
+      "claimAsPosted": "Early 2027",
+      "sourceDate": "2026-12-03"
+    },
+    {
+      "name": "Helow Center (grocery)",
+      "claimAsPosted": "Proposed",
+      "sourceDate": "2026-12-03"
+    },
+    {
+      "name": "UF Health Durbin Park",
+      "claimAsPosted": "Fall 2026",
+      "sourceDate": "2026-12-03"
+    },
+    {
+      "name": "Whole Foods",
+      "claimAsPosted": "Coming",
+      "sourceDate": "2026-12-03"
+    },
+    {
+      "name": "Beachwalk Compass Hotel",
+      "claimAsPosted": "Planned",
+      "sourceDate": "2026-12-03"
+    },
+    {
+      "name": "Smalls Sliders",
+      "claimAsPosted": "Open",
+      "sourceDate": "2026-12-03"
+    },
+    {
+      "name": "Beachwalk Station 3",
+      "claimAsPosted": "Paused",
+      "sourceDate": "2026-12-03"
+    },
+    {
+      "name": "Silverleaf Station 22",
+      "claimAsPosted": "Building now",
+      "sourceDate": "2026-12-03"
+    },
+    {
+      "name": "Silverleaf Corner Shops",
+      "claimAsPosted": "Filed",
+      "sourceDate": "2026-12-03"
+    },
+    {
+      "name": "Taverna 108",
+      "claimAsPosted": "Renovating",
+      "sourceDate": "2026-12-03"
+    },
+    {
+      "name": "Hannia Auto Complex",
+      "claimAsPosted": "Approved Dec 1",
+      "sourceDate": "2026-12-03",
+      "aliases": [
+        "Hanania Auto Group"
+      ]
+    },
+    {
+      "name": "Walmart Neighborhood Market",
+      "claimAsPosted": "Proposal only",
+      "sourceDate": "2026-12-03"
+    },
+    {
+      "name": "Trader Joe\u2019s",
+      "claimAsPosted": "Proposed",
+      "sourceDate": "2026-12-03"
+    }
+  ]
+}
