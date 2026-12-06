@@ -8,7 +8,7 @@ county. Cloning the workflow does not make public records proprietary.
 
 ## Run and inspect
 
-GitHub Actions â†’ **BBA County Agents and Pin QC** â†’ Run workflow. It also runs daily
+GitHub Actions -> **BBA County Agents and Pin QC** -> Run workflow. It also runs daily
 at14:35UTC. Tests gate seven county jobs, regional transportation and pin QC.
 Each job is independent; a blocked source does not cancel other counties.
 Public-source intake needs no API secret and makes no paid AI calls. Existing
@@ -110,7 +110,7 @@ python scripts/bba_regional_transport.py --refresh
 python scripts/bba_pin_qc.py --online --budget 50
 ```
 
-## Shared daily evidence lane â€” prepared December4
+## Shared daily evidence lane - prepared December4
 
 Every county runner now invokes bba_daily_evidence.review after intake. It performs
 up to20 fair/changed-first primary checks and10 bounded source watches within a
