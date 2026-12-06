@@ -6,6 +6,7 @@ from datetime import datetime, timezone
 import json
 from pathlib import Path
 import bba_county_discovery as discovery
+import bba_daily_evidence as evidence
 
 ROOT=Path(__file__).resolve().parents[1]
 
@@ -20,9 +21,24 @@ def followups(county, report):
             'automaticPublication':False})
     return tasks
 
+def with_watchlist(county):
+    path=ROOT/'config/community-watchlists'/(county['id']+'.json')
+    if not path.exists():return county
+    data=json.loads(path.read_text())
+    if data.get('countyID')!=county['id'] or data.get('publicationAllowed') is not False:raise ValueError('Community list is not an unverified same-county lead list')
+    names=[name for project in data['projects'] for name in [project['name']]+project.get('aliases',[])]
+    if len(names)>100 or any(not isinstance(n,str) or len(n)>150 for n in names):raise ValueError('Unbounded community list')
+    queries=[]
+    for start in range(0,len(names),4):
+        terms=' OR '.join('"'+n.replace('"','')+'"' for n in names[start:start+4])
+        queries.append('"'+county['name']+'" ('+terms+') development construction permit')
+    return dict(county,queries=county.get('queries',[])+queries)
+
 def run(county, out, state):
+    county=with_watchlist(county)
     code=discovery.run(county,out,state)
     report=json.loads((out/(county['id']+'.review.json')).read_text())
+    evidence_report=evidence.review(county,report,out,state/(county['id']+'.evidence-state.json'))
     structured=bool(county.get('register') or county.get('gis'))
     result={'countyID':county['id'],'generatedAt':datetime.now(timezone.utc).isoformat(),
         'template':county['agent_set']['template'],'roles':county['agent_set']['roles'],
@@ -30,6 +46,7 @@ def run(county, out, state):
         'collectorExitCode':code,'coverageStatus':report['status'],
         'recordCount':len(report['records']),'leadCount':len(report['leads']),
         'knownGaps':report['known_gaps'],'followupTasks':followups(county,report),
+        'dailyEvidenceChecks':evidence_report['reviewedThisRun'],'primarySourceWatches':len(evidence_report['sourceWatches']),
         'publicationAllowed':False,'note':'Indexed leads and department pages are research inputs, not verified pins. Existing timing policy/publishers remain the acceptance gates.'}
     (out/(county['id']+'.agents.json')).write_text(json.dumps(result,indent=2)+'\n')
     # New county scaffolds can collect useful leads, but report missing adapters explicitly.
