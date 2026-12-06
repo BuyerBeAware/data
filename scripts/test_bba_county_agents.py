@@ -54,6 +54,14 @@ class Transport(unittest.TestCase):
         with self.assertRaises(ValueError):transport.corridor('Duval only','2026-12-01')
 
 class PinQC(unittest.TestCase):
+    def test_failure_diagnostic_identifies_pin_and_keeps_failure(self):
+        report={'hardFailures':[{'recordID':'NZVAR2026000027','reason':'point_outside_claimed_county'}],'boundaryErrors':[]}
+        old=copy.deepcopy(report);lines=qc.diagnostics(report)
+        self.assertIn('NZVAR2026000027',lines[0]);self.assertIn('point_outside_claimed_county',lines[0]);self.assertEqual(report,old)
+    def test_unavailable_boundary_diagnostic_not_reported_as_pass(self):
+        lines=qc.diagnostics({'hardFailures':[],'boundaryErrors':[{'countyID':'FL-12031','error':'Source unavailable'}]})
+        self.assertIn('NOT VERIFIED',lines[0]);self.assertIn('FL-12031',lines[0])
+
     def test_current_feed_structural_pass_not_accuracy_claim(self):
         r=qc.audit([pin()],COUNTIES)
         self.assertEqual(r['hardFailures'],[])
