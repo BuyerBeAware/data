@@ -128,9 +128,19 @@ def run(feed,out,config,baseline=None,online=False,budget=50,state=None):
         state.parent.mkdir(parents=True,exist_ok=True);state.write_text(json.dumps(ledger,indent=2)+'\n')
     return report
 
+def diagnostics(report):
+    """Keep a failed gate failed, but make its exact reason visible in job output."""
+    lines=[]
+    for failure in report.get('hardFailures',[]):
+        lines.append('PIN QC FAILED: '+str(failure.get('recordID'))+' â€” '+str(failure.get('reason')))
+    for failure in report.get('boundaryErrors',[]):
+        lines.append('COUNTY BOUNDARY NOT VERIFIED: '+str(failure.get('countyID'))+' â€” '+str(failure.get('error')))
+    return lines
+
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--feed',type=Path,default=ROOT/'feeds/beta-v2.json');p.add_argument('--out',type=Path,default=ROOT/'research-output/pin-qc.json');p.add_argument('--config',type=Path,default=ROOT/'config/county-agents/nefl.json');p.add_argument('--baseline',type=Path);p.add_argument('--online',action='store_true');p.add_argument('--budget',type=int,default=50);p.add_argument('--state',type=Path,default=ROOT/'research-state/pin-qc-links.json');a=p.parse_args()
     if not 1<=a.budget<=100:p.error('budget must be1..100')
     r=run(a.feed,a.out,a.config,a.baseline,a.online,a.budget,a.state)
     print(json.dumps({k:r[k] for k in ('records','status','reviewCounts','deferredLinks','liveAuditComplete')}))
+    for line in diagnostics(r):print(line)
     raise SystemExit(bool(r['hardFailures'] or r['boundaryErrors']))
