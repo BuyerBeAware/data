@@ -8,7 +8,7 @@ county. Cloning the workflow does not make public records proprietary.
 
 ## Run and inspect
 
-GitHub Actions → **BBA County Agents and Pin QC** → Run workflow. It also runs daily
+GitHub Actions â†’ **BBA County Agents and Pin QC** â†’ Run workflow. It also runs daily
 at14:35UTC. Tests gate seven county jobs, regional transportation and pin QC.
 Each job is independent; a blocked source does not cancel other counties.
 Public-source intake needs no API secret and makes no paid AI calls. Existing
@@ -25,7 +25,7 @@ pins automatically. Existing tested publishers remain the acceptance gates.
 
 | County | Structured intake reused | Outstanding |
 |---|---|---|
-| St. Johns | Seven application types, rotating detail/history intake | Other permit types and municipal systems; selected commercial pilot remains its existing separate workflow |
+| St. Johns | Eight application types including COMM commercial plans, rotating detail/history intake | Other permit types and municipal systems; selected commercial pilot remains its existing separate workflow |
 | Flagler | Palm Coast planning/capital and Flagler development GIS | Other municipal systems and complete building permits |
 | Clay | County zoning and bonded-road GIS | Full pending/permit system and municipal systems |
 | Duval | Jacksonville capital point GIS | Building/zoning and Beaches/Baldwin systems |
@@ -109,3 +109,29 @@ python scripts/bba_county_agents.py --county FL-12089
 python scripts/bba_regional_transport.py --refresh
 python scripts/bba_pin_qc.py --online --budget 50
 ```
+
+## Shared daily evidence lane â€” prepared December4
+
+Every county runner now invokes bba_daily_evidence.review after intake. It performs
+up to20 fair/changed-first primary checks and10 bounded source watches within a
+four-minute extra budget. Current exact structured project references are checked
+independently of readable human map pages. Failed identity/source checks remain
+visible; they do not verify construction. New/changed source hashes and six grouped
+St.Johns community-watchlist queries supplement existing news/developer/community
+intake. The22 December3 SJC News map entries are unverified leads, not approvedpins.
+COMM was omitted from both St.Johns configurations; now included alongside the
+seven existing types. Listings/events never establish physical start/completion.
+
+Daily means scheduled public-source checks, not a guaranteed24-hour detection or
+publication SLA. Workload rotates; not every existing case is deeply researched
+every day. Private engineering proposals cannot be detected until public records
+appear. Full Jacksonville building/zoning/municipal adapters still remain gaps.
+These queues do not automatically publish name-only matches or guess coordinates.
+
+A separate daily15:45UTC pre-permit publisher rechecks exact city capital project
+011356 and its limits, then refreshes feeds/planning-roads-v1.json. It is a road
+CATALOGUE without pins/geometry/workyears; arbitrary other projects are not
+automatically accepted. Phase/scope changes fail for review. App27 reads this
+separate catalogue while preserving all existing roads and map feeds; TestFlight26
+does not contain this new reader. Deployment/hosted-run status must be checked
+in the workspace continuity log before claiming this prepared update is live.
