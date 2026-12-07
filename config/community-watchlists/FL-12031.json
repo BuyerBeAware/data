@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "countyID": "FL-12031",
+  "sourceLabel": "December7 public-source corridor audit; identity supported by enacted city ordinance2025-0776-E; physical work timing and geometry require review",
+  "authority": "public_project_research_leads",
+  "publicationAllowed": false,
+  "projects": [
+    {
+      "name": "Jacksonville Surf Park",
+      "aliases": [
+        "Aventuur Jax Propco",
+        "Jax Surf Park"
+      ],
+      "sourceURL": "https://jaxcityc.legistar.com/LegislationDetail.aspx?GUID=79608565-18D1-4F4B-B387-B904A9E8234C&ID=7698983&Options=&Search=",
+      "claimAsPosted": "City incentive ordinance enacted Nov12,2025; not a construction-completion or opening claim"
+    }
+  ]
+}

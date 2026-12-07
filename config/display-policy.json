@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "policy": "Exclude explicit inactive dispositions and confirmed physical completion; retain audit history outside display feeds. Administrative closure alone is not physical completion.",
+  "displayExclusions": [
+    {
+      "projectId": "NZVAR2026000027",
+      "disposition": "withdrawn",
+      "sourceURL": "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplType=NZVAR&ApplNum=2026000027",
+      "checkedAt": "2026-12-07T11:52:58.026991+00:00",
+      "effectiveDate": "2026-11-19",
+      "reason": "County records applicant withdrawal and intended sign relocation for Duval permitting. No replacement location or Duval permit verified."
+    }
+  ]
+}

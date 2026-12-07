@@ -19,7 +19,7 @@ class DailyEvidenceTests(unittest.TestCase):
   self.assertEqual(len(expanded['queries'])-len(c['queries']),6);self.assertEqual(c,before);self.assertTrue(any('White Castle' in q for q in expanded['queries']));self.assertTrue(any('Hanania Auto Group' in q for q in expanded['queries']))
  def test_county_pipeline_runs_shared_review(self):
   import bba_county_agents as agents
-  county={'id':'FL-12031','gis':[{}],'agent_set':{'template':'shared','roles':['review']}}
+  county={'id':'FL-12031','name':'Duval County','gis':[{}],'agent_set':{'template':'shared','roles':['review']}}
   report={'records':[],'leads':[],'status':'partial','known_gaps':['Incomplete']}
   with tempfile.TemporaryDirectory() as tmp:
    root=Path(tmp);(root/'FL-12031.review.json').write_text(json.dumps(report))
@@ -50,4 +50,26 @@ class DailyEvidenceTests(unittest.TestCase):
   c={'id':'FL-12109','name':'St Johns County','official_pages':[],'coverage_gaps':[]};r={'id':'case1','title':'Test Case','record_number':'2026000001','source_urls':['https://www.sjcfl.us/case']};old=copy.deepcopy(r)
   with tempfile.TemporaryDirectory() as tmp,patch.object(e,'read',return_value=('2026000001 Plan review completed2026','a'*64,[])):
    result=e.review(c,{'records':[r]},Path(tmp),Path(tmp)/'state.json',1);self.assertEqual(result['evidenceChecks'][0]['status'],'identity_checked');self.assertNotIn('constructionStatus',str(result));self.assertEqual(r,old)
+class CorridorWatchTests(unittest.TestCase):
+ def test_exact_primary_project_watches_and_county_separation(self):
+  import bba_county_agents as agents
+  cfg=json.loads((e.ROOT/'config/county-agents/nefl.json').read_text())
+  duval=next(c for c in cfg['counties'] if c['id']=='FL-12031')
+  sjc=next(c for c in cfg['counties'] if c['id']=='FL-12109')
+  self.assertTrue(any('7698983' in u for u in duval['project_watches']))
+  self.assertTrue(all('legistar' not in u for u in sjc['project_watches']))
+  self.assertTrue(e.allowed(duval['project_watches'][0],duval))
+  self.assertFalse(e.allowed(duval['project_watches'][0],sjc))
+  expanded=agents.with_watchlist(duval)
+  self.assertTrue(any('Jacksonville Surf Park' in q for q in expanded['queries']))
+  self.assertFalse(any('Water Lily' in q or "Ford's Garage" in q for q in expanded['queries']))
+ def test_project_watch_is_review_only(self):
+  c={'id':'test','name':'test','official_pages':[],'project_watches':['https://city.example/case/123'],'coverage_gaps':[]}
+  with tempfile.TemporaryDirectory() as tmp,patch.object(e,'read',return_value=('Enacted 2025 planning agreement','a'*64,[])):
+   result=e.review(c,{'records':[]},Path(tmp),Path(tmp)/'state.json',1)
+   self.assertEqual(len(result['sourceWatches']),1)
+   self.assertEqual(result['sourceWatches'][0]['status'],'checked')
+   self.assertFalse(result['sourceWatches'][0]['publicationAllowed'])
+   self.assertNotIn('projectedStartDate',str(result))
+
 if __name__=='__main__':unittest.main()

@@ -35,6 +35,7 @@ def publish(root,row):
  target=root/'feeds/beta-v2.json';old=json.loads(target.read_text());core.validate(old['projects'])
  if old.get('counties')!=['FL-12109','FL-12035','FL-12019'] or old.get('audience')!='bba-beta':raise ValueError('Unexpected beta-v2 contract')
  rows,changes=core.merge(old['projects'],[row]);out=dict(old);out['projects']=rows;out['generatedAt']=datetime.now(timezone.utc).isoformat();out['revision']=core.digest({'projects':rows,'researchProjects':old.get('researchProjects',[])} if old.get('researchProjects') else rows)
+ out=core.display_policy.apply_output(out,changes.get('retirements',[]),root=root)
  if len(json.dumps(out).encode())>8_000_000:raise ValueError('Native feed byte budget exceeded')
  # Original metadata, research records, IDs and coordinates remain intact.
  core.write(root/'feeds/history-v2'/(old['revision']+'.json'),old);core.write(root/'feeds/history-v2'/(out['revision']+'.json'),out);core.write(target,out)

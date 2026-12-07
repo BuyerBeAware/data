@@ -20,7 +20,7 @@ def safe(url):
  return p.scheme=='https' and bool(p.hostname) and not p.username and not p.password and p.port in (None,443)
 def allowed(url,county):
  if not safe(url):return False
- hosts={urlsplit(u).hostname for u in county.get('official_pages',[])+WATCHES.get(county['id'],[])}
+ hosts={urlsplit(u).hostname for u in county.get('official_pages',[])+county.get('project_watches',[])+WATCHES.get(county['id'],[])}
  hosts.update(urlsplit(g['url']).hostname for g in county.get('gis',[]))
  if county.get('register'):hosts.add(urlsplit(county['register']['base']).hostname)
  return urlsplit(url).hostname in hosts
@@ -84,7 +84,7 @@ def review(county,report,out,state_path,limit=20):
     # A reachable page or a name match never becomes a physical-work claim.
    except Exception as e:result.update(sourceURL=url,status='unavailable',error=type(e).__name__)
   checks.append(result);state.setdefault('checks',{})[row['id']]=result
- roots=list(dict.fromkeys(WATCHES.get(county['id'],[])+county.get('official_pages',[])[:2]));seen=set();queue=[(u,0) for u in roots];previous=state.setdefault('watches',{})
+ roots=list(dict.fromkeys(WATCHES.get(county['id'],[])+county.get('official_pages',[])[:2]+county.get('project_watches',[])[:6]));seen=set();queue=[(u,0) for u in roots];previous=state.setdefault('watches',{})
  while queue and len(watch)<10 and time.monotonic()-started<240:
   url,depth=queue.pop(0)
   if url in seen or not allowed(url,county):continue

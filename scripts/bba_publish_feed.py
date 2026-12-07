@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Publish a versioned beta feed from complete official GIS snapshots; no AI key.
-Legacy/production projects.json is never a destination. Old pins are never deleted
-or moved automatically. Unlocated records and news remain review artifacts.
+Legacy/production projects.json is never a destination. Active pins are never silently removed or moved. Explicit inactive dispositions
+are retired from display with sourced metadata; audit snapshots remain separate. Unlocated records and news remain review artifacts.
 """
 import argparse
 from bba_capital_timing import enrich as enrich_capital_timing
+import bba_display_policy as display_policy
 from datetime import datetime, timezone
 import hashlib
 import json
@@ -59,7 +60,7 @@ def validate(rows):
 
 
 def merge(previous, incoming):
-    """Exact identities only. Keep all history; changed coordinates go to review."""
+    """Exact identities only. Retain eligible identities; changed coordinates go to review."""
     validate(previous)
     out={r['projectId']:dict(r) for r in previous};held=[];added=0;updated=0;seen={}
     for r in incoming:
@@ -74,8 +75,8 @@ def merge(previous, incoming):
         if key not in out:added+=1
         elif out[key]!=r:updated+=1
         out[key]=dict(r)
-    rows=list(out.values());validate(rows)
-    return rows,{'added':added,'updated':updated,'retained':len(previous),'withheld':held}
+    rows,retired=display_policy.partition(list(out.values()));validate(rows)
+    return rows,{'added':added,'updated':updated,'retained':len(previous),'withheld':held,'retirements':retired}
 
 
 def base_record(ident,title,description,source,lat,lng,county,stamp,basis,urls):
@@ -180,7 +181,7 @@ def run(root,artifacts):
         merged=enrich(merged,evidence)
     from bba_timing_policy import apply_file as apply_timing
     merged=apply_timing(merged,root)
-    # Keep unresolved historical records across rotating report windows. A newly
+    # Keep eligible unresolved records across rotating report windows. A newly
     # qualified exact identity leaves this list when it gains a map location.
     saved_research=json.loads(target.read_text()).get('researchProjects',[]) if target.exists() else []
     research_by_id={r['projectId']:r for r in saved_research}
@@ -192,6 +193,7 @@ def run(root,artifacts):
         'counties':[SJC,FLAGLER],'projects':merged,'researchProjects':research,
         'coverage':{'scope':'Official county/municipal project GIS areas; incomplete permit and work-date coverage. News/unlocated records remain review-only.',
                     'stJohnsAccepted':len(sjc),'flaglerAccepted':len(flagler),'commercialAccepted':len(commercial),'unmappedCommercial':len(research)}}
+    generated=display_policy.apply_output(generated,changes.get('retirements',[]),root=root)
     if target.exists():
         old=json.loads(target.read_text());write(feeds/'history'/(old['revision']+'.json'),old)
     write(feeds/'history'/(generated['revision']+'.json'),generated)

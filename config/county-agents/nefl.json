@@ -222,7 +222,9 @@
         "site:fdot.gov rail freight passenger transit airport port work program",
         "site:sjrwmd.com environmental resource permit",
         "site:floridadep.gov permit",
-        "site:federalregister.gov transportation approval"
+        "site:federalregister.gov transportation approval",
+        "Jacksonville Surf Park Aventuur eTown 2025-0776 permit construction schedule",
+        "Jacksonville SR 9B I-95 private retail shopping center site plan tenant permit"
       ],
       "coverage_gaps": [
         "Official capital point layer integrated for research; zoning/building and municipal permit systems need adapters",
@@ -240,7 +242,10 @@
         ],
         "structured_intake": true,
         "review_only": true
-      }
+      },
+      "project_watches": [
+        "https://jaxcityc.legistar.com/LegislationDetail.aspx?GUID=79608565-18D1-4F4B-B387-B904A9E8234C&ID=7698983&Options=&Search="
+      ]
     },
     {
       "id": "FL-12035",
@@ -542,7 +547,8 @@
         "site:nflroads.com highway widening bridge project limits",
         "site:fdot.gov rail freight passenger transit airport port work program",
         "site:sjrwmd.com environmental resource permit",
-        "site:federalregister.gov transportation approval"
+        "site:federalregister.gov transportation approval",
+        "Durbin Park Phase 2 Gatlin SR 9B I-95 retail master development plan tenant construction"
       ],
       "agent_set": {
         "template": "st-johns-v1",
@@ -556,7 +562,10 @@
         ],
         "structured_intake": true,
         "review_only": true
-      }
+      },
+      "project_watches": [
+        "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2026000009&ApplType=MAJMOD"
+      ]
     }
   ]
 }

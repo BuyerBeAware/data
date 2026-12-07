@@ -2,6 +2,7 @@
 Hard schema/identity/coordinate regressions fail; missing/stale/conflicting evidence
 creates explicit review tasks. No automatic map moves, merges, removals or work dates.
 """
+import bba_display_policy as display_policy
 import argparse
 from collections import Counter
 from datetime import datetime, timezone, timedelta
@@ -63,6 +64,7 @@ def audit(rows, counties, baseline=None, county_rings=None, now=None):
     def fail(key,reason):hard.append({'recordID':key,'reason':reason})
     for row in rows:
         key=row.get('projectId');issues=[]
+        if display_policy.reason(row):fail(key,'inactive_record_in_display_feed')
         if not isinstance(key,str) or not key.strip() or key in seen:fail(key,'missing_or_duplicate_identity')
         seen.add(key if isinstance(key,str) else None)
         if isinstance(key,str):current[key]=row
@@ -95,7 +97,8 @@ def audit(rows, counties, baseline=None, county_rings=None, now=None):
     if baseline is not None:
         for old in baseline:
             key=old['projectId'];new=current.get(key)
-            if new is None:fail(key,'protected_pin_removed')
+            if new is None:
+                if not display_policy.reason(old):fail(key,'protected_pin_removed')
             elif any(old.get(k)!=new.get(k) for k in ('latitude','longitude','countyID')):fail(key,'protected_coordinate_or_county_changed')
     return {'schemaVersion':1,'generatedAt':now.isoformat(),'records':len(rows),'hardFailures':hard,
         'reviewCounts':dict(Counter(i for t in tasks for i in t['issues'])),'queue':tasks,

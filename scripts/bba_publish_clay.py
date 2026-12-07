@@ -73,6 +73,7 @@ def run(root,artifacts):
         'counties':[core.SJC,core.FLAGLER,CLAY],'projects':merged,'researchProjects':legacy.get('researchProjects',[]),
         'coverage':{'scope':'Three-county beta v2; incomplete permit/work-date coverage. Unsupported evidence remains in review.','clayAccepted':len(incoming)}}
     if len(json.dumps(output,ensure_ascii=False).encode())>8_000_000:raise ValueError('Client feed byte limit exceeded')
+    output=core.display_policy.apply_output(output,base_changes.get('retirements',[])+changes.get('retirements',[]),root=root)
     if target.exists():
         old=json.loads(target.read_text());core.write(feeds/'history-v2'/(old['revision']+'.json'),old)
     core.write(feeds/'history-v2'/(output['revision']+'.json'),output)
