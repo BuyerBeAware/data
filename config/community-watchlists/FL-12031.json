@@ -12,7 +12,28 @@
         "Jax Surf Park"
       ],
       "sourceURL": "https://jaxcityc.legistar.com/LegislationDetail.aspx?GUID=79608565-18D1-4F4B-B387-B904A9E8234C&ID=7698983&Options=&Search=",
-      "claimAsPosted": "City incentive ordinance enacted Nov12,2025; not a construction-completion or opening claim"
+      "claimAsPosted": "City incentive ordinance enacted Nov12,2025; not a construction-completion or opening claim",
+      "addressAliases": [
+        "11374 eTown Parkway",
+        "11525 eTown Parkway"
+      ],
+      "entityAliases": [
+        "Aventuur Jax Propco LLC",
+        "Prosser | Prime AE"
+      ],
+      "filingSeeds": [
+        {
+          "number": "L-26-430051.000",
+          "url": "https://jaxepics.coj.net/Permit/View/43785C",
+          "phase": "sitework"
+        }
+      ],
+      "linkedRecordNumbers": [
+        "SDP-25-119871.000",
+        "CCO-25-119871.001",
+        "B-26-453672.000",
+        "B-26-453813.000"
+      ]
     }
   ]
 }

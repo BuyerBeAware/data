@@ -7,26 +7,19 @@ import json
 from pathlib import Path
 import bba_county_discovery as discovery
 import bba_daily_evidence as evidence
+from bba_filing_links import followup_task, feedback
 
 ROOT=Path(__file__).resolve().parents[1]
 
 def followups(county, report):
-    tasks=[]
-    for row in report.get('records',[]):
-        identity=row.get('record_number') or row['id']
-        tasks.append({'recordID':row['id'],'countyID':county['id'],'exactIdentity':identity,
-            'queries':[f'"{county["name"]}" "{identity}" {topic}' for topic in
-                ['staff report parcel site plan','construction start opening completion','amendment hearing approval denial']],
-            'requiredEvidence':['Same county and exact legal identity/phase','Parcel or official project geometry; compare description and existing point','Dated project-specific passage; hearings, permits and fiscal years are separate events'],
-            'automaticPublication':False})
-    return tasks
+    return [followup_task(county, row) for row in report.get('records', [])]
 
 def with_watchlist(county):
     path=ROOT/'config/community-watchlists'/(county['id']+'.json')
     if not path.exists():return county
     data=json.loads(path.read_text())
     if data.get('countyID')!=county['id'] or data.get('publicationAllowed') is not False:raise ValueError('Community list is not an unverified same-county lead list')
-    names=[name for project in data['projects'] for name in [project['name']]+project.get('aliases',[])]
+    names=[name for project in data['projects'] for name in [project['name']]+project.get('aliases',[])+project.get('addressAliases',[])+project.get('entityAliases',[])]
     if len(names)>100 or any(not isinstance(n,str) or len(n)>150 for n in names):raise ValueError('Unbounded community list')
     queries=[]
     for start in range(0,len(names),4):
@@ -47,6 +40,7 @@ def run(county, out, state):
         'recordCount':len(report['records']),'leadCount':len(report['leads']),
         'knownGaps':report['known_gaps'],'followupTasks':followups(county,report),
         'dailyEvidenceChecks':evidence_report['reviewedThisRun'],'primarySourceWatches':len(evidence_report['sourceWatches']),
+        'linkedFilingEvidence':feedback(out/(county['id']+'.filings.json'),county['id']),
         'publicationAllowed':False,'note':'Indexed leads and department pages are research inputs, not verified pins. Existing timing policy/publishers remain the acceptance gates.'}
     (out/(county['id']+'.agents.json')).write_text(json.dumps(result,indent=2)+'\n')
     # New county scaffolds can collect useful leads, but report missing adapters explicitly.
