@@ -5,14 +5,12 @@
       "fingerprint": "0eff304e266e05937d2ffded7aef4fcd8c4af15153d4839b1521cc9323355b7a",
       "countyID": "FL-12019",
       "title": "2. County Road 209 from CR 315B to Highway 17",
-      "state": "ai_unavailable",
-      "checkedAt": "2026-11-30T04:44:45.560461+00:00",
-      "nextCheckAt": "2026-12-01T04:44:45.560461+00:00",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
+      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
       "accepted": [],
       "review": [],
-      "errors": [
-        "AuthenticationError"
-      ],
+      "errors": [],
       "searchIdentities": [
         "FL-12019:clay-bonded-roads:2:5"
       ]
@@ -53,9 +51,9 @@
       "fingerprint": "cc94e833a5ef580acbb49c9412aab3abb0cf0e32434c52d49524d15424cf4b2c",
       "countyID": "FL-12019",
       "title": "6B. First Coast Connector from SR 23 to CR 315 - DB",
-      "state": "ai_unavailable",
-      "checkedAt": "2026-11-30T04:44:45.560461+00:00",
-      "nextCheckAt": "2026-12-01T04:44:45.560461+00:00",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
+      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -150,14 +148,12 @@
       "fingerprint": "51b2a476569240d7208e74d12f904fa52a3164f2f849feb458aeacec08fe2dfd",
       "countyID": "FL-12019",
       "title": "6A. First Coast Connector from US 17 to CR 315 - Group 2",
-      "state": "ai_unavailable",
-      "checkedAt": "2026-11-30T12:33:19.479618+00:00",
-      "nextCheckAt": "2026-12-01T12:33:19.479618+00:00",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
+      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
       "accepted": [],
       "review": [],
-      "errors": [
-        "AuthenticationError"
-      ],
+      "errors": [],
       "searchIdentities": [
         "FL-12019:clay-bonded-roads:6:8"
       ]
@@ -197,9 +193,9 @@
       "fingerprint": "2adec39921f06ac6a93513752144f71be777336bee7ae6ad5e1a3c98700e2038",
       "countyID": "FL-12019",
       "title": "1. County Road 218 from Pine Tree Ln to Cosmos Ave",
-      "state": "ai_unavailable",
-      "checkedAt": "2026-11-30T12:33:19.479618+00:00",
-      "nextCheckAt": "2026-12-01T12:33:19.479618+00:00",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
+      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2645,9 +2641,323 @@
         "FL-12019:clay-zoning-ordinances:ZON 26-0011:3164",
         "ZON 26-0011"
       ]
+    },
+    "FL-12019:clay-zoning-ordinances:ZON 26-0015:3165": {
+      "fingerprint": "922fde1984b7840f49eaa289fa934fc6a5728d39b143f2b5757b2b70797e3e2f",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: ZON 26-0015",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
+      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:ZON 26-0015:3165",
+        "ZON 26-0015"
+      ]
+    },
+    "FL-12035:flagler-development:3362f6fb-38ba-4e80-88d8-18c96ad05e6c:6": {
+      "fingerprint": "bff5e433d59efcb20a827526a340aa5daddcb50f50a796d93a279127c879b5f2",
+      "countyID": "FL-12035",
+      "title": "American Village Multi-family",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
+      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:3362f6fb-38ba-4e80-88d8-18c96ad05e6c:6",
+        "3362f6fb-38ba-4e80-88d8-18c96ad05e6c"
+      ]
+    },
+    "SJC-BP-12511895": {
+      "fingerprint": "e8a3538c6d16273ff15410cbe55ceb804b321958aae7541b214fce7fc66bf991",
+      "countyID": "FL-12109",
+      "title": "Ascension St Vincents MRI Reno",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
+      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12511895",
+        "12511895"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:ZON 26-0017:3166": {
+      "fingerprint": "29d6297bf9979a2199c2d576683462bfb23431130ce387a47d6d9c781e060367",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: ZON 26-0017",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
+      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:ZON 26-0017:3166",
+        "ZON 26-0017"
+      ]
+    },
+    "FL-12035:flagler-development:33c9cd6b-fb1a-4f15-8911-8fc7ac16ffb9:70": {
+      "fingerprint": "27c857cb93476e339ddc635719a7a16a41959870ef535c96b2b8148e261a80b9",
+      "countyID": "FL-12035",
+      "title": "Matanzas Park",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
+      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:33c9cd6b-fb1a-4f15-8911-8fc7ac16ffb9:70",
+        "33c9cd6b-fb1a-4f15-8911-8fc7ac16ffb9"
+      ]
+    },
+    "SJC-BP-12512843": {
+      "fingerprint": "46900a104781ada3d2b056a746aaee068f6d1a7922d3f602d2fc235e9d2dbcd7",
+      "countyID": "FL-12109",
+      "title": "Hurricane Grill Patio Reno Ste.13&14",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
+      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12512843",
+        "12512843"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:ZON 26-0017:3167": {
+      "fingerprint": "cc042c4fd2500e11c202c84737b470734bd78ec00a406a08ce38e34c1f1251e1",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: ZON 26-0017",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
+      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:ZON 26-0017:3167",
+        "ZON 26-0017"
+      ]
+    },
+    "FL-12035:flagler-development:35c0bab3-dbe3-4598-b2d0-1292afc4076d:99": {
+      "fingerprint": "757fd9c8f3a1e895b4223e5e5ab4090c3f7f6fa84a2dc81ea47183bb309ff50f",
+      "countyID": "FL-12035",
+      "title": "Retreat at Town Center Phase 2",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
+      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:35c0bab3-dbe3-4598-b2d0-1292afc4076d:99",
+        "35c0bab3-dbe3-4598-b2d0-1292afc4076d"
+      ]
+    },
+    "SJC-BP-12513637": {
+      "fingerprint": "d76f322242801c432f263b9f71c6c82554060d85fbb2ad86d48226a52336e275",
+      "countyID": "FL-12109",
+      "title": "West End Professional Office Bldg 7 Shell",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
+      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12513637",
+        "12513637"
+      ]
+    },
+    "FL-12019:clay-zoning-ordinances:ZON 26-0024:3170": {
+      "fingerprint": "2e63e32b4ab9d25b55a5ad9a4babe42f9048952fb0193505931327ea8e0782b9",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: ZON 26-0024",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
+      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:ZON 26-0024:3170",
+        "ZON 26-0024"
+      ]
+    },
+    "FL-12035:flagler-development:37b6dc34-5850-4459-ac57-9201edabb452:115": {
+      "fingerprint": "0c235c58a00faa5eb118c4db1eccf92cec636dd9b72de8f4b976cfea9d7f9ac0",
+      "countyID": "FL-12035",
+      "title": "Seascape",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
+      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:37b6dc34-5850-4459-ac57-9201edabb452:115",
+        "37b6dc34-5850-4459-ac57-9201edabb452"
+      ]
+    },
+    "SJC-BP-12513863": {
+      "fingerprint": "dfa0ec81426041a9e03d196a51474bcfa1fafacc2d0aded5500df2517458da69",
+      "countyID": "FL-12109",
+      "title": "Ste 220 Interior Buildout",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
+      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12513863",
+        "12513863"
+      ]
+    },
+    "FL-12019:community:laurelton-governors-park": {
+      "fingerprint": "2a5bed246d7072443523db63c66fb14b36e4e1c707ac3549802d49c603f14d2b",
+      "countyID": "FL-12019",
+      "title": "Laurelton (Governors Park)",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
+      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:community:laurelton-governors-park"
+      ]
+    },
+    "FL-12035:flagler-development:39df43b6-3729-41b5-972f-38bb1c8a29cd:28": {
+      "fingerprint": "43d944c8d05bf4f6e9408ab563e19fc5edcd6779557cec7d3f6bc35ae31f5f82",
+      "countyID": "FL-12035",
+      "title": "Freedom at Sawmill Branch Phase 7A",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
+      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:39df43b6-3729-41b5-972f-38bb1c8a29cd:28",
+        "39df43b6-3729-41b5-972f-38bb1c8a29cd"
+      ]
+    },
+    "SJC-BP-12601696": {
+      "fingerprint": "868b47a8725a03b9cf2b638e9fac893ef7014a5a249f812908b6f7cc3627b410",
+      "countyID": "FL-12109",
+      "title": "Tibbetts Lumber Co Shed #1",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
+      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12601696",
+        "12601696"
+      ]
+    },
+    "FL-12035:flagler-development:3a1af7e4-141f-41c5-82fe-5bff37c48901:81": {
+      "fingerprint": "155b1f5938523f5fd055fe86c6c7d79772ce193068f06cdb8373154284f0eb7b",
+      "countyID": "FL-12035",
+      "title": "Phoenix Crossings Apartments",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
+      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:3a1af7e4-141f-41c5-82fe-5bff37c48901:81",
+        "3a1af7e4-141f-41c5-82fe-5bff37c48901"
+      ]
+    },
+    "SJC-BP-12601721": {
+      "fingerprint": "1659b5c8da68bd5fb5a5e695933f4447b4e088ff333b064cc411a7006934b33d",
+      "countyID": "FL-12109",
+      "title": "Tibbetts Lumber Co Shed #2",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
+      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12601721",
+        "12601721"
+      ]
+    },
+    "FL-12035:flagler-development:3d631ed4-0817-4627-b27b-836cc05c876d:31": {
+      "fingerprint": "13a8f78921c534675f29a01ea23b8b9221d25dc20aa1dba916458545225e75a4",
+      "countyID": "FL-12035",
+      "title": "Gardenside Phase 2",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
+      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:3d631ed4-0817-4627-b27b-836cc05c876d:31",
+        "3d631ed4-0817-4627-b27b-836cc05c876d"
+      ]
+    },
+    "SJC-BP-12601728": {
+      "fingerprint": "0c59a937ce803a366d4d4709cbcc3a8e49724e69e0767e3093eadd12feb16192",
+      "countyID": "FL-12109",
+      "title": "TyMe Imaging Center Second Floor",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
+      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12601728",
+        "12601728"
+      ]
+    },
+    "FL-12035:flagler-development:3e86d49d-442c-4463-88a4-b2b79a48f373:90": {
+      "fingerprint": "0350e45213bffaff4204c50ea769af169d62348ca8c1574f84c0a21601916db1",
+      "countyID": "FL-12035",
+      "title": "Radiance Phase 2",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
+      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:3e86d49d-442c-4463-88a4-b2b79a48f373:90",
+        "3e86d49d-442c-4463-88a4-b2b79a48f373"
+      ]
+    },
+    "SJC-BP-12601761": {
+      "fingerprint": "14647285a2bb5ac972d2c7d3d24f1a97dc9a8d7f72e70666ff903f8dada07c8e",
+      "countyID": "FL-12109",
+      "title": "Home 2 Suites - Fountains East",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
+      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12601761",
+        "12601761"
+      ]
     }
   },
-  "generatedAt": "2026-12-06T21:18:56.855936+00:00",
+  "generatedAt": "2026-12-08T02:59:38.541863+00:00",
   "lastRun": {
     "aiRequested": false,
     "aiStatus": "not_requested",
@@ -2660,7 +2970,7 @@
       {
         "sourceURL": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&returnGeometry=false&f=json",
         "status": "checked",
-        "sourceSHA256": "715a3087d17c35c321a4eafe4dff148543d72b534399e4fdc2b0563633f2569d"
+        "sourceSHA256": "30cd67d1d8d5527da2596ac8404957ad32e6ebb671d52272e23da189b4611c78"
       }
     ],
     "outcomes": {
