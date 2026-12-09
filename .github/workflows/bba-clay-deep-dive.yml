@@ -65,6 +65,8 @@ jobs:
       - run: python -m unittest discover -s scripts -p 'test_*.py'
       - name: Reverify primary identity, construction statement and county geometry
         run: python scripts/bba_publish_clay_curated.py --publish
+      - name: Check frozen app compatibility for curated publication
+        run: python scripts/bba_feed_contract.py --feed feeds/beta-v2.json --previous-ref HEAD:feeds/beta-v2.json --out research-output/consumer-contract-beta-v2.json
       - name: Preserve production and older feed
         run: git diff --exit-code -- projects.json feeds/beta.json
       - name: Commit reviewed addition without removing or moving existing pins
@@ -76,6 +78,7 @@ jobs:
             git commit -m "Add source-verified Laurelton community estimate"
             git fetch origin main
             git rebase origin/main
+            python scripts/bba_feed_contract.py --feed feeds/beta-v2.json --previous-ref origin/main:feeds/beta-v2.json --out research-output/post-rebase-contract-beta-v2.json
             git push origin HEAD:main
           fi
       - uses: actions/upload-artifact@v4
