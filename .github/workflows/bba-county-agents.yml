@@ -20,6 +20,10 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install -r requirements.txt
       - run: python -m unittest discover -s scripts -p 'test_*.py'
+      - name: Check currently published consumer contracts
+        run: |
+          python scripts/bba_feed_contract.py --feed feeds/beta.json --previous-ref HEAD:feeds/beta.json --out research-output/consumer-contract-beta.json
+          python scripts/bba_feed_contract.py --feed feeds/beta-v2.json --previous-ref HEAD:feeds/beta-v2.json --out research-output/consumer-contract-beta-v2.json
   county:
     needs: tests
     if: github.event_name != 'pull_request'
@@ -68,7 +72,7 @@ jobs:
           with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
               for p in paths:
                   d=json.loads(p.read_text())
-                  f.write(f"### {d['countyID']}\n{d['intakeStatus']} — {d['recordCount']} records, {d['leadCount']} indexed leads. Review only.\n")
+                  f.write(f"### {d['countyID']}\n{d['intakeStatus']} â€” {d['recordCount']} records, {d['leadCount']} indexed leads. Review only.\n")
                   for gap in d['knownGaps']: f.write(f'- {gap}\n')
           PY
   transportation:
