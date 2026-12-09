@@ -47,12 +47,16 @@ def partition(rows,root=ROOT):
   ident=r.get('projectId',r.get('id'))
   retired.append(by.get(ident) or {'projectId':ident,'disposition':why,'sourceURL':r['sourceURL'],'checkedAt':r.get('dateCheckedAt') or datetime.now(timezone.utc).isoformat()})
  return active,retired
-def apply_output(output,retirements=(),root=ROOT):
+def apply_output(output,retirements=(),root=ROOT,previous=None):
  out=dict(output);out['projects'],removed=partition(out['projects'],root)
  if 'researchProjects' in out:out['researchProjects']=[r for r in out['researchProjects'] if not reason(r,exclusions(root))]
- ledger={r['projectId']:r for r in out.get('displayExclusions',[])}
+ ledger={r['projectId']:r for r in (previous or {}).get('displayExclusions',[])}
+ ledger.update({r['projectId']:r for r in out.get('displayExclusions',[])})
  for r in [*removed,*retirements,*exclusions(root)]:ledger[r['projectId']]=r
- if ledger:out['displayExclusions']=list(ledger.values())
+ if ledger:
+  out['displayExclusions']=list(ledger.values())
+  out['projects']=[r for r in out['projects'] if r['projectId'] not in ledger]
+  if 'researchProjects' in out:out['researchProjects']=[r for r in out['researchProjects'] if r['projectId'] not in ledger]
  content=({'projects':out['projects'],'researchProjects':out.get('researchProjects',[]),'displayExclusions':out['displayExclusions']} if ledger else ({'projects':out['projects'],'researchProjects':out['researchProjects']} if out.get('researchProjects') else out['projects']))
  out['revision']=hashlib.sha256(json.dumps(content,sort_keys=True,separators=(',',':')).encode()).hexdigest()
  return out

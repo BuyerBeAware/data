@@ -153,7 +153,8 @@ def write(path,payload):
 
 def run(root,artifacts):
     stamp=datetime.now(timezone.utc).isoformat();feeds=root/'feeds';target=feeds/'beta.json'
-    previous=json.loads(target.read_text())['projects'] if target.exists() else json.loads((feeds/'beta-seed.json').read_text())
+    prior_output=json.loads(target.read_text()) if target.exists() else {}
+    previous=prior_output['projects'] if target.exists() else json.loads((feeds/'beta-seed.json').read_text())
     config=json.loads((root/'config/counties.json').read_text())['counties'];s=session()
     sjc,sjc_report=sjc_records(s,stamp)
     report=json.loads((artifacts/(FLAGLER+'.review.json')).read_text())
@@ -193,7 +194,7 @@ def run(root,artifacts):
         'counties':[SJC,FLAGLER],'projects':merged,'researchProjects':research,
         'coverage':{'scope':'Official county/municipal project GIS areas; incomplete permit and work-date coverage. News/unlocated records remain review-only.',
                     'stJohnsAccepted':len(sjc),'flaglerAccepted':len(flagler),'commercialAccepted':len(commercial),'unmappedCommercial':len(research)}}
-    generated=display_policy.apply_output(generated,changes.get('retirements',[]),root=root)
+    generated=display_policy.apply_output(generated,changes.get('retirements',[]),root=root,previous=prior_output)
     if target.exists():
         old=json.loads(target.read_text());write(feeds/'history'/(old['revision']+'.json'),old)
     write(feeds/'history'/(generated['revision']+'.json'),generated)

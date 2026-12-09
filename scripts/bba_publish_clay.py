@@ -54,7 +54,8 @@ def run(root,artifacts):
     stamp=datetime.now(timezone.utc).isoformat();feeds=root/'feeds';target=feeds/'beta-v2.json'
     legacy=json.loads((feeds/'beta.json').read_text())
     if set(legacy['counties'])!={core.SJC,core.FLAGLER}:raise ValueError('Legacy feed contract changed')
-    previous=json.loads(target.read_text())['projects'] if target.exists() else legacy['projects']
+    prior_output=json.loads(target.read_text()) if target.exists() else legacy
+    previous=prior_output['projects']
     # Retain every previously published identity and coordinate across both streams.
     baseline,base_changes=core.merge(previous,legacy['projects'])
     county=next(c for c in json.loads((root/'config/counties.json').read_text())['counties'] if c['id']==CLAY)
@@ -73,7 +74,7 @@ def run(root,artifacts):
         'counties':[core.SJC,core.FLAGLER,CLAY],'projects':merged,'researchProjects':legacy.get('researchProjects',[]),
         'coverage':{'scope':'Three-county beta v2; incomplete permit/work-date coverage. Unsupported evidence remains in review.','clayAccepted':len(incoming)}}
     if len(json.dumps(output,ensure_ascii=False).encode())>8_000_000:raise ValueError('Client feed byte limit exceeded')
-    output=core.display_policy.apply_output(output,base_changes.get('retirements',[])+changes.get('retirements',[]),root=root)
+    output=core.display_policy.apply_output(output,base_changes.get('retirements',[])+changes.get('retirements',[]),root=root,previous=prior_output)
     if target.exists():
         old=json.loads(target.read_text());core.write(feeds/'history-v2'/(old['revision']+'.json'),old)
     core.write(feeds/'history-v2'/(output['revision']+'.json'),output)

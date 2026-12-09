@@ -3,12 +3,498 @@
   "policy": "Exclude explicit inactive dispositions and confirmed physical completion; retain audit history outside display feeds. Administrative closure alone is not physical completion.",
   "displayExclusions": [
     {
+      "projectId": "ENCERT2026000016",
+      "disposition": "denied",
+      "sourceURL": "https://sjcfl.maps.arcgis.com/apps/instant/basic/index.html?appid=3fb1ca4c55be457bb294678067b8c9e6&find=ENCERT+2026-016",
+      "checkedAt": "2026-12-07T12:14:22.772488+00:00"
+    },
+    {
+      "projectId": "ENCERT2026000014",
+      "disposition": "withdrawn",
+      "sourceURL": "https://sjcfl.maps.arcgis.com/apps/instant/basic/index.html?appid=3fb1ca4c55be457bb294678067b8c9e6&find=ENCERT+2026-014",
+      "checkedAt": "2026-12-07T12:14:22.772617+00:00"
+    },
+    {
+      "projectId": "ENCERT2026000015",
+      "disposition": "withdrawn",
+      "sourceURL": "https://sjcfl.maps.arcgis.com/apps/instant/basic/index.html?appid=3fb1ca4c55be457bb294678067b8c9e6&find=ENCERT+2026-015",
+      "checkedAt": "2026-12-07T12:14:22.772729+00:00"
+    },
+    {
+      "projectId": "ENCERT2026000012",
+      "disposition": "denied",
+      "sourceURL": "https://sjcfl.maps.arcgis.com/apps/instant/basic/index.html?appid=3fb1ca4c55be457bb294678067b8c9e6&find=ENCERT+2026-012",
+      "checkedAt": "2026-12-07T12:14:22.772839+00:00"
+    },
+    {
+      "projectId": "NZVAR2022000008",
+      "disposition": "withdrawn",
+      "sourceURL": "https://sjcfl.maps.arcgis.com/apps/instant/basic/index.html?appid=3fb1ca4c55be457bb294678067b8c9e6&find=NZVAR+2022-008",
+      "checkedAt": "2026-12-07T12:14:22.784867+00:00"
+    },
+    {
+      "projectId": "TOWER2024000004",
+      "disposition": "denied",
+      "sourceURL": "https://sjcfl.maps.arcgis.com/apps/instant/basic/index.html?appid=3fb1ca4c55be457bb294678067b8c9e6&find=TOWER+2024-004",
+      "checkedAt": "2026-12-07T12:14:22.793485+00:00"
+    },
+    {
       "projectId": "NZVAR2026000027",
       "disposition": "withdrawn",
       "sourceURL": "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplType=NZVAR&ApplNum=2026000027",
       "checkedAt": "2026-12-07T11:52:58.026991+00:00",
       "effectiveDate": "2026-11-19",
       "reason": "County records applicant withdrawal and intended sign relocation for Duval permitting. No replacement location or Duval permit verified."
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:9e295421-7d5f-4e6c-b35a-314bdf9e26fc:21",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.823325+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:217e667a-dcef-4b19-9b04-2ab62be9dccf:22",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.823483+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:520b0156-e33d-402a-b398-00fc8f561372:23",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.823631+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:1b1bf580-5133-46fc-ae91-ee9fff3c7fda:25",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.823779+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:781e4eed-cb3d-4078-90da-f69da6b75e58:34",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.823925+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:33fd2054-244b-42d2-ab6f-13b1fdc7fcc0:35",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.824080+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:31af5684-2eee-42e5-a669-3cb38f2a7836:36",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.824226+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:1a0c0077-26a1-4244-b9f4-4d566e4b2613:39",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.824372+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:7b7ab82f-2fe9-4fce-99ff-b4704a74dd86:42",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.824517+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:71b99a0e-6976-4467-806e-b8e45c93e71a:43",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.824663+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:d8d72bdd-138b-40c2-97f1-2032ed94b315:45",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.824810+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:bc17f77c-f430-4d96-b99b-57b2a1e4fba1:46",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.824956+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:bc3f62d1-595a-411f-9956-3c09317fcb53:47",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.825109+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:31a0083c-c5ab-4b02-a741-3c2519ba18d5:50",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.825399+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:4b770be5-a746-427d-b0b2-375a699c8c46:52",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.825689+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:1f78907a-a67b-47e1-887f-ac507813c213:73",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.825834+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:6a69efe8-1c49-497b-a2eb-a9bc98278628:141",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.826129+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:b3317c73-8efe-43c1-b69a-6638eed2557f:147",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-11-30T04:44:45.560461+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:394d03ca-c77c-44df-aae7-b48caae66d5d:148",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.827146+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:e27c422e-e829-4798-ad60-d3cd4808f9b4:149",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.827292+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:4c342406-c651-4352-8783-bd7ece3878f5:153",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.827868+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:bcbc0589-ee9d-40e5-b826-0502e0cd5a35:158",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.828014+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:172beafc-6336-401f-a121-748f0829fc6a:165",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.828311+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:2843d766-0095-44a3-a51d-1cdf68d6d59f:168",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.828745+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:67e9918b-aff6-4b6d-a1b0-fe53aba19c94:171",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-01T03:54:32.246157+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:1a98deea-1c9f-4a49-a7cc-8d99320a183d:174",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.829471+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:a26cb095-d058-4074-8987-6a36842b2f38:176",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.829760+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:2fb1780f-c56b-4d16-851d-00ef2d41d60a:177",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.829909+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:d7ed794c-f990-49fe-beda-699702c7f561:181",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.830204+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:eef03e48-f1a6-4f2a-af59-8b9f7b587b4e:210",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.831407+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:1b9a79d1-bfc7-4f9a-8c83-23030845a3a4:227",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.831839+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:94f414b6-8bcd-47cc-a603-c529430e5019:230",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.832138+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:aae05bbd-569f-46d4-8ed6-1a5623715498:231",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.832283+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:661798c3-a8e8-4895-a5a9-e82495b26521:233",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.832572+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:655f9df4-276e-4e64-a3b4-43e9c2e395eb:268",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.833435+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:4b371885-297b-463f-a7fc-3d3b11a442f1:276",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.833722+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:c3a2878b-9829-483c-b993-f443649346f1:277",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.833884+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:29d5e3c1-2435-4cc0-bdf7-1a89c0060d3a:279",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.834182+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:6b815d28-c76a-4d38-a805-0c47de5a4e38:282",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.834612+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:124fd80f-c25e-48bf-a857-0d2cda675b59:285",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.835055+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:8cd362a5-6a8b-477e-825c-8f23f3f667af:286",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.835207+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:5a3e48d8-1e3b-47ce-9066-9ae2d5c373c2:287",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.835353+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:8670eeb2-a88a-48c2-ac9d-1df9a9482dd0:288",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.835501+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:d45870c9-b6a1-43a1-bd6d-3770bfc3bf37:289",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.835647+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:02a7b4f5-7117-4834-862c-03774e5e459e:320",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.836517+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:92ec6029-d9f2-472e-a5b3-44de4c2ed40e:357",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.837101+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:94fcaff2-6b2f-45d1-b2c5-396a48f1b223:358",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.837248+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:8ccfd5c8-d54e-4277-82f0-771f88366261:366",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.837539+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:5ff6500e-3292-4ede-9e2b-d97d15b9e30d:371",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.837970+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:90711370-d0ad-43a2-96c1-9117f6411679:388",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.838840+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:62c33f5e-665a-43f0-9706-7317b1ef8f9b:390",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.838991+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:fdaca217-5104-4beb-8a3b-d6a307cc24d4:392",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.839149+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:17c3fc62-b6d5-41f4-bc4c-9feef10d9555:400",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.839725+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:07a0627b-ec26-4e04-8ee2-faee579ef93e:406",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.840452+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:bde39b68-a269-4811-ab66-1251d4357fe8:408",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-11-30T04:44:45.560461+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:cf71c924-daca-48fb-ab0f-b0d7898a9de3:413",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.841460+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:e6aa1a61-a1a5-4e11-8b70-691b842c4cf8:418",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.841748+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:d767e09e-ecda-42b7-81f8-3ae3b09043f2:421",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.842189+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:45b68d6c-7d88-4329-8426-ad6a0f1e1987:434",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.842903+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:50e48524-17f1-46bb-b39a-a4e51602f2d1:450",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.843349+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:6799c9b1-edf0-4d4b-a241-f12c7d5fb84d:457",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.844071+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:6287a564-1ef2-471c-a150-6a56d34e52d2:458",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.844217+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:caf46841-2310-41c1-ad06-e3fe30f79bff:479",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.845798+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:a73d961a-b283-4db6-b902-a329a8f8a5c5:483",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.846098+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:211099ed-f15a-4188-a4a5-cbde9a359735:485",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.846387+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:d4766f24-4dc0-4355-b168-3e2395e86736:486",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-07T12:14:22.846533+00:00"
+    },
+    {
+      "projectId": "FL-12035:flagler-development:56033d4e-0e78-43bd-a792-202c88bf83b7:3",
+      "disposition": "canceled",
+      "sourceURL": "https://flaglercountyfl-fcmaps.opendata.arcgis.com/",
+      "checkedAt": "2026-12-07T12:14:22.849539+00:00"
+    },
+    {
+      "projectId": "FL-12035:flagler-development:b99b9d8f-c987-40d1-9e42-3536fcab48f2:4",
+      "disposition": "canceled",
+      "sourceURL": "https://flaglercountyfl-fcmaps.opendata.arcgis.com/",
+      "checkedAt": "2026-12-07T12:14:22.849659+00:00"
+    },
+    {
+      "projectId": "FL-12035:flagler-development:cc6f42f7-8f5c-4cd0-a766-be0877d6be53:7",
+      "disposition": "canceled",
+      "sourceURL": "https://flaglercountyfl-fcmaps.opendata.arcgis.com/",
+      "checkedAt": "2026-12-07T12:14:22.850073+00:00"
+    },
+    {
+      "projectId": "FL-12035:flagler-development:a7b1ac79-3259-4bac-9c6a-9d7055c78935:8",
+      "disposition": "canceled",
+      "sourceURL": "https://flaglercountyfl-fcmaps.opendata.arcgis.com/",
+      "checkedAt": "2026-12-07T12:14:22.850191+00:00"
+    },
+    {
+      "projectId": "FL-12035:flagler-development:75e2b289-4510-4735-b9b8-a241751e9669:61",
+      "disposition": "canceled",
+      "sourceURL": "https://flaglercountyfl-fcmaps.opendata.arcgis.com/",
+      "checkedAt": "2026-12-07T12:14:22.857435+00:00"
+    },
+    {
+      "projectId": "FL-12035:flagler-development:079ede89-441e-48c3-aa5b-b32d5762fc56:96",
+      "disposition": "canceled",
+      "sourceURL": "https://flaglercountyfl-fcmaps.opendata.arcgis.com/",
+      "checkedAt": "2026-12-07T12:14:22.862261+00:00"
+    },
+    {
+      "projectId": "FL-12035:flagler-development:40154275-547c-4654-aa2b-8476e442470a:128",
+      "disposition": "canceled",
+      "sourceURL": "https://flaglercountyfl-fcmaps.opendata.arcgis.com/",
+      "checkedAt": "2026-12-07T12:14:22.866521+00:00"
+    },
+    {
+      "projectId": "FL-12035:flagler-development:2adc3601-a282-4955-962b-85469ed37575:137",
+      "disposition": "canceled",
+      "sourceURL": "https://flaglercountyfl-fcmaps.opendata.arcgis.com/",
+      "checkedAt": "2026-12-07T12:14:22.867639+00:00"
+    },
+    {
+      "projectId": "SJC-BP-12602651",
+      "disposition": "void",
+      "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12602651&PopUp=1",
+      "checkedAt": "2026-12-03T12:48:26.848015+00:00"
     }
   ]
 }
