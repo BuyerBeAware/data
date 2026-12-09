@@ -74,6 +74,8 @@ jobs:
           merge-multiple: true
       - name: Build complete validated beta feed
         run: python scripts/bba_publish_feed.py
+      - name: Check frozen app fresh-install and cached-feed compatibility
+        run: python scripts/bba_feed_contract.py --feed feeds/beta.json --previous-ref HEAD:feeds/beta.json --out research-output/consumer-contract-beta.json
       - name: Preserve production feed
         run: git diff --exit-code -- projects.json
       - name: Commit versioned feed and history
@@ -87,6 +89,7 @@ jobs:
             # A real feed conflict fails closed; never force-push or reset main.
             git fetch origin main
             git rebase origin/main
+            python scripts/bba_feed_contract.py --feed feeds/beta.json --previous-ref origin/main:feeds/beta.json --out research-output/post-rebase-contract-beta.json
             git push origin HEAD:main
           fi
       - name: Upload publication diagnostics
@@ -96,6 +99,7 @@ jobs:
           name: beta-feed-publication
           path: |
             feeds/latest-publication.json
+            research-output/*contract*.json
             research-output/commercial-permits.review.json
             research-output/project-evidence.review.json
           if-no-files-found: warn
@@ -148,6 +152,8 @@ jobs:
           path: research-output/county-discovery
       - name: Publish three-county compatibility feed
         run: python scripts/bba_publish_clay.py
+      - name: Check frozen app fresh-install and cached-feed compatibility
+        run: python scripts/bba_feed_contract.py --feed feeds/beta-v2.json --previous-ref HEAD:feeds/beta-v2.json --out research-output/consumer-contract-beta-v2.json
       - name: Audit evidence gaps and prioritize exact-record enrichment
         run: python scripts/bba_project_quality.py
       - name: Preserve existing clients and production
@@ -161,6 +167,7 @@ jobs:
             git commit -m "Refresh validated three-county beta feed"
             git fetch origin main
             git rebase origin/main
+            python scripts/bba_feed_contract.py --feed feeds/beta-v2.json --previous-ref origin/main:feeds/beta-v2.json --out research-output/post-rebase-contract-beta-v2.json
             git push origin HEAD:main
           fi
       - name: Upload v2 publication diagnostics
@@ -170,6 +177,7 @@ jobs:
           name: beta-feed-v2-publication
           path: |
             feeds/latest-publication-v2.json
+            research-output/*contract*.json
             research-output/project-quality.json
           if-no-files-found: warn
           retention-days: 30
