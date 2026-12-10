@@ -19,7 +19,12 @@ def parse(html,checked,start,end):
  b=BeautifulSoup(html,'html.parser');text=b.get_text(' ',strip=True)
  if re.search(r'cross.site request|an error has occurred|access denied|captcha|verify you are',text,re.I):raise ValueError('Search blocked or error page')
  match=re.search(r'(\d+) Record results matching',text)
- if not match:raise ValueError('Explicit result count missing; not an empty success')
+ if not match:
+  # The portal uses a separate notice (without a count/grid) for legitimate empty searches.
+  start_field=b.find('input',id=re.compile('txtGSStartDate$'));end_field=b.find('input',id=re.compile('txtGSEndDate$'))
+  if 'Your search returned no results. Please modify your search criteria and try again.' in text and start_field and end_field and start_field.get('value')==start.strftime('%m/%d/%Y') and end_field.get('value')==end.strftime('%m/%d/%Y'):
+   return [],[]
+  raise ValueError('Explicit result count missing; not an empty success')
  total=int(match.group(1));table=b.find('table',id=re.compile('gdvPermitList$'))
  rows=[];held=[];seen=set()
  for tr in table.select('tr') if table else []:

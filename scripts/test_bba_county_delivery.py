@@ -49,6 +49,12 @@ class Nassau(unittest.TestCase):
  def test_missing_count_truncation_or_wrong_record_link_rejected(self):
   for html in ['maintenance','<p>Access Denied</p>',self.html(total=2),self.html(url='https://evil.example/CapDetail.aspx')]:
    with self.assertRaises(ValueError):self.parse(html)
+ def test_empty_notice_requires_confirmed_search_window(self):
+  notice='Your search returned no results. Please modify your search criteria and try again.'
+  html='<input id="x_txtGSStartDate" value="11/26/2026"><input id="x_txtGSEndDate" value="12/10/2026">'+notice
+  self.assertEqual(self.parse(html),([],[]))
+  with self.assertRaises(ValueError):self.parse(notice)
+  with self.assertRaises(ValueError):self.parse(html.replace('11/26/2026','11/25/2026'))
  def test_explicit_zero_vs_missing_form(self):
   self.assertEqual(self.parse('<p>0 Record results matching your search results</p>'),([],[]))
   with self.assertRaises(ValueError):n.form('<p>Login required</p>')
