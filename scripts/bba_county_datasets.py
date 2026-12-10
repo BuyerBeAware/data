@@ -6,6 +6,7 @@ from urllib.parse import urlencode
 import bba_county_discovery as discovery
 from bba_display_policy import disposition
 from bba_nefl_expansion import permit_url
+import bba_nassau
 ROOT=Path(__file__).resolve().parents[1]
 ERP='https://services.arcgis.com/s8wtJX9suxFen6TA/arcgis/rest/services/Environmental_Resource_Permit_ERP/FeatureServer/0'
 ZONING='https://jaxzoningapplication.coj.net/'
@@ -126,7 +127,7 @@ def collect_erp(s,county,checked,now):
 
 def supplement(county,out):
  checked=stamp();s=discovery.session();rows=[];held=[];sources=[]
- for name,collector in [('sjrwmd-erp',lambda:collect_erp(s,county['id'],checked,datetime.now(timezone.utc)))]+([('jacksonville-active-zoning',lambda:collect_zoning(s,checked))] if county['id']=='FL-12031' else []):
+ for name,collector in [('sjrwmd-erp',lambda:collect_erp(s,county['id'],checked,datetime.now(timezone.utc)))]+([('jacksonville-active-zoning',lambda:collect_zoning(s,checked))] if county['id']=='FL-12031' else [])+([('nassau-planning',lambda:bba_nassau.collect(s,checked,datetime.now(timezone.utc)))] if county['id']=='FL-12089' else []):
   try:
    records,excluded,source=collector();rows.extend(records);held.extend(excluded);sources.append(source)
   except Exception as e:sources.append({'source':name,'status':'failed','checkedAt':checked,'error':str(e)[:400],'coverageComplete':False})
