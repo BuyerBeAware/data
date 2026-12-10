@@ -58,12 +58,14 @@ def publish(inputs,jobs,run,output,now):
   else:
    try:
     validate(current,county,now)
-    if any(s.get('status') in {'failed','deferred'} for s in current['sources']):raise ValueError('Unresolved source failure or deferred check')
+    cfg=next(c for c in json.loads((ROOT/'config/county-agents/nefl.json').read_text())['counties'] if c['id']==county)
+    context=set(cfg.get('official_pages',[]))|{'news','public-community','official-or-developer-lead'}
+    if any(s.get('status') in {'failed','deferred'} and s.get('source') not in context for s in current['sources']):raise ValueError('Unresolved primary intake failure or deferred record check')
     updates[previous]=current
    except (ValueError,KeyError,TypeError) as e:problem=str(e)[:200]
   prior=json.loads(previous.read_text()) if previous.exists() else None
   chosen=current if problem is None else prior
-  status.append({'countyID':county,'name':name,'deliveryStatus':'updated_partial_research' if problem is None else ('retained_previous_dataset' if prior else 'unavailable'),'failure':problem,'records':len(chosen['records']) if chosen else 0,'datasetGeneratedAt':chosen.get('generatedAt') if chosen else None,'revision':chosen.get('revision') if chosen else None,'sourceRunID':run['id'] if problem is None else previous_runs.get(county),'latestAttemptRunID':run['id'],'coverageComplete':False,'mapPublicationAllowed':False,'sourceWarnings':[{'source':s.get('source'),'status':s.get('status'),'sourceUpdatedAt':s.get('sourceUpdatedAt')} for s in (chosen or {}).get('sources',[]) if s.get('status') in {'failed','deferred','stale_snapshot'}]})
+  status.append({'countyID':county,'name':name,'deliveryStatus':'updated_partial_research' if problem is None else ('retained_previous_dataset' if prior else 'unavailable'),'failure':problem,'records':len(chosen['records']) if chosen else 0,'datasetGeneratedAt':chosen.get('generatedAt') if chosen else None,'revision':chosen.get('revision') if chosen else None,'sourceRunID':run['id'] if problem is None else previous_runs.get(county),'latestAttemptRunID':run['id'],'latestAttemptIssues':[{'source':s.get('source'),'status':s.get('status')} for s in (current or {}).get('sources',[]) if s.get('status') in {'failed','deferred'}],'coverageComplete':False,'mapPublicationAllowed':False,'sourceWarnings':[{'source':s.get('source'),'status':s.get('status'),'sourceUpdatedAt':s.get('sourceUpdatedAt')} for s in (chosen or {}).get('sources',[]) if s.get('status') in {'failed','deferred','stale_snapshot'}]})
  # Validate everything before writing; a failed county retains exact previous bytes and timestamp.
  for path,data in updates.items():write(path,data)
  index={'schemaVersion':1,'audience':'bba-county-research-index-v1','checkedAt':now.isoformat(),'sourceRunID':run['id'],'countyDatasets':status,'coverageComplete':False,'mapPublicationAllowed':False,'notice':'Research delivery only. Read each source timestamp and coverage gaps. Not the iOS project feed and not complete county coverage.'}

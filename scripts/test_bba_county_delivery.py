@@ -27,6 +27,10 @@ class Delivery(unittest.TestCase):
    f=self.feed();mutate(f)
    with tempfile.TemporaryDirectory() as tmp:
     r=p.publish({'FL-12031':f},self.jobs(),self.source_run(),Path(tmp),NOW);self.assertFalse((Path(tmp)/'FL-12031.json').exists());self.assertIsNotNone(next(x for x in r['countyDatasets'] if x['countyID']=='FL-12031')['failure'])
+ def test_context_failure_does_not_discard_independent_primary_intake(self):
+  f=self.feed();f['sources'].append({'source':'news','status':'failed'});f['revision']=d.digest({k:v for k,v in f.items() if k!='revision'})
+  with tempfile.TemporaryDirectory() as tmp:
+   r=p.publish({'FL-12031':f},self.jobs(),self.source_run(),Path(tmp),NOW);row=next(x for x in r['countyDatasets'] if x['countyID']=='FL-12031');self.assertEqual(row['deliveryStatus'],'updated_partial_research');self.assertEqual(row['latestAttemptIssues'],[{'source':'news','status':'failed'}]);self.assertEqual(row['sourceWarnings'][0]['status'],'failed')
  def test_older_source_run_cannot_rewrite_newer_delivery(self):
   with tempfile.TemporaryDirectory() as tmp:
    root=Path(tmp);p.publish({'FL-12031':self.feed()},self.jobs(),self.source_run(),root,NOW);run=self.source_run();run['id']=122
