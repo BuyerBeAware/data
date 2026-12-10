@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "audience": "bba-county-research-index-v1",
-  "checkedAt": "2026-12-10T13:46:24.292221+00:00",
+  "checkedAt": "2026-12-10T13:54:50.589842+00:00",
   "sourceRunID": 48559474568,
   "countyDatasets": [
     {
@@ -14,6 +14,12 @@
       "revision": null,
       "sourceRunID": null,
       "latestAttemptRunID": 48559474568,
+      "latestAttemptIssues": [
+        {
+          "source": "https://www.bakercountyfl.org/communitydevelopment.php",
+          "status": "failed"
+        }
+      ],
       "coverageComplete": false,
       "mapPublicationAllowed": false,
       "sourceWarnings": []
@@ -21,16 +27,51 @@
     {
       "countyID": "FL-12019",
       "name": "Clay",
-      "deliveryStatus": "unavailable",
-      "failure": "Unresolved source failure or deferred check",
-      "records": 0,
-      "datasetGeneratedAt": null,
-      "revision": null,
-      "sourceRunID": null,
+      "deliveryStatus": "updated_partial_research",
+      "failure": null,
+      "records": 366,
+      "datasetGeneratedAt": "2026-12-10T13:44:26.436236+00:00",
+      "revision": "7fbdbb6a29a8bfa2f4b24cd9ab27218d70d25da3cfd610b66faaa057bae1a82c",
+      "sourceRunID": 48559474568,
       "latestAttemptRunID": 48559474568,
+      "latestAttemptIssues": [
+        {
+          "source": "https://www.claycountygov.com/government/planning-and-zoning/planning",
+          "status": "failed"
+        },
+        {
+          "source": "https://www.claycountygov.com/government/bonded-transportation-program",
+          "status": "failed"
+        },
+        {
+          "source": "https://www.claycountygov.com/government/office-of-budget-management/approved-cip",
+          "status": "failed"
+        }
+      ],
       "coverageComplete": false,
       "mapPublicationAllowed": false,
-      "sourceWarnings": []
+      "sourceWarnings": [
+        {
+          "source": "https://www.claycountygov.com/government/planning-and-zoning/planning",
+          "status": "failed",
+          "sourceUpdatedAt": null
+        },
+        {
+          "source": "https://www.claycountygov.com/government/bonded-transportation-program",
+          "status": "failed",
+          "sourceUpdatedAt": null
+        },
+        {
+          "source": "https://www.claycountygov.com/government/office-of-budget-management/approved-cip",
+          "status": "failed",
+          "sourceUpdatedAt": null
+        },
+        {
+          "source": "sjrwmd-erp",
+          "status": "stale_snapshot",
+          "sourceUpdatedAt": "2026-08-31"
+        }
+      ]
     },
     {
       "countyID": "FL-12031",
@@ -42,6 +83,7 @@
       "revision": "f6cc01d50e3e00cbbc02f3d7223344f44a9a089da90b9ea6ca499283180cef36",
       "sourceRunID": 48559474568,
       "latestAttemptRunID": 48559474568,
+      "latestAttemptIssues": [],
       "coverageComplete": false,
       "mapPublicationAllowed": false,
       "sourceWarnings": [
@@ -55,16 +97,33 @@
     {
       "countyID": "FL-12035",
       "name": "Flagler",
-      "deliveryStatus": "unavailable",
-      "failure": "Unresolved source failure or deferred check",
-      "records": 0,
-      "datasetGeneratedAt": null,
-      "revision": null,
-      "sourceRunID": null,
+      "deliveryStatus": "updated_partial_research",
+      "failure": null,
+      "records": 685,
+      "datasetGeneratedAt": "2026-12-10T13:45:00.625087+00:00",
+      "revision": "b5f12cea46254e1394db25a316fcfe45b6a6be2123580c54f9b447a6ad4746db",
+      "sourceRunID": 48559474568,
       "latestAttemptRunID": 48559474568,
+      "latestAttemptIssues": [
+        {
+          "source": "https://www.flaglercounty.gov/County-Services/Geographic-Information-Systems",
+          "status": "failed"
+        }
+      ],
       "coverageComplete": false,
       "mapPublicationAllowed": false,
-      "sourceWarnings": []
+      "sourceWarnings": [
+        {
+          "source": "https://www.flaglercounty.gov/County-Services/Geographic-Information-Systems",
+          "status": "failed",
+          "sourceUpdatedAt": null
+        },
+        {
+          "source": "sjrwmd-erp",
+          "status": "stale_snapshot",
+          "sourceUpdatedAt": "2026-08-31"
+        }
+      ]
     },
     {
       "countyID": "FL-12089",
@@ -76,6 +135,7 @@
       "revision": "b606800e1dcf11a12b6c942d9d833e74d59ae8171d9b52c553bf80ba809de169",
       "sourceRunID": 48559474568,
       "latestAttemptRunID": 48559474568,
+      "latestAttemptIssues": [],
       "coverageComplete": false,
       "mapPublicationAllowed": false,
       "sourceWarnings": [
@@ -96,6 +156,7 @@
       "revision": "bf3a38264e91991ca4fe151b11a9c1d00556a87e7174500a7073c04b8898f8e5",
       "sourceRunID": 48559474568,
       "latestAttemptRunID": 48559474568,
+      "latestAttemptIssues": [],
       "coverageComplete": false,
       "mapPublicationAllowed": false,
       "sourceWarnings": [
@@ -116,6 +177,7 @@
       "revision": "dbfbcfabae71bc7eff55fd0e81b8c7e4a4631d79e43c9ba9cb51370193c285aa",
       "sourceRunID": 48559474568,
       "latestAttemptRunID": 48559474568,
+      "latestAttemptIssues": [],
       "coverageComplete": false,
       "mapPublicationAllowed": false,
       "sourceWarnings": [
