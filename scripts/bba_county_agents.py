@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 import bba_county_discovery as discovery
 import bba_daily_evidence as evidence
+import bba_county_datasets as datasets
 from bba_filing_links import followup_task, feedback
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -31,6 +32,12 @@ def run(county, out, state):
     county=with_watchlist(county)
     code=discovery.run(county,out,state)
     report=json.loads((out/(county['id']+'.review.json')).read_text())
+    extra=datasets.supplement(county,out)
+    # Persist an explicitly review-only, county-isolated contract before enrichment.
+    datasets.write(out/(county['id']+'.county-feed-v1.json'),datasets.dataset(county,report,extra))
+    report['records'].extend(extra['records'])
+    report['coverage'].extend(extra['sources'])
+    datasets.write(out/(county['id']+'.review.json'),report)
     evidence_report=evidence.review(county,report,out,state/(county['id']+'.evidence-state.json'))
     structured=bool(county.get('register') or county.get('gis'))
     result={'countyID':county['id'],'generatedAt':datetime.now(timezone.utc).isoformat(),
@@ -38,6 +45,7 @@ def run(county, out, state):
         'intakeStatus':'structured_adapter' if structured else 'needs_structured_adapter',
         'collectorExitCode':code,'coverageStatus':report['status'],
         'recordCount':len(report['records']),'leadCount':len(report['leads']),
+        'supplementalSources':extra['sources'],'countyDataset':'county-feed-v1',
         'knownGaps':report['known_gaps'],'followupTasks':followups(county,report),
         'dailyEvidenceChecks':evidence_report['reviewedThisRun'],'primarySourceWatches':len(evidence_report['sourceWatches']),
         'linkedFilingEvidence':feedback(out/(county['id']+'.filings.json'),county['id']),
@@ -45,6 +53,7 @@ def run(county, out, state):
     (out/(county['id']+'.agents.json')).write_text(json.dumps(result,indent=2)+'\n')
     # New county scaffolds can collect useful leads, but report missing adapters explicitly.
     # Structured adapters failing must remain a visible failed job.
+    if any(x['status']=='failed' for x in extra['sources']):return 1
     return code if structured else (1 if any(x['status']=='failed' for x in report['coverage']) else 0)
 
 if __name__=='__main__':

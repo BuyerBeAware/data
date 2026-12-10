@@ -19,12 +19,12 @@ class DailyEvidenceTests(unittest.TestCase):
   self.assertEqual(len(expanded['queries'])-len(c['queries']),6);self.assertEqual(c,before);self.assertTrue(any('White Castle' in q for q in expanded['queries']));self.assertTrue(any('Hanania Auto Group' in q for q in expanded['queries']))
  def test_county_pipeline_runs_shared_review(self):
   import bba_county_agents as agents
-  county={'id':'FL-12031','name':'Duval County','gis':[{}],'agent_set':{'template':'shared','roles':['review']}}
-  report={'records':[],'leads':[],'status':'partial','known_gaps':['Incomplete']}
+  county={'id':'FL-12031','name':'Duval County','gis':[{}],'coverage_gaps':['Incomplete'],'agent_set':{'template':'shared','roles':['review']}}
+  report={'county_id':'FL-12031','records':[],'leads':[],'status':'partial','known_gaps':['Incomplete'],'coverage':[]}
   with tempfile.TemporaryDirectory() as tmp:
    root=Path(tmp);(root/'FL-12031.review.json').write_text(json.dumps(report))
-   with patch.object(agents.discovery,'run',return_value=0),patch.object(agents.evidence,'review',return_value={'reviewedThisRun':0,'sourceWatches':[]}) as review:
-    self.assertEqual(agents.run(county,root,root),0);review.assert_called_once()
+   with patch.object(agents.datasets,'supplement',return_value={'countyID':'FL-12031','generatedAt':'now','records':[],'withheld':[],'sources':[]}),patch.object(agents.discovery,'run',return_value=0),patch.object(agents.evidence,'review',return_value={'reviewedThisRun':0,'sourceWatches':[]}) as review:
+    self.assertEqual(agents.run(county,root,root),0);review.assert_called_once();self.assertFalse(json.loads((root/'FL-12031.county-feed-v1.json').read_text())['mapPublicationAllowed'])
  def test_exact_case_not_name_join(self):
   row={'record_number':'MAJMOD2026000009','title':'Durbin Park Development'}
   self.assertEqual(e.identity('MAJMOD2026000009 under review',row)[1],'exact_record_number')

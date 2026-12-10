@@ -135,3 +135,8 @@ automatically accepted. Phase/scope changes fail for review. App27 reads this
 separate catalogue while preserving all existing roads and map feeds; TestFlight26
 does not contain this new reader. Deployment/hosted-run status must be checked
 in the workspace continuity log before claiming this prepared update is live.
+
+
+## December 10 supplemental county research
+
+See [county datasets v1](README-county-datasets.md) for the public Duval zoning/land-use adapter, seven-county ERP research, versioned artifact contract and explicit remaining launch blockers. Existing three-county app feeds and all frozen app files remain unchanged. Baker access failure remains visible.
