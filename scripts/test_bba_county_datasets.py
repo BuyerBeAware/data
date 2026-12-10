@@ -7,7 +7,7 @@ class Datasets(unittest.TestCase):
  def zoning(self,status='PENDING'):
   return {'TrackingNumer':'Z-12','ApplicationNumber':'PUD-26-12','Address':'1 MAIN ST','Status':status,'Ordinances':['2026-12'],'HearingDate':['Council: 12/08/2026'],'DocumentsAttachments':[{'DocType':'STAFF REPORT.pdf','Description':'Staff report'},{'DocType':'OWNERSHIP AFFIDAVIT.pdf','Description':'Private contact'}],'ApplicantEmail':'DO NOT COPY'}
  def statuses(self):return [{'StatusType':k,'StatusName':v} for k,vs in d.ZONING_STATUS.items() for v in vs]
- def erp(self):return {'attributes':{'OBJECTID':1,'COUNTY':'Baker','OFFCL_PRMT_ID':123,'SEQ_NO':2,'PRMT_STTS':'Issued','PRMT_STAGE':'Construction','PRMT_PROJ_NM':'Site','RECV_DT':1780000000000,'PRMT_DECISION_DT':1780000000000}}
+ def erp(self):return {'attributes':{'OBJECTID':1,'COUNTY':'Baker','OFFCL_PRMT_ID':123,'SEQ_NO':2,'LINK':'https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=123&seqNo=2','PRMT_STTS':'Issued','PRMT_STAGE':'Construction','PRMT_PROJ_NM':'Site','RECV_DT':1780000000000,'PRMT_DECISION_DT':1780000000000}}
  def normalize(self,f=None):return d.normalize_erp([f or self.erp()],'FL-12003','2026-12-10T12:00:00+00:00','2026-08-31',datetime(2026,12,10,tzinfo=timezone.utc))
  def test_zoning_exact_identity_and_no_work_date_or_location_inference(self):
   row=d.normalize_zoning([self.zoning()],self.statuses(),'now')[0][0]
@@ -30,6 +30,10 @@ class Datasets(unittest.TestCase):
   with self.assertRaises(ValueError):d.normalize_zoning([],[], 'now')
  def test_erp_issued_not_physical_work(self):
   r=self.normalize()[0][0];self.assertEqual(r['record_number'],'123/2');self.assertFalse(r['sourceStatusCurrent']);self.assertIsNone(r['physicalWorkDates']);self.assertFalse(r['activeListObserved']);self.assertEqual(r['applicationEvents'][0]['kind'],'application_received')
+ def test_erp_link_must_be_agency_supplied_and_match_exact_sequence(self):
+  for url in [None,'https://evil.example/ep/#/prmtInfo?offclId=123&seqNo=2','https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=123&seqNo=3']:
+   f=self.erp();f['attributes']['LINK']=url;self.assertEqual(self.normalize(f)[0],[])
+  self.assertEqual(self.normalize()[0][0]['source_urls'],[self.erp()['attributes']['LINK']])
  def test_erp_terminal_closed_and_expired_held(self):
   for status in ['Withdrawn','Denied','Closed','Completed']:
    f=self.erp();f['attributes']['PRMT_STTS']=status;self.assertEqual(self.normalize(f)[0],[])

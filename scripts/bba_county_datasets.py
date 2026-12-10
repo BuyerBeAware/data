@@ -5,11 +5,12 @@ from pathlib import Path
 from urllib.parse import urlencode
 import bba_county_discovery as discovery
 from bba_display_policy import disposition
+from bba_nefl_expansion import permit_url
 ROOT=Path(__file__).resolve().parents[1]
 ERP='https://services.arcgis.com/s8wtJX9suxFen6TA/arcgis/rest/services/Environmental_Resource_Permit_ERP/FeatureServer/0'
 ZONING='https://jaxzoningapplication.coj.net/'
 NAMES={'FL-12003':'Baker','FL-12019':'Clay','FL-12031':'Duval','FL-12035':'Flagler','FL-12089':'Nassau','FL-12107':'Putnam','FL-12109':'St. Johns'}
-ERP_FIELDS='OBJECTID,OFFCL_PRMT_ID,SEQ_NO,SITE_NM,PRMT_PROJ_NM,PRMT_STAGE,PRMT_STTS,RECV_DT,PRMT_DECISION_DT,PRMT_EXPIR_DT,COUNTY,DTL_APP_NO'
+ERP_FIELDS='OBJECTID,OFFCL_PRMT_ID,SEQ_NO,SITE_NM,PRMT_PROJ_NM,PRMT_STAGE,PRMT_STTS,RECV_DT,PRMT_DECISION_DT,PRMT_EXPIR_DT,COUNTY,DTL_APP_NO,LINK'
 # Reviewed against the public active-status endpoint. New statuses fail closed for review.
 ZONING_STATUS={'Z':{'FILED COMPLETE','PENDING','GIS SUFFICIENT','SUFFICIENT','PAID'},'L':{'FEE PAID','COUNCIL APPROVED (TRANS)','COUNCIL APPROVED (ADOPT)','CIM PENDING','STATE REVIEW PENDING','CHALLENGE PENDING','LEGISLATION PENDING'}}
 def stamp():return datetime.now(timezone.utc).isoformat()
@@ -89,7 +90,9 @@ def normalize_erp(features,county,checked,source_updated,now):
   # Closed is administrative, not necessarily construction completion; hold for exact-record review.
   if status.lower() in {'closed','complete','completed','never issued'} or stage.lower() in {'closed','complete','completed'}:
    held.append({'id':ident,'reason':'Administrative closure requires current project-status review'});continue
-  url='https://permitting.sjrwmd.com/srepermitting/jsp/start.jsp#eReg.permitSummary?'+urlencode({'offclId':permit,'seqNo':seq})
+  url=permit_url(a)
+  if not url:
+   held.append({'id':ident,'reason':'Missing or mismatched agency-provided exact permit URL'});continue
   row=base(ident,county,str(a.get('PRMT_PROJ_NM') or a.get('SITE_NM') or ident),status,url,checked)
   row.update(record_number=str(permit)+'/'+str(seq),record_type='sjrwmd-erp',authority='St. Johns River Water Management District',applicationNumber=str(a.get('DTL_APP_NO') or ''),permitStage=stage,sourceUpdatedAt=source_updated,activeListObserved=False,sourceStatusCurrent=False,applicationEvents=[])
   for field,kind in [('RECV_DT','application_received'),('PRMT_DECISION_DT','permit_decision')]:
