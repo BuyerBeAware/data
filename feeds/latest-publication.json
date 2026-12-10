@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T14:03:08.105136+00:00",
-  "revision": "3e25cc215810d7d14c55459f4b50712435f17b2d1836c79be331a5a818f2e2ae",
-  "count": 873,
+  "generatedAt": "2026-12-10T01:04:37.428522+00:00",
+  "revision": "050a81eed2cf6d3a3d300ccea1666ebf8fb92091941486928dea2b468dad38da",
+  "count": 886,
   "changes": {
-    "added": 86,
+    "added": 92,
     "updated": 690,
-    "retained": 866,
+    "retained": 873,
     "withheld": [
       {
         "id": "COMM2026000102",
@@ -4495,7 +4495,7 @@
     ]
   },
   "flagler": {
-    "accepted": 451,
+    "accepted": 453,
     "withheld": [
       {
         "id": "FL-12035:palm-coast-capital:5b99b994-fb40-420a-8155-f5774816301e:37",
@@ -4518,7 +4518,7 @@
         "reason": "Geometry/county/description-side check needs review"
       }
     ],
-    "currentFeatures": 456,
+    "currentFeatures": 458,
     "physicalTiming": {
       "underConstruction": 4,
       "completed": 63,
