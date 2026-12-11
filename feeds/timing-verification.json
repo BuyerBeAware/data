@@ -1147,8 +1147,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 23-0027",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
-      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
+      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1192,8 +1192,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 23-0028",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
-      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
+      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1237,8 +1237,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0001",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
-      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
+      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1282,8 +1282,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0001",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
-      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
+      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1327,8 +1327,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0001",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
-      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
+      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1372,8 +1372,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0001",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
-      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
+      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1417,8 +1417,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0001",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
-      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
+      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1462,8 +1462,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0004",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
-      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
+      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1507,8 +1507,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0008",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-03T15:54:15.249853+00:00",
-      "nextCheckAt": "2026-12-04T15:54:15.249853+00:00",
+      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
+      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -3435,9 +3435,249 @@
         "SJC-BP-12509971",
         "12509971"
       ]
+    },
+    "FL-12035:flagler-development:6772dd07-fef7-43d0-8eb2-561e37face03:100": {
+      "fingerprint": "0f7b9761631e3907e6948226ecc56f57ada19ab4ac3fc886370cf1db2233b4d9",
+      "countyID": "FL-12035",
+      "title": "Reverie Phase 1",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
+      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:6772dd07-fef7-43d0-8eb2-561e37face03:100",
+        "6772dd07-fef7-43d0-8eb2-561e37face03"
+      ]
+    },
+    "SJC-BP-12510146": {
+      "fingerprint": "91907723e74fe51c7062245763acb4f933eb99f8618e4de3fd37e4d4c1a4369c",
+      "countyID": "FL-12109",
+      "title": "Fresh Monkee Smoothie",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
+      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12510146",
+        "12510146"
+      ]
+    },
+    "FL-12035:flagler-development:68c52cf4-0aad-496d-b7fa-7ae3d4e16fc5:122": {
+      "fingerprint": "e19b0737ccaccbfa088fa82d5524c0bbf769e5ae46b5c9f69e5f6c938da02a71",
+      "countyID": "FL-12035",
+      "title": "Solitude at Matanzas",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
+      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:68c52cf4-0aad-496d-b7fa-7ae3d4e16fc5:122",
+        "68c52cf4-0aad-496d-b7fa-7ae3d4e16fc5"
+      ]
+    },
+    "SJC-BP-12510459": {
+      "fingerprint": "fbb4fd99ca7aa2b8a0eacbc5bad88b27b48be9c366ed252dbcf9c99ddcf7861a",
+      "countyID": "FL-12109",
+      "title": "Best Brains",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
+      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12510459",
+        "12510459"
+      ]
+    },
+    "FL-12035:flagler-development:6ef3c1c9-682c-458c-979a-a9c4a235dd44:142": {
+      "fingerprint": "d8c5cc4ed59a1b9a9be21880021cd6c6823b143f608f20a273bf1ab44cc8d788",
+      "countyID": "FL-12035",
+      "title": "Veranda Bay Phase 1C",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
+      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:6ef3c1c9-682c-458c-979a-a9c4a235dd44:142",
+        "6ef3c1c9-682c-458c-979a-a9c4a235dd44"
+      ]
+    },
+    "SJC-BP-12510516": {
+      "fingerprint": "669c44473f5aa91539f78bfa68feb6fc96ceac5ceb5ecbd5ed71b18cf0b6eaa6",
+      "countyID": "FL-12109",
+      "title": "West End Professional Offices Bldg 6 Shell",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
+      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12510516",
+        "12510516"
+      ]
+    },
+    "FL-12035:flagler-development:7776afa4-a000-4399-91e5-effca2befd57:136": {
+      "fingerprint": "e428518ef93b0c8d74e5ec3b40ffbfd65b57324bd91f2770deab3e560919eb51",
+      "countyID": "FL-12035",
+      "title": "TOWN CENTER PHASE II LOTS 14, 15 AND 16",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
+      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:7776afa4-a000-4399-91e5-effca2befd57:136",
+        "7776afa4-a000-4399-91e5-effca2befd57"
+      ]
+    },
+    "SJC-BP-12510740": {
+      "fingerprint": "169c52778df3b7c249c062c143291bd8861396d6192b2c3287c027af392fb0d5",
+      "countyID": "FL-12109",
+      "title": "Bami",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
+      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12510740",
+        "12510740"
+      ]
+    },
+    "FL-12035:flagler-development:7a65ddfa-9346-4101-88c1-77968adb52a0:37": {
+      "fingerprint": "c3ebb4812beea6859e10b98fac10f5872521a9975d589966c1306e4749016fb8",
+      "countyID": "FL-12035",
+      "title": "Grand Landings Phase 3B",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
+      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:7a65ddfa-9346-4101-88c1-77968adb52a0:37",
+        "7a65ddfa-9346-4101-88c1-77968adb52a0"
+      ]
+    },
+    "SJC-BP-12510910": {
+      "fingerprint": "3c31ce4a04626af4dbe03aa486401cb4079ab10b347ae1e8588b55ae356e5cf7",
+      "countyID": "FL-12109",
+      "title": "Financial Office",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
+      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12510910",
+        "12510910"
+      ]
+    },
+    "FL-12035:flagler-development:7a7ea1ed-0ed2-4a79-9f0b-88dc80b46016:18": {
+      "fingerprint": "55e00d14cab2260b061ea67206d0245338a5b3104512a8c5b29d6933c17bc007",
+      "countyID": "FL-12035",
+      "title": "Coquina Shores Phase 1",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
+      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:7a7ea1ed-0ed2-4a79-9f0b-88dc80b46016:18",
+        "7a7ea1ed-0ed2-4a79-9f0b-88dc80b46016"
+      ]
+    },
+    "SJC-BP-12511007": {
+      "fingerprint": "d46d359cc59831f418365e20e49d989f722a62e276d0928370eaa8d1d016b1bf",
+      "countyID": "FL-12109",
+      "title": "Refosco Industrial Park Shell Bldg 1",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
+      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12511007",
+        "12511007"
+      ]
+    },
+    "FL-12035:flagler-development:7dd8a944-9145-4fdb-80ba-1ba9af404d00:59": {
+      "fingerprint": "a5b012e5ff3c0e4061488bd220ff20cc4e61d2989908528e57d24ec87d0ce31a",
+      "countyID": "FL-12035",
+      "title": "Lakeview Estates Tract 1",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
+      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:7dd8a944-9145-4fdb-80ba-1ba9af404d00:59",
+        "7dd8a944-9145-4fdb-80ba-1ba9af404d00"
+      ]
+    },
+    "SJC-BP-12511342": {
+      "fingerprint": "debd11c6de03b8479269fc15cd98c5aa3827064996b93cc916ecab3ef639f93b",
+      "countyID": "FL-12109",
+      "title": "Quail Hollow Condo/Units A3-1D & A3-1U",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
+      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12511342",
+        "12511342"
+      ]
+    },
+    "FL-12035:flagler-development:80676d62-873a-4ecc-85fc-7988e58b62d2:175": {
+      "fingerprint": "cd0c88d5b60409b80997f4fdbd661f6549bae6ed800964f92826e1fcaa5aead6",
+      "countyID": "FL-12035",
+      "title": "Radiance South Phase 1",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
+      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:80676d62-873a-4ecc-85fc-7988e58b62d2:175",
+        "80676d62-873a-4ecc-85fc-7988e58b62d2"
+      ]
+    },
+    "SJC-BP-12511450": {
+      "fingerprint": "0933856521b95a4a9f2c677401e08dbb903e973ff5a73e05aa7f45c196804538",
+      "countyID": "FL-12109",
+      "title": "Ocean House Concrete Repair",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
+      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12511450",
+        "12511450"
+      ]
     }
   },
-  "generatedAt": "2026-12-10T04:12:01.193746+00:00",
+  "generatedAt": "2026-12-11T06:38:36.802194+00:00",
   "lastRun": {
     "aiRequested": false,
     "aiStatus": "not_requested",
