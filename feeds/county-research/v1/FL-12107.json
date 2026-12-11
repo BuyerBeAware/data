@@ -3,7 +3,7 @@
   "audience": "bba-county-research-v1",
   "countyID": "FL-12107",
   "countyName": "Putnam County",
-  "generatedAt": "2026-12-10T13:45:06.562701+00:00",
+  "generatedAt": "2026-12-11T07:16:52.075021+00:00",
   "coverageComplete": false,
   "mapPublicationAllowed": false,
   "records": [
@@ -17,7 +17,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=100236&seqNo=3"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "100236/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -36,7 +36,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -55,7 +55,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=108015&seqNo=3"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "108015/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -74,7 +74,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -93,7 +93,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=115175&seqNo=4"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "115175/4",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -112,7 +112,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -131,7 +131,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=115201&seqNo=5"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "115201/5",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -150,42 +150,10 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
-      "coordinates": null,
-      "physicalWorkStatus": "unknown",
-      "physicalWorkDates": null,
-      "publication_eligible": false
-    },
-    {
-      "id": "FL-12107:sjrwmd:122999:7",
-      "county_id": "FL-12107",
-      "state": "FL",
-      "title": "Dunns Creek State Park Residence",
-      "description": "Application milestones do not establish physical construction or completion.",
-      "status": "Pending",
-      "source_urls": [
-        "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=122999&seqNo=7"
-      ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
-      "record_number": "122999/7",
-      "record_type": "sjrwmd-erp",
-      "authority": "St. Johns River Water Management District",
-      "applicationNumber": "PDEX-107-122999-7",
-      "applicationEvents": [
-        {
-          "kind": "application_received",
-          "date": "2026-07-27",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=122999&seqNo=7",
-          "physicalWorkDate": false
-        }
-      ],
-      "sourceUpdatedAt": "2026-08-31",
-      "sourceStatusCurrent": false,
-      "activeListObserved": false,
-      "permitStage": "Review",
       "coordinates": null,
       "physicalWorkStatus": "unknown",
       "physicalWorkDates": null,
@@ -201,7 +169,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=124571&seqNo=2"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "124571/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -220,7 +188,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -239,7 +207,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=128866&seqNo=3"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "128866/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -258,7 +226,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -277,7 +245,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=132394&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "132394/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -296,7 +264,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -315,7 +283,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=132430&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "132430/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -334,7 +302,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -353,7 +321,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=132433&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "132433/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -372,7 +340,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -391,7 +359,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=136341&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "136341/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -410,7 +378,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -429,7 +397,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=136475&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "136475/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -448,7 +416,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -467,7 +435,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=137245&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "137245/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -486,7 +454,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -505,7 +473,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=137341&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "137341/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -524,7 +492,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -543,7 +511,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=137673&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "137673/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -562,7 +530,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -581,7 +549,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=138292&seqNo=2"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "138292/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -600,7 +568,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -619,7 +587,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=138704&seqNo=3"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "138704/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -638,7 +606,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -657,7 +625,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139805&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "139805/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -676,7 +644,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -695,7 +663,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=140682&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "140682/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -714,7 +682,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -733,7 +701,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=140845&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "140845/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -752,7 +720,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -771,7 +739,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=141085&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "141085/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -790,7 +758,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -809,7 +777,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=141235&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "141235/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -828,7 +796,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -847,7 +815,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=143038&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "143038/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -866,7 +834,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -885,7 +853,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=143744&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "143744/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -904,7 +872,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -923,7 +891,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=144156&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "144156/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -942,7 +910,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -961,7 +929,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=144734&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "144734/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -980,7 +948,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -999,7 +967,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=144832&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "144832/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1018,7 +986,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -1037,7 +1005,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=145590&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "145590/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1056,7 +1024,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -1075,7 +1043,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=147602&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "147602/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1094,7 +1062,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -1113,7 +1081,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=147616&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "147616/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1132,7 +1100,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -1151,7 +1119,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=148290&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "148290/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1170,7 +1138,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -1189,7 +1157,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=151015&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "151015/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1208,7 +1176,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -1227,7 +1195,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=151181&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "151181/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1246,7 +1214,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -1265,7 +1233,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=151922&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "151922/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1284,7 +1252,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -1303,7 +1271,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=152216&seqNo=5"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "152216/5",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1322,7 +1290,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -1341,7 +1309,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=152445&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "152445/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1360,7 +1328,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -1379,7 +1347,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=152714&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "152714/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1398,7 +1366,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -1417,7 +1385,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=152970&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "152970/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1436,7 +1404,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -1455,7 +1423,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=154193&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "154193/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1474,7 +1442,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -1493,7 +1461,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=154544&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "154544/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1512,7 +1480,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -1531,7 +1499,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=154636&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "154636/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1550,7 +1518,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -1569,7 +1537,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=154678&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "154678/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1588,7 +1556,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -1607,7 +1575,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=155522&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "155522/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1626,7 +1594,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -1645,7 +1613,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=156007&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "156007/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1664,7 +1632,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -1683,7 +1651,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=156268&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "156268/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1702,7 +1670,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -1721,7 +1689,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=156796&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "156796/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1740,7 +1708,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -1759,7 +1727,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=156999&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "156999/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1778,7 +1746,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -1797,7 +1765,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=157296&seqNo=2"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "157296/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1810,7 +1778,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Review",
@@ -1829,7 +1797,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=158173&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "158173/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1848,7 +1816,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -1867,7 +1835,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=158727&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "158727/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1886,7 +1854,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -1905,7 +1873,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=158727&seqNo=2"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "158727/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1924,7 +1892,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -1943,7 +1911,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=160169&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "160169/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1962,7 +1930,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -1981,7 +1949,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=160169&seqNo=3"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "160169/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2000,7 +1968,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -2019,7 +1987,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=160290&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "160290/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2038,7 +2006,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -2057,7 +2025,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=160856&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "160856/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2076,7 +2044,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -2095,7 +2063,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=169700&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "169700/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2114,7 +2082,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -2133,7 +2101,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=171719&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "171719/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2152,7 +2120,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -2171,7 +2139,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=172312&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "172312/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2190,7 +2158,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -2209,7 +2177,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=173241&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "173241/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2228,7 +2196,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -2247,7 +2215,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=173308&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "173308/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2266,7 +2234,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -2285,7 +2253,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=175172&seqNo=10"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "175172/10",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2304,7 +2272,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -2323,7 +2291,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=175172&seqNo=11"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "175172/11",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2342,10 +2310,42 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
+      "coordinates": null,
+      "physicalWorkStatus": "unknown",
+      "physicalWorkDates": null,
+      "publication_eligible": false
+    },
+    {
+      "id": "FL-12107:sjrwmd:175172:13",
+      "county_id": "FL-12107",
+      "state": "FL",
+      "title": "Lodge Lake Expansion ",
+      "description": "Application milestones do not establish physical construction or completion.",
+      "status": "Pending",
+      "source_urls": [
+        "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=175172&seqNo=13"
+      ],
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
+      "record_number": "175172/13",
+      "record_type": "sjrwmd-erp",
+      "authority": "St. Johns River Water Management District",
+      "applicationNumber": "IND-107-175172-13",
+      "applicationEvents": [
+        {
+          "kind": "application_received",
+          "date": "2026-09-10",
+          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=175172&seqNo=13",
+          "physicalWorkDate": false
+        }
+      ],
+      "sourceUpdatedAt": "2026-12-10",
+      "sourceStatusCurrent": false,
+      "activeListObserved": false,
+      "permitStage": "Review",
       "coordinates": null,
       "physicalWorkStatus": "unknown",
       "physicalWorkDates": null,
@@ -2361,7 +2361,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=175235&seqNo=12"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "175235/12",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2380,7 +2380,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -2399,7 +2399,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=175235&seqNo=38"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "175235/38",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2412,7 +2412,39 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
+      "sourceStatusCurrent": false,
+      "activeListObserved": false,
+      "permitStage": "Review",
+      "coordinates": null,
+      "physicalWorkStatus": "unknown",
+      "physicalWorkDates": null,
+      "publication_eligible": false
+    },
+    {
+      "id": "FL-12107:sjrwmd:175235:43",
+      "county_id": "FL-12107",
+      "state": "FL",
+      "title": "Cedar Creek Expansion Mitigation Bank ",
+      "description": "Application milestones do not establish physical construction or completion.",
+      "status": "Pending",
+      "source_urls": [
+        "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=175235&seqNo=43"
+      ],
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
+      "record_number": "175235/43",
+      "record_type": "sjrwmd-erp",
+      "authority": "St. Johns River Water Management District",
+      "applicationNumber": "MB-107-175235-43",
+      "applicationEvents": [
+        {
+          "kind": "application_received",
+          "date": "2026-08-12",
+          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=175235&seqNo=43",
+          "physicalWorkDate": false
+        }
+      ],
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Review",
@@ -2431,7 +2463,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=179321&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "179321/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2450,7 +2482,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -2469,7 +2501,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=180274&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "180274/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2488,7 +2520,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -2507,7 +2539,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=180369&seqNo=2"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "180369/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2526,7 +2558,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -2545,7 +2577,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=188047&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "188047/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2564,7 +2596,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -2583,7 +2615,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=189797&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "189797/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2602,7 +2634,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -2621,7 +2653,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=193035&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "193035/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2640,7 +2672,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -2659,7 +2691,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=198302&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "198302/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2678,7 +2710,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -2697,7 +2729,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=199685&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "199685/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2716,7 +2748,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -2735,7 +2767,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=200472&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "200472/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2754,7 +2786,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -2773,7 +2805,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=201443&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "201443/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2792,7 +2824,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -2811,7 +2843,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=202722&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "202722/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2830,7 +2862,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -2849,7 +2881,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=204711&seqNo=2"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "204711/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2868,7 +2900,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -2887,7 +2919,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=204952&seqNo=2"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "204952/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2906,7 +2938,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -2925,7 +2957,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=206761&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "206761/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2944,7 +2976,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -2959,11 +2991,11 @@
       "state": "FL",
       "title": "Davis Park Subdivision",
       "description": "Application milestones do not establish physical construction or completion.",
-      "status": "Pending",
+      "status": "Issued",
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=207005&seqNo=2"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "207005/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2974,12 +3006,18 @@
           "date": "2025-10-06",
           "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=207005&seqNo=2",
           "physicalWorkDate": false
+        },
+        {
+          "kind": "permit_decision",
+          "date": "2026-11-02",
+          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=207005&seqNo=2",
+          "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
-      "permitStage": "Review",
+      "permitStage": "Compliance",
       "coordinates": null,
       "physicalWorkStatus": "unknown",
       "physicalWorkDates": null,
@@ -2995,7 +3033,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=208561&seqNo=3"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "208561/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3014,7 +3052,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -3033,7 +3071,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=208969&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "208969/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3052,7 +3090,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -3071,7 +3109,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=21159&seqNo=3"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "21159/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3090,7 +3128,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -3109,7 +3147,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=212052&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "212052/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3128,7 +3166,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -3147,7 +3185,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=214795&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "214795/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3166,7 +3204,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -3185,7 +3223,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=215919&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "215919/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3204,7 +3242,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -3223,7 +3261,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=217820&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "217820/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3242,7 +3280,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -3261,7 +3299,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=219500&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "219500/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3280,7 +3318,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -3299,7 +3337,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=219577&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "219577/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3318,7 +3356,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -3337,7 +3375,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=220588&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "220588/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3356,7 +3394,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -3371,11 +3409,11 @@
       "state": "FL",
       "title": "Alford Farms Amenity Center",
       "description": "Application milestones do not establish physical construction or completion.",
-      "status": "Pending",
+      "status": "Issued",
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=224892&seqNo=2"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "224892/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3386,12 +3424,56 @@
           "date": "2026-07-07",
           "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=224892&seqNo=2",
           "physicalWorkDate": false
+        },
+        {
+          "kind": "permit_decision",
+          "date": "2026-09-23",
+          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=224892&seqNo=2",
+          "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
-      "permitStage": "Review",
+      "permitStage": "Compliance",
+      "coordinates": null,
+      "physicalWorkStatus": "unknown",
+      "physicalWorkDates": null,
+      "publication_eligible": false
+    },
+    {
+      "id": "FL-12107:sjrwmd:224892:3",
+      "county_id": "FL-12107",
+      "state": "FL",
+      "title": "Alford Farms (Transfer)",
+      "description": "Application milestones do not establish physical construction or completion.",
+      "status": "Issued",
+      "source_urls": [
+        "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=224892&seqNo=3"
+      ],
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
+      "record_number": "224892/3",
+      "record_type": "sjrwmd-erp",
+      "authority": "St. Johns River Water Management District",
+      "applicationNumber": "IND-107-224892-3",
+      "applicationEvents": [
+        {
+          "kind": "application_received",
+          "date": "2026-09-01",
+          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=224892&seqNo=3",
+          "physicalWorkDate": false
+        },
+        {
+          "kind": "permit_decision",
+          "date": "2026-09-15",
+          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=224892&seqNo=3",
+          "physicalWorkDate": false
+        }
+      ],
+      "sourceUpdatedAt": "2026-12-10",
+      "sourceStatusCurrent": false,
+      "activeListObserved": false,
+      "permitStage": "Compliance",
       "coordinates": null,
       "physicalWorkStatus": "unknown",
       "physicalWorkDates": null,
@@ -3407,7 +3489,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=225082&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "225082/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3426,7 +3508,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -3445,7 +3527,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=225088&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "225088/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3464,7 +3546,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -3483,7 +3565,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=226516&seqNo=2"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "226516/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3502,7 +3584,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -3521,7 +3603,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=232741&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "232741/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3540,7 +3622,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -3559,7 +3641,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=239170&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "239170/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3578,7 +3660,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -3597,7 +3679,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=239367&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "239367/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3610,7 +3692,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Review",
@@ -3629,7 +3711,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=239494&seqNo=2"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "239494/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3642,7 +3724,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Review",
@@ -3655,13 +3737,13 @@
       "id": "FL-12107:sjrwmd:239744:1",
       "county_id": "FL-12107",
       "state": "FL",
-      "title": "Browns Landing",
+      "title": "Brothers Property - Palatka",
       "description": "Application milestones do not establish physical construction or completion.",
-      "status": "Pending",
+      "status": "Issued",
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=239744&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "239744/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3672,12 +3754,18 @@
           "date": "2025-08-05",
           "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=239744&seqNo=1",
           "physicalWorkDate": false
+        },
+        {
+          "kind": "permit_decision",
+          "date": "2026-10-13",
+          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=239744&seqNo=1",
+          "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
-      "permitStage": "Review",
+      "permitStage": "Compliance",
       "coordinates": null,
       "physicalWorkStatus": "unknown",
       "physicalWorkDates": null,
@@ -3693,7 +3781,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=239882&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "239882/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3712,7 +3800,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -3731,7 +3819,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=241071&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "241071/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3744,7 +3832,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Review",
@@ -3763,7 +3851,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=242202&seqNo=2"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "242202/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3782,42 +3870,10 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
-      "coordinates": null,
-      "physicalWorkStatus": "unknown",
-      "physicalWorkDates": null,
-      "publication_eligible": false
-    },
-    {
-      "id": "FL-12107:sjrwmd:243486:1",
-      "county_id": "FL-12107",
-      "state": "FL",
-      "title": "Northern Ocklawaha River Mitigation Bank",
-      "description": "Application milestones do not establish physical construction or completion.",
-      "status": "Pending",
-      "source_urls": [
-        "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=243486&seqNo=1"
-      ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
-      "record_number": "243486/1",
-      "record_type": "sjrwmd-erp",
-      "authority": "St. Johns River Water Management District",
-      "applicationNumber": "PRE-107-243486-1",
-      "applicationEvents": [
-        {
-          "kind": "application_received",
-          "date": "2025-10-30",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=243486&seqNo=1",
-          "physicalWorkDate": false
-        }
-      ],
-      "sourceUpdatedAt": "2026-08-31",
-      "sourceStatusCurrent": false,
-      "activeListObserved": false,
-      "permitStage": "Review",
       "coordinates": null,
       "physicalWorkStatus": "unknown",
       "physicalWorkDates": null,
@@ -3829,11 +3885,11 @@
       "state": "FL",
       "title": "Palatka Motorsports Complex",
       "description": "Application milestones do not establish physical construction or completion.",
-      "status": "Pending",
+      "status": "Issued",
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=246551&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "246551/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3844,12 +3900,18 @@
           "date": "2026-01-21",
           "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=246551&seqNo=1",
           "physicalWorkDate": false
+        },
+        {
+          "kind": "permit_decision",
+          "date": "2026-09-22",
+          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=246551&seqNo=1",
+          "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
-      "permitStage": "In Routing (Lauren Brogley)",
+      "permitStage": "Compliance",
       "coordinates": null,
       "physicalWorkStatus": "unknown",
       "physicalWorkDates": null,
@@ -3861,11 +3923,11 @@
       "state": "FL",
       "title": "Palatka Motorsports Complex ",
       "description": "Application milestones do not establish physical construction or completion.",
-      "status": "Pending",
+      "status": "Issued",
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=246551&seqNo=2"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "246551/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3876,12 +3938,18 @@
           "date": "2026-02-20",
           "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=246551&seqNo=2",
           "physicalWorkDate": false
+        },
+        {
+          "kind": "permit_decision",
+          "date": "2026-11-03",
+          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=246551&seqNo=2",
+          "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
-      "permitStage": "Review",
+      "permitStage": "Compliance",
       "coordinates": null,
       "physicalWorkStatus": "unknown",
       "physicalWorkDates": null,
@@ -3897,7 +3965,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=246652&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "246652/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3916,7 +3984,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -3935,7 +4003,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=247617&seqNo=2"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "247617/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3948,7 +4016,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Review",
@@ -3967,7 +4035,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=248269&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "248269/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3986,7 +4054,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -4005,7 +4073,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=248378&seqNo=2"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "248378/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4018,7 +4086,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Review",
@@ -4037,7 +4105,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=248931&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "248931/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4050,7 +4118,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Review",
@@ -4065,11 +4133,11 @@
       "state": "FL",
       "title": "Thompson RV & Boat Storage",
       "description": "Application milestones do not establish physical construction or completion.",
-      "status": "Pending",
+      "status": "Issued",
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=249321&seqNo=2"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "249321/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4080,44 +4148,18 @@
           "date": "2026-04-20",
           "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=249321&seqNo=2",
           "physicalWorkDate": false
-        }
-      ],
-      "sourceUpdatedAt": "2026-08-31",
-      "sourceStatusCurrent": false,
-      "activeListObserved": false,
-      "permitStage": "Review",
-      "coordinates": null,
-      "physicalWorkStatus": "unknown",
-      "physicalWorkDates": null,
-      "publication_eligible": false
-    },
-    {
-      "id": "FL-12107:sjrwmd:249447:1",
-      "county_id": "FL-12107",
-      "state": "FL",
-      "title": "Jones Pasture",
-      "description": "Application milestones do not establish physical construction or completion.",
-      "status": "Pending",
-      "source_urls": [
-        "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=249447&seqNo=1"
-      ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
-      "record_number": "249447/1",
-      "record_type": "sjrwmd-erp",
-      "authority": "St. Johns River Water Management District",
-      "applicationNumber": "GEN-107-249447-1",
-      "applicationEvents": [
+        },
         {
-          "kind": "application_received",
-          "date": "2026-03-25",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=249447&seqNo=1",
+          "kind": "permit_decision",
+          "date": "2026-12-04",
+          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=249321&seqNo=2",
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
-      "permitStage": "Review",
+      "permitStage": "Compliance",
       "coordinates": null,
       "physicalWorkStatus": "unknown",
       "physicalWorkDates": null,
@@ -4133,7 +4175,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=250097&seqNo=2"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "250097/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4152,7 +4194,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -4171,7 +4213,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=254215&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "254215/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4184,7 +4226,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Review",
@@ -4194,29 +4236,61 @@
       "publication_eligible": false
     },
     {
-      "id": "FL-12107:sjrwmd:255670:1",
+      "id": "FL-12107:sjrwmd:258925:1",
       "county_id": "FL-12107",
       "state": "FL",
-      "title": "Cedar Creek Expansion Mitigation Bank ",
+      "title": "Florida Forest Service - Waccasassa Forestry Center's Road Improvement Project 2026-27",
       "description": "Application milestones do not establish physical construction or completion.",
       "status": "Pending",
       "source_urls": [
-        "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=255670&seqNo=1"
+        "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=258925&seqNo=1"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
-      "record_number": "255670/1",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
+      "record_number": "258925/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
-      "applicationNumber": "MB-107-255670-1",
+      "applicationNumber": "SLV-107-258925-1",
       "applicationEvents": [
         {
           "kind": "application_received",
-          "date": "2026-08-12",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=255670&seqNo=1",
+          "date": "2026-10-23",
+          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=258925&seqNo=1",
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
+      "sourceStatusCurrent": false,
+      "activeListObserved": false,
+      "permitStage": "In Routing (Tori Catalo)",
+      "coordinates": null,
+      "physicalWorkStatus": "unknown",
+      "physicalWorkDates": null,
+      "publication_eligible": false
+    },
+    {
+      "id": "FL-12107:sjrwmd:260569:1",
+      "county_id": "FL-12107",
+      "state": "FL",
+      "title": "Sternon Industries Palatka Pipe Facility",
+      "description": "Application milestones do not establish physical construction or completion.",
+      "status": "Pending",
+      "source_urls": [
+        "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=260569&seqNo=1"
+      ],
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
+      "record_number": "260569/1",
+      "record_type": "sjrwmd-erp",
+      "authority": "St. Johns River Water Management District",
+      "applicationNumber": "IND-107-260569-1",
+      "applicationEvents": [
+        {
+          "kind": "application_received",
+          "date": "2026-12-03",
+          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=260569&seqNo=1",
+          "physicalWorkDate": false
+        }
+      ],
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Review",
@@ -4235,7 +4309,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=28198&seqNo=5"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "28198/5",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4254,7 +4328,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -4273,7 +4347,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=46836&seqNo=28"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "46836/28",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4292,7 +4366,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -4311,7 +4385,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=46836&seqNo=31"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "46836/31",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4330,7 +4404,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -4349,7 +4423,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=46932&seqNo=6"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "46932/6",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4368,7 +4442,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -4387,7 +4461,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=46934&seqNo=9"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "46934/9",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4406,7 +4480,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -4425,7 +4499,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=46974&seqNo=4"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "46974/4",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4444,7 +4518,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -4463,7 +4537,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=47044&seqNo=2"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "47044/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4482,7 +4556,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -4501,7 +4575,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=47147&seqNo=4"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "47147/4",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4520,7 +4594,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -4539,7 +4613,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=47153&seqNo=10"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "47153/10",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4552,7 +4626,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Review",
@@ -4571,7 +4645,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=47222&seqNo=3"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "47222/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4590,7 +4664,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -4609,7 +4683,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=47289&seqNo=10"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "47289/10",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4628,7 +4702,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -4647,7 +4721,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=64244&seqNo=6"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "64244/6",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4666,7 +4740,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Compliance",
@@ -4685,7 +4759,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=67609&seqNo=6"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "67609/6",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4698,7 +4772,7 @@
           "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
       "permitStage": "Review",
@@ -4713,27 +4787,33 @@
       "state": "FL",
       "title": "US 17 Dunns Creek Boat Ramp",
       "description": "Application milestones do not establish physical construction or completion.",
-      "status": "Pending",
+      "status": "Issued",
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=70918&seqNo=13"
       ],
-      "checked_at": "2026-12-10T13:45:06.562701+00:00",
+      "checked_at": "2026-12-11T07:16:52.075021+00:00",
       "record_number": "70918/13",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
-      "applicationNumber": "GEN-107-70918-13",
+      "applicationNumber": "GSSL-107-70918-13",
       "applicationEvents": [
         {
           "kind": "application_received",
           "date": "2026-08-13",
           "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=70918&seqNo=13",
           "physicalWorkDate": false
+        },
+        {
+          "kind": "permit_decision",
+          "date": "2026-12-09",
+          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=70918&seqNo=13",
+          "physicalWorkDate": false
         }
       ],
-      "sourceUpdatedAt": "2026-08-31",
+      "sourceUpdatedAt": "2026-12-10",
       "sourceStatusCurrent": false,
       "activeListObserved": false,
-      "permitStage": "Review",
+      "permitStage": "Compliance",
       "coordinates": null,
       "physicalWorkStatus": "unknown",
       "physicalWorkDates": null,
@@ -4827,14 +4907,14 @@
     },
     {
       "source": "sjrwmd-erp",
-      "status": "stale_snapshot",
+      "status": "snapshot_checked",
       "sourceURL": "https://services.arcgis.com/s8wtJX9suxFen6TA/arcgis/rest/services/Environmental_Resource_Permit_ERP/FeatureServer/0",
-      "checkedAt": "2026-12-10T13:45:06.562701+00:00",
-      "sourceUpdatedAt": "2026-08-31",
-      "sourceAgeDays": 100.7,
-      "sourceSHA256": "a1fec0e3b68d833271626e57fa114cf69aad936ce71562bf94172ddeeea6fcc1",
-      "records": 128,
-      "withheld": 56,
+      "checkedAt": "2026-12-11T07:16:52.075021+00:00",
+      "sourceUpdatedAt": "2026-12-10",
+      "sourceAgeDays": 0.4,
+      "sourceSHA256": "5b4aaf8542a45c269d6088e4fed4f3963e2b031ef879ad6b9fe5435972d32aa4",
+      "records": 129,
+      "withheld": 65,
       "where": "COUNTY='Putnam' AND (RECV_DT >= DATE '2025-01-01' OR EDIT_DATE >= DATE '2025-01-01')",
       "coverageComplete": false,
       "scope": "Recent received/edited environmental permits in SJRWMD source only; not building permits, physical work or complete western Baker coverage"
@@ -4846,6 +4926,18 @@
     "Private community groups inaccessible"
   ],
   "withheld": [
+    {
+      "id": "FL-12107:sjrwmd:21140:1",
+      "reason": "Terminal or expired permit snapshot; not a current-project assertion"
+    },
+    {
+      "id": "FL-12107:sjrwmd:228169:1",
+      "reason": "Administrative closure requires current project-status review"
+    },
+    {
+      "id": "FL-12107:sjrwmd:230617:1",
+      "reason": "Administrative closure requires current project-status review"
+    },
     {
       "id": "FL-12107:sjrwmd:230699:1",
       "reason": "Administrative closure requires current project-status review"
@@ -4891,6 +4983,14 @@
       "reason": "Administrative closure requires current project-status review"
     },
     {
+      "id": "FL-12107:sjrwmd:239494:1",
+      "reason": "Administrative closure requires current project-status review"
+    },
+    {
+      "id": "FL-12107:sjrwmd:28194:11",
+      "reason": "Administrative closure requires current project-status review"
+    },
+    {
       "id": "FL-12107:sjrwmd:238309:1",
       "reason": "Administrative closure requires current project-status review"
     },
@@ -4919,6 +5019,10 @@
       "reason": "Administrative closure requires current project-status review"
     },
     {
+      "id": "FL-12107:sjrwmd:242385:1",
+      "reason": "Administrative closure requires current project-status review"
+    },
+    {
       "id": "FL-12107:sjrwmd:28198:4",
       "reason": "Administrative closure requires current project-status review"
     },
@@ -4931,7 +5035,35 @@
       "reason": "Administrative closure requires current project-status review"
     },
     {
+      "id": "FL-12107:sjrwmd:243486:1",
+      "reason": "Administrative closure requires current project-status review"
+    },
+    {
+      "id": "FL-12107:sjrwmd:46932:5",
+      "reason": "Administrative closure requires current project-status review"
+    },
+    {
+      "id": "FL-12107:sjrwmd:234812:1",
+      "reason": "Administrative closure requires current project-status review"
+    },
+    {
+      "id": "FL-12107:sjrwmd:244492:1",
+      "reason": "Administrative closure requires current project-status review"
+    },
+    {
       "id": "FL-12107:sjrwmd:232741:2",
+      "reason": "Administrative closure requires current project-status review"
+    },
+    {
+      "id": "FL-12107:sjrwmd:247420:1",
+      "reason": "Administrative closure requires current project-status review"
+    },
+    {
+      "id": "FL-12107:sjrwmd:241071:2",
+      "reason": "Administrative closure requires current project-status review"
+    },
+    {
+      "id": "FL-12107:sjrwmd:245808:1",
       "reason": "Administrative closure requires current project-status review"
     },
     {
@@ -4967,6 +5099,10 @@
       "reason": "Administrative closure requires current project-status review"
     },
     {
+      "id": "FL-12107:sjrwmd:249447:1",
+      "reason": "Administrative closure requires current project-status review"
+    },
+    {
       "id": "FL-12107:sjrwmd:250097:1",
       "reason": "Administrative closure requires current project-status review"
     },
@@ -4991,54 +5127,6 @@
       "reason": "Terminal or expired permit snapshot; not a current-project assertion"
     },
     {
-      "id": "FL-12107:sjrwmd:245808:1",
-      "reason": "Administrative closure requires current project-status review"
-    },
-    {
-      "id": "FL-12107:sjrwmd:241071:2",
-      "reason": "Administrative closure requires current project-status review"
-    },
-    {
-      "id": "FL-12107:sjrwmd:247420:1",
-      "reason": "Administrative closure requires current project-status review"
-    },
-    {
-      "id": "FL-12107:sjrwmd:244492:1",
-      "reason": "Administrative closure requires current project-status review"
-    },
-    {
-      "id": "FL-12107:sjrwmd:234812:1",
-      "reason": "Administrative closure requires current project-status review"
-    },
-    {
-      "id": "FL-12107:sjrwmd:46932:5",
-      "reason": "Administrative closure requires current project-status review"
-    },
-    {
-      "id": "FL-12107:sjrwmd:242385:1",
-      "reason": "Administrative closure requires current project-status review"
-    },
-    {
-      "id": "FL-12107:sjrwmd:28194:11",
-      "reason": "Administrative closure requires current project-status review"
-    },
-    {
-      "id": "FL-12107:sjrwmd:239494:1",
-      "reason": "Administrative closure requires current project-status review"
-    },
-    {
-      "id": "FL-12107:sjrwmd:230617:1",
-      "reason": "Administrative closure requires current project-status review"
-    },
-    {
-      "id": "FL-12107:sjrwmd:228169:1",
-      "reason": "Administrative closure requires current project-status review"
-    },
-    {
-      "id": "FL-12107:sjrwmd:21140:1",
-      "reason": "Terminal or expired permit snapshot; not a current-project assertion"
-    },
-    {
       "id": "FL-12107:sjrwmd:254430:1",
       "reason": "Administrative closure requires current project-status review"
     },
@@ -5047,8 +5135,24 @@
       "reason": "Administrative closure requires current project-status review"
     },
     {
+      "id": "FL-12107:sjrwmd:122999:7",
+      "reason": "Administrative closure requires current project-status review"
+    },
+    {
       "id": "FL-12107:sjrwmd:70918:12",
       "reason": "Terminal or expired permit snapshot; not a current-project assertion"
+    },
+    {
+      "id": "FL-12107:sjrwmd:256702:1",
+      "reason": "Administrative closure requires current project-status review"
+    },
+    {
+      "id": "FL-12107:sjrwmd:256908:1",
+      "reason": "Administrative closure requires current project-status review"
+    },
+    {
+      "id": "FL-12107:sjrwmd:257681:1",
+      "reason": "Administrative closure requires current project-status review"
     },
     {
       "id": "FL-12107:sjrwmd:137098:1",
@@ -5069,8 +5173,20 @@
     {
       "id": "FL-12107:sjrwmd:47198:4",
       "reason": "Administrative closure requires current project-status review"
+    },
+    {
+      "id": "FL-12107:sjrwmd:253500:1",
+      "reason": "Administrative closure requires current project-status review"
+    },
+    {
+      "id": "FL-12107:sjrwmd:47297:3",
+      "reason": "Administrative closure requires current project-status review"
+    },
+    {
+      "id": "FL-12107:sjrwmd:256217:1",
+      "reason": "Administrative closure requires current project-status review"
     }
   ],
   "notice": "Research inputs only. No new verified pins, construction dates or complete county coverage asserted. Stale snapshots require current source confirmation.",
-  "revision": "bf3a38264e91991ca4fe151b11a9c1d00556a87e7174500a7073c04b8898f8e5"
+  "revision": "05d259659eb913b0f9939e6f1dc119fba3287bc1f9b5666126eafcbb52048961"
 }
