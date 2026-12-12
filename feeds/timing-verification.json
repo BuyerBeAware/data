@@ -1522,8 +1522,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0009",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-04T21:29:58.994964+00:00",
-      "nextCheckAt": "2026-12-05T21:29:58.994964+00:00",
+      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
+      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1567,8 +1567,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0013",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-04T21:29:58.994964+00:00",
-      "nextCheckAt": "2026-12-05T21:29:58.994964+00:00",
+      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
+      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1612,8 +1612,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0013",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-04T21:29:58.994964+00:00",
-      "nextCheckAt": "2026-12-05T21:29:58.994964+00:00",
+      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
+      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1657,8 +1657,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0016",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-04T21:29:58.994964+00:00",
-      "nextCheckAt": "2026-12-05T21:29:58.994964+00:00",
+      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
+      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1702,8 +1702,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0027",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-04T21:29:58.994964+00:00",
-      "nextCheckAt": "2026-12-05T21:29:58.994964+00:00",
+      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
+      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1747,8 +1747,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0031",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-04T21:29:58.994964+00:00",
-      "nextCheckAt": "2026-12-05T21:29:58.994964+00:00",
+      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
+      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1792,8 +1792,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0032",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-04T21:29:58.994964+00:00",
-      "nextCheckAt": "2026-12-05T21:29:58.994964+00:00",
+      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
+      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1837,8 +1837,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0033",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-04T21:29:58.994964+00:00",
-      "nextCheckAt": "2026-12-05T21:29:58.994964+00:00",
+      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
+      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1882,8 +1882,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0036",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-04T21:29:58.994964+00:00",
-      "nextCheckAt": "2026-12-05T21:29:58.994964+00:00",
+      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
+      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -3675,9 +3675,249 @@
         "SJC-BP-12511450",
         "12511450"
       ]
+    },
+    "FL-12035:flagler-development:807d7827-8d74-4902-9ad8-2c3ad7f0b8d2:155": {
+      "fingerprint": "03ac0ecd6c3075674b0d5eeb3c435cb04732a9258e337a340bb61e4dad1def78",
+      "countyID": "FL-12035",
+      "title": "Retreat at Town Center Phase 3",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
+      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:807d7827-8d74-4902-9ad8-2c3ad7f0b8d2:155",
+        "807d7827-8d74-4902-9ad8-2c3ad7f0b8d2"
+      ]
+    },
+    "SJC-BP-12511845": {
+      "fingerprint": "823a9df4690bbea3844498c2fe2b68a52bb829972874f6e2f0edd9d8aa055ad3",
+      "countyID": "FL-12109",
+      "title": "Baptist WGV Rehab",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
+      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12511845",
+        "12511845"
+      ]
+    },
+    "FL-12035:flagler-development:80bafc08-280c-443d-939b-497d3f9a76aa:154": {
+      "fingerprint": "eb09074adc6ac8e839b8429495afa7848433be70e45485958bd47c930fa0c47d",
+      "countyID": "FL-12035",
+      "title": "Grand Landings Phase 5B",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
+      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:80bafc08-280c-443d-939b-497d3f9a76aa:154",
+        "80bafc08-280c-443d-939b-497d3f9a76aa"
+      ]
+    },
+    "SJC-BP-12511916": {
+      "fingerprint": "11abcc3ca5703ae896d697256d264fef03dae3e78a6657c2422a86904382d82d",
+      "countyID": "FL-12109",
+      "title": "Lighthouse Church of God Storage Shed",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
+      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12511916",
+        "12511916"
+      ]
+    },
+    "FL-12035:flagler-development:81c4adf6-0e3e-40aa-bba5-a355c6945b1e:93": {
+      "fingerprint": "99d0c1c08b745f0da83cfeeace466479397184550fbd2e76c7ff72976485994c",
+      "countyID": "FL-12035",
+      "title": "Radiance Phase 5",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
+      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:81c4adf6-0e3e-40aa-bba5-a355c6945b1e:93",
+        "81c4adf6-0e3e-40aa-bba5-a355c6945b1e"
+      ]
+    },
+    "SJC-BP-12512333": {
+      "fingerprint": "a0fa83042f6fc71636b6320fc220e30107a88457225581f524beb21051f210fd",
+      "countyID": "FL-12109",
+      "title": "Wheelhouse Units 201, 202, 203 & 204",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
+      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12512333",
+        "12512333"
+      ]
+    },
+    "FL-12035:flagler-development:8294654f-c9f1-42e3-a084-7dc1ef243e70:29": {
+      "fingerprint": "cf6d3962544044002d477f149345a4c64112c392c5254a626c68b537d80e36c2",
+      "countyID": "FL-12035",
+      "title": "Freedom at Sawmill Branch Phase 7B",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
+      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:8294654f-c9f1-42e3-a084-7dc1ef243e70:29",
+        "8294654f-c9f1-42e3-a084-7dc1ef243e70"
+      ]
+    },
+    "SJC-BP-12512382": {
+      "fingerprint": "7dfc522cd7b04950e0e038e3cc7017ca1d6183d302bd855157340d447e3e7f3e",
+      "countyID": "FL-12109",
+      "title": "Fuse Frozen",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
+      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12512382",
+        "12512382"
+      ]
+    },
+    "FL-12035:flagler-development:8302eb54-6634-432f-bce2-58071622cbf7:206": {
+      "fingerprint": "acf8d78f01fa6f71c5bf28ccd233b5b6f58a4935c9e90349064390155bad220b",
+      "countyID": "FL-12035",
+      "title": "Grand Landings Phase 5B",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
+      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:8302eb54-6634-432f-bce2-58071622cbf7:206",
+        "8302eb54-6634-432f-bce2-58071622cbf7"
+      ]
+    },
+    "SJC-BP-12512383": {
+      "fingerprint": "e978f498b693ad7d78b9a65eb11d319044f2b12899c0d5eb1f818a1c62fe4059",
+      "countyID": "FL-12109",
+      "title": "Wheelhouse West End/Unit 412",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
+      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12512383",
+        "12512383"
+      ]
+    },
+    "FL-12035:flagler-development:83c3b9bd-5a99-4baa-9baf-ed796320fc08:145": {
+      "fingerprint": "faeef58c8763069ebda5ba9ddafcb672c8fd2afc2fc543edf7154a8c8ac73cd4",
+      "countyID": "FL-12035",
+      "title": "Veranda Bay Phase 2C",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
+      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:83c3b9bd-5a99-4baa-9baf-ed796320fc08:145",
+        "83c3b9bd-5a99-4baa-9baf-ed796320fc08"
+      ]
+    },
+    "SJC-BP-12512403": {
+      "fingerprint": "a38dc1588a5a7418907f52a8d001c24ad00d643b2dd1338a90d86e59fe4aa4d6",
+      "countyID": "FL-12109",
+      "title": "Wheelhouse West End Unit 414",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
+      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12512403",
+        "12512403"
+      ]
+    },
+    "FL-12035:flagler-development:844e79df-b2fb-4a60-b8d2-2b9171ef71f3:62": {
+      "fingerprint": "22dedae44e3ef2f82dfd13957db4a9a9e74e8c10e46e89630cdb1da06c67f580",
+      "countyID": "FL-12035",
+      "title": "Legacy at Palm Coast",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
+      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:844e79df-b2fb-4a60-b8d2-2b9171ef71f3:62",
+        "844e79df-b2fb-4a60-b8d2-2b9171ef71f3"
+      ]
+    },
+    "SJC-BP-12512441": {
+      "fingerprint": "a50fd588bce0b15fe46ea53adabda6f178065992adbc127ef516df82d397e5ed",
+      "countyID": "FL-12109",
+      "title": "PhysWell Rehab Ste 410",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
+      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12512441",
+        "12512441"
+      ]
+    },
+    "FL-12035:flagler-development:8690f2b9-473a-4b3f-b09b-e24b82b40491:27": {
+      "fingerprint": "23c0906746bd6f7666eeab7dd2d03e9f51da413d6c544afb09a4229f25d58a89",
+      "countyID": "FL-12035",
+      "title": "Flagler Village",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
+      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:8690f2b9-473a-4b3f-b09b-e24b82b40491:27",
+        "8690f2b9-473a-4b3f-b09b-e24b82b40491"
+      ]
+    },
+    "SJC-BP-12512496": {
+      "fingerprint": "dfd3223e2d518f3bb7be6b255c5a93ab2e4ca1f38a7dfb09bc8e9606abed18f0",
+      "countyID": "FL-12109",
+      "title": "5000 Sawgrass Tenant Buildout",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
+      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12512496",
+        "12512496"
+      ]
     }
   },
-  "generatedAt": "2026-12-11T06:38:36.802194+00:00",
+  "generatedAt": "2026-12-12T06:35:21.543657+00:00",
   "lastRun": {
     "aiRequested": false,
     "aiStatus": "not_requested",
