@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "audience": "bba-county-research-index-v1",
-  "checkedAt": "2026-12-12T07:14:20.459943+00:00",
-  "sourceRunID": 48945605020,
+  "checkedAt": "2026-12-13T05:46:18.920578+00:00",
+  "sourceRunID": 49072997512,
   "countyDatasets": [
     {
       "countyID": "FL-12003",
@@ -13,7 +13,7 @@
       "datasetGeneratedAt": null,
       "revision": null,
       "sourceRunID": null,
-      "latestAttemptRunID": 48945605020,
+      "latestAttemptRunID": 49072997512,
       "latestAttemptIssues": [
         {
           "source": "https://www.bakercountyfl.org/communitydevelopment.php",
@@ -30,10 +30,10 @@
       "deliveryStatus": "updated_partial_research",
       "failure": null,
       "records": 403,
-      "datasetGeneratedAt": "2026-12-12T07:12:21.058932+00:00",
-      "revision": "5359ceca6fe2ea04849706f73ae9f95b9be6b7e864924ceb3a71ebbfebc4cadb",
-      "sourceRunID": 48945605020,
-      "latestAttemptRunID": 48945605020,
+      "datasetGeneratedAt": "2026-12-13T05:43:33.287829+00:00",
+      "revision": "475a10e8317e913e07c8c117838624815d345d4228dceabaea7b8c3bd1f63d51",
+      "sourceRunID": 49072997512,
+      "latestAttemptRunID": 49072997512,
       "latestAttemptIssues": [
         {
           "source": "https://www.claycountygov.com/government/planning-and-zoning/planning",
@@ -74,10 +74,10 @@
       "deliveryStatus": "updated_partial_research",
       "failure": null,
       "records": 1759,
-      "datasetGeneratedAt": "2026-12-12T07:12:30.592935+00:00",
-      "revision": "acb502240c846a02b8bca7a9412fa83cde8cea032dab449eeebf43141efa9e80",
-      "sourceRunID": 48945605020,
-      "latestAttemptRunID": 48945605020,
+      "datasetGeneratedAt": "2026-12-13T05:43:36.560781+00:00",
+      "revision": "fba12679715ac8b306ecfbae7b7e15059f337e860bcf0010abd292652c0fd8f8",
+      "sourceRunID": 49072997512,
+      "latestAttemptRunID": 49072997512,
       "latestAttemptIssues": [],
       "coverageComplete": false,
       "mapPublicationAllowed": false,
@@ -86,16 +86,20 @@
     {
       "countyID": "FL-12035",
       "name": "Flagler",
-      "deliveryStatus": "updated_partial_research",
-      "failure": null,
+      "deliveryStatus": "retained_previous_dataset",
+      "failure": "county_job_not_successful",
       "records": 710,
       "datasetGeneratedAt": "2026-12-12T07:12:48.294707+00:00",
       "revision": "50d62b15bf33182d42fccd72e9c8006a9829d844279e14840983f4735ecb9268",
       "sourceRunID": 48945605020,
-      "latestAttemptRunID": 48945605020,
+      "latestAttemptRunID": 49072997512,
       "latestAttemptIssues": [
         {
           "source": "https://www.flaglercounty.gov/County-Services/Geographic-Information-Systems",
+          "status": "failed"
+        },
+        {
+          "source": "county-boundary",
           "status": "failed"
         }
       ],
@@ -115,10 +119,10 @@
       "deliveryStatus": "updated_partial_research",
       "failure": null,
       "records": 271,
-      "datasetGeneratedAt": "2026-12-12T07:12:41.518715+00:00",
-      "revision": "4202a8df377dfdc41653fafda9f215413b51fb40a0bf8b168edcc3d42ba82821",
-      "sourceRunID": 48945605020,
-      "latestAttemptRunID": 48945605020,
+      "datasetGeneratedAt": "2026-12-13T05:43:51.368576+00:00",
+      "revision": "2c0f435f798595ba9c832264fbfee71c03a0b33cd9e5dd87241764500d747fed",
+      "sourceRunID": 49072997512,
+      "latestAttemptRunID": 49072997512,
       "latestAttemptIssues": [],
       "coverageComplete": false,
       "mapPublicationAllowed": false,
@@ -127,14 +131,19 @@
     {
       "countyID": "FL-12107",
       "name": "Putnam",
-      "deliveryStatus": "updated_partial_research",
-      "failure": null,
+      "deliveryStatus": "retained_previous_dataset",
+      "failure": "county_job_not_successful",
       "records": 129,
       "datasetGeneratedAt": "2026-12-12T07:13:05.155918+00:00",
       "revision": "82b56a0e14ef5acfb2acbe4215c74161eaf445ab1ef2f026fd5a64e8f3237bc8",
       "sourceRunID": 48945605020,
-      "latestAttemptRunID": 48945605020,
-      "latestAttemptIssues": [],
+      "latestAttemptRunID": 49072997512,
+      "latestAttemptIssues": [
+        {
+          "source": "https://www.putnam-fl.gov/departments/development-services/planning-and-zoning/",
+          "status": "failed"
+        }
+      ],
       "coverageComplete": false,
       "mapPublicationAllowed": false,
       "sourceWarnings": []
@@ -144,11 +153,11 @@
       "name": "St. Johns",
       "deliveryStatus": "updated_partial_research",
       "failure": null,
-      "records": 1898,
-      "datasetGeneratedAt": "2026-12-12T07:13:35.795417+00:00",
-      "revision": "82f220a063b0c5decb06d77d137d227214a1c4ba6030265e0fe091dfa462d846",
-      "sourceRunID": 48945605020,
-      "latestAttemptRunID": 48945605020,
+      "records": 1900,
+      "datasetGeneratedAt": "2026-12-13T05:44:43.138350+00:00",
+      "revision": "5f2794c9069ab5c025175f22e8b8dfc9b29b22e52a560278972af7b6561c39f6",
+      "sourceRunID": 49072997512,
+      "latestAttemptRunID": 49072997512,
       "latestAttemptIssues": [],
       "coverageComplete": false,
       "mapPublicationAllowed": false,
