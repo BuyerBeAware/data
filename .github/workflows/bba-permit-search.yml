@@ -52,7 +52,14 @@ jobs:
         shell: bash
         run: |
           if [[ -f research-output/permit-search/permit-search.review.json ]]; then
-            python scripts/bba_permit_crosscheck.py
+            crosscheck_status=0
+            python scripts/bba_permit_crosscheck.py || crosscheck_status=$?
+            python scripts/bba_permit_coverage.py \
+              --review research-output/permit-search/permit-crosscheck.review.json \
+              --out research-output/permit-search/permit-coverage.review.json \
+              --channel production=projects.json --channel beta=feeds/beta-v2.json \
+              --watch config/st-johns-permit-watches.json
+            exit "$crosscheck_status"
           fi
       - name: Preserve working app feeds
         if: always()
