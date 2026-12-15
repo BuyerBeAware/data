@@ -18,7 +18,7 @@ class SearchError(ValueError):pass
 def allowed(url):
  try:
   p=urlsplit(url)
-  return p.scheme=='https' and p.hostname=='webapp.sjcfl.us' and not p.username and not p.password and p.port in (None,443) and p.path in ['/WATSWebX/Permit/'+x for x in ['SearchPermit.aspx','SearchResults.aspx']+list(DETAILS.values())]
+  return p.scheme=='https' and p.hostname=='webapp.sjcfl.us' and not p.username and not p.password and p.port in (None,443) and p.path in ['/WATSWebX/Permit/'+x for x in ['SearchPermit.aspx','SearchResults.aspx','Inspection.aspx']+list(DETAILS.values())]+['/WATSWebX/Clrsht/ClrshtStatus.aspx']
  except ValueError:return False
 
 def source_url(number):
