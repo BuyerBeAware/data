@@ -3,39 +3,10 @@
   "audience": "bba-county-research-v1",
   "countyID": "FL-12089",
   "countyName": "Nassau County",
-  "generatedAt": "2026-12-14T05:17:51.500381+00:00",
+  "generatedAt": "2026-12-15T11:39:07.808960+00:00",
   "coverageComplete": false,
   "mapPublicationAllowed": false,
   "records": [
-    {
-      "id": "FL-12089:nassau-planning:PD-CUP-26-0011",
-      "county_id": "FL-12089",
-      "state": "FL",
-      "title": "conditionL use",
-      "description": "Conditional Use Permit. Administrative application status, not physical construction.",
-      "status": "Additional Info Required",
-      "source_urls": [
-        "https://aca-prod.accela.com/NASSAU/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=REC26&capID2=00000&capID3=0030C&agencyCode=NASSAU&IsToShowInspection="
-      ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
-      "record_number": "PD-CUP-26-0011",
-      "record_type": "nassau-planning",
-      "authority": "Nassau County Planning",
-      "applicationNumber": "PD-CUP-26-0011",
-      "address": "56265 griffin Rd, callahan fl 32011",
-      "applicationEvents": [
-        {
-          "kind": "listing_date_as_published",
-          "date": "2026-11-30",
-          "physicalWorkDate": false,
-          "sourceURL": "https://aca-prod.accela.com/NASSAU/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=REC26&capID2=00000&capID3=0030C&agencyCode=NASSAU&IsToShowInspection="
-        }
-      ],
-      "coordinates": null,
-      "physicalWorkStatus": "unknown",
-      "physicalWorkDates": null,
-      "publication_eligible": false
-    },
     {
       "id": "FL-12089:nassau-planning:PD-CUP-26-0012",
       "county_id": "FL-12089",
@@ -46,7 +17,7 @@
       "source_urls": [
         "https://aca-prod.accela.com/NASSAU/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=REC26&capID2=00000&capID3=0039Q&agencyCode=NASSAU&IsToShowInspection="
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "PD-CUP-26-0012",
       "record_type": "nassau-planning",
       "authority": "Nassau County Planning",
@@ -75,7 +46,7 @@
       "source_urls": [
         "https://aca-prod.accela.com/NASSAU/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=REC26&capID2=00000&capID3=003EY&agencyCode=NASSAU&IsToShowInspection="
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "PD-FLUML-26-0001",
       "record_type": "nassau-planning",
       "authority": "Nassau County Planning",
@@ -104,7 +75,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=105744&seqNo=4"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "105744/4",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -136,7 +107,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=105897&seqNo=27"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "105897/27",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -174,7 +145,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=105897&seqNo=28"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "105897/28",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -212,7 +183,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=105897&seqNo=29"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "105897/29",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -244,7 +215,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=105897&seqNo=31"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "105897/31",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -276,7 +247,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=105897&seqNo=32"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "105897/32",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -308,7 +279,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=105897&seqNo=33"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "105897/33",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -346,7 +317,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=105897&seqNo=34"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "105897/34",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -384,7 +355,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=105897&seqNo=35"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "105897/35",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -422,7 +393,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=105897&seqNo=36"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "105897/36",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -454,7 +425,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=107088&seqNo=16"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "107088/16",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -492,7 +463,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=107088&seqNo=17"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "107088/17",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -524,7 +495,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=113371&seqNo=8"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "113371/8",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -562,7 +533,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=114401&seqNo=15"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "114401/15",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -594,7 +565,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=115726&seqNo=4"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "115726/4",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -626,7 +597,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=116536&seqNo=15"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "116536/15",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -664,7 +635,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=120282&seqNo=8"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "120282/8",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -702,7 +673,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=120282&seqNo=9"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "120282/9",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -740,7 +711,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=123930&seqNo=3"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "123930/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -778,7 +749,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=125687&seqNo=12"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "125687/12",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -816,7 +787,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=125687&seqNo=13"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "125687/13",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -854,7 +825,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=125687&seqNo=14"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "125687/14",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -892,7 +863,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=126110&seqNo=9"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "126110/9",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -924,7 +895,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=132387&seqNo=11"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "132387/11",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -962,7 +933,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=132387&seqNo=12"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "132387/12",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1000,7 +971,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=132490&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "132490/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1038,7 +1009,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=132628&seqNo=4"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "132628/4",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1076,7 +1047,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=133745&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "133745/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1114,7 +1085,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=134649&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "134649/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1152,7 +1123,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=135845&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "135845/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1190,7 +1161,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=136418&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "136418/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1228,7 +1199,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=136817&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "136817/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1266,7 +1237,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=137032&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "137032/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1304,7 +1275,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139279&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139279/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1342,7 +1313,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=100"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/100",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1380,7 +1351,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=115"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/115",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1418,7 +1389,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=116"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/116",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1456,7 +1427,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=118"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/118",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1494,7 +1465,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=120"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/120",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1532,7 +1503,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=122"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/122",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1570,7 +1541,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=123"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/123",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1608,7 +1579,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=124"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/124",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1646,7 +1617,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=125"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/125",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1684,7 +1655,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=129"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/129",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1722,7 +1693,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=130"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/130",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1760,7 +1731,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=132"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/132",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1798,7 +1769,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=133"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/133",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1836,7 +1807,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=134"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/134",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1874,7 +1845,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=135"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/135",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1912,7 +1883,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=136"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/136",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1950,7 +1921,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=138"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/138",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1988,7 +1959,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=139"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/139",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2026,7 +1997,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=140"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/140",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2064,7 +2035,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=141"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/141",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2102,7 +2073,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=142"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/142",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2140,7 +2111,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=144"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/144",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2178,7 +2149,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=145"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/145",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2216,7 +2187,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=146"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/146",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2254,7 +2225,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=148"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/148",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2286,7 +2257,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=150"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/150",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2324,7 +2295,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=151"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/151",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2356,7 +2327,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=152"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/152",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2388,7 +2359,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=153"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/153",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2426,7 +2397,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=154"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/154",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2464,7 +2435,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=155"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/155",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2502,7 +2473,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=157"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/157",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2540,7 +2511,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=158"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/158",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2578,7 +2549,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=159"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/159",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2616,7 +2587,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=160"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/160",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2654,7 +2625,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=163"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/163",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2686,7 +2657,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=164"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/164",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2718,7 +2689,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=165"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/165",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2750,7 +2721,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=166"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/166",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2788,7 +2759,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=167"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/167",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2826,7 +2797,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=168"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/168",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2858,7 +2829,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=78"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/78",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2896,7 +2867,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139976&seqNo=92"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "139976/92",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2934,7 +2905,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=140501&seqNo=2"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "140501/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -2966,7 +2937,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=140925&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "140925/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3004,7 +2975,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=144507&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "144507/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3042,7 +3013,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=145514&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "145514/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3080,7 +3051,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=146917&seqNo=3"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "146917/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3118,7 +3089,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=146976&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "146976/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3156,7 +3127,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=147315&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "147315/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3194,7 +3165,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=148186&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "148186/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3232,7 +3203,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=149002&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "149002/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3270,7 +3241,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=149155&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "149155/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3308,7 +3279,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=149192&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "149192/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3346,7 +3317,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=150062&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "150062/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3384,7 +3355,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=150335&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "150335/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3422,7 +3393,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=150562&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "150562/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3460,7 +3431,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=151214&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "151214/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3498,7 +3469,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=151923&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "151923/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3536,7 +3507,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=152069&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "152069/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3574,7 +3545,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=152125&seqNo=2"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "152125/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3612,7 +3583,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=152404&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "152404/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3650,7 +3621,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=152608&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "152608/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3688,7 +3659,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=152930&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "152930/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3726,7 +3697,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=152998&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "152998/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3764,7 +3735,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=153575&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "153575/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3802,7 +3773,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=155206&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "155206/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3840,7 +3811,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=155412&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "155412/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3878,7 +3849,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=155470&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "155470/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3916,7 +3887,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=155605&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "155605/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3954,7 +3925,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=155704&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "155704/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -3992,7 +3963,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=155782&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "155782/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4030,7 +4001,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=155899&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "155899/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4068,7 +4039,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=155978&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "155978/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4106,7 +4077,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=155979&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "155979/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4144,7 +4115,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=156726&seqNo=3"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "156726/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4182,7 +4153,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=156961&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "156961/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4220,7 +4191,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=157031&seqNo=5"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "157031/5",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4252,7 +4223,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=157875&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "157875/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4290,7 +4261,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=158502&seqNo=2"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "158502/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4328,7 +4299,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=159136&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "159136/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4366,7 +4337,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=159179&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "159179/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4404,7 +4375,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=160020&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "160020/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4442,7 +4413,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=160064&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "160064/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4480,7 +4451,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=160163&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "160163/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4518,7 +4489,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=161266&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "161266/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4556,7 +4527,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=161585&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "161585/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4594,7 +4565,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=161859&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "161859/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4632,7 +4603,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=162518&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "162518/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4670,7 +4641,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=162620&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "162620/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4708,7 +4679,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=162684&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "162684/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4746,7 +4717,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=164866&seqNo=2"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "164866/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4784,7 +4755,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=164866&seqNo=3"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "164866/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4816,7 +4787,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=165436&seqNo=2"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "165436/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4854,7 +4825,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=165699&seqNo=11"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "165699/11",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4892,7 +4863,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=165712&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "165712/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4930,7 +4901,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=166402&seqNo=4"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "166402/4",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -4968,7 +4939,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=167044&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "167044/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -5006,7 +4977,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=167175&seqNo=3"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "167175/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -5044,7 +5015,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=167208&seqNo=5"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "167208/5",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -5076,7 +5047,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=167614&seqNo=5"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "167614/5",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -5108,7 +5079,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=167614&seqNo=6"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "167614/6",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -5140,7 +5111,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=169021&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "169021/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -5178,7 +5149,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=169459&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "169459/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -5216,7 +5187,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=170219&seqNo=4"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "170219/4",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -5248,7 +5219,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=172304&seqNo=3"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "172304/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -5286,7 +5257,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=173260&seqNo=3"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "173260/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -5318,7 +5289,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=174062&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "174062/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -5356,7 +5327,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=174514&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "174514/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -5394,7 +5365,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=176470&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "176470/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -5432,7 +5403,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=176895&seqNo=3"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "176895/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -5470,7 +5441,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=177473&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "177473/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -5508,7 +5479,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=178066&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "178066/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -5546,7 +5517,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=179641&seqNo=3"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "179641/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -5584,7 +5555,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=182866&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "182866/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -5622,7 +5593,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=182869&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "182869/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -5660,7 +5631,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=183037&seqNo=2"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "183037/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -5698,7 +5669,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=185518&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "185518/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -5736,7 +5707,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=185641&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "185641/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -5774,7 +5745,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=185737&seqNo=3"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "185737/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -5806,7 +5777,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=187559&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "187559/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -5844,7 +5815,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=190936&seqNo=3"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "190936/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -5876,7 +5847,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=191093&seqNo=5"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "191093/5",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -5914,7 +5885,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=191239&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "191239/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -5952,7 +5923,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=193970&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "193970/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -5990,7 +5961,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=193974&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "193974/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -6028,7 +5999,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=196576&seqNo=3"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "196576/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -6066,7 +6037,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=19711&seqNo=4"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "19711/4",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -6104,7 +6075,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=19714&seqNo=5"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "19714/5",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -6142,7 +6113,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=19714&seqNo=6"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "19714/6",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -6174,7 +6145,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=19722&seqNo=55"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "19722/55",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -6212,7 +6183,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=19755&seqNo=37"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "19755/37",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -6250,7 +6221,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=19755&seqNo=38"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "19755/38",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -6282,7 +6253,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=19782&seqNo=2"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "19782/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -6314,7 +6285,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=19798&seqNo=28"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "19798/28",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -6352,7 +6323,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=198201&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "198201/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -6390,7 +6361,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=198531&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "198531/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -6428,7 +6399,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=199933&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "199933/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -6466,7 +6437,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=201999&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "201999/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -6504,7 +6475,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=205545&seqNo=2"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "205545/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -6542,7 +6513,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=208295&seqNo=2"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "208295/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -6580,7 +6551,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=211881&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "211881/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -6618,7 +6589,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=212368&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "212368/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -6656,7 +6627,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=214800&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "214800/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -6694,7 +6665,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=214865&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "214865/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -6732,7 +6703,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=216153&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "216153/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -6770,7 +6741,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=217188&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "217188/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -6808,7 +6779,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=217647&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "217647/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -6846,7 +6817,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=219518&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "219518/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -6884,7 +6855,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=219827&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "219827/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -6922,7 +6893,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=219827&seqNo=3"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "219827/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -6960,7 +6931,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=220621&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "220621/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -6998,7 +6969,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=222052&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "222052/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -7036,7 +7007,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=224120&seqNo=2"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "224120/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -7068,7 +7039,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=225559&seqNo=2"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "225559/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -7106,7 +7077,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=225771&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "225771/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -7144,7 +7115,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=226685&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "226685/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -7182,7 +7153,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=226697&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "226697/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -7220,7 +7191,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=226763&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "226763/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -7258,7 +7229,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=229265&seqNo=2"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "229265/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -7296,7 +7267,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=229321&seqNo=3"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "229321/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -7334,7 +7305,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=229321&seqNo=4"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "229321/4",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -7372,7 +7343,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=229918&seqNo=2"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "229918/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -7410,7 +7381,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=231012&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "231012/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -7448,7 +7419,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=231012&seqNo=2"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "231012/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -7486,7 +7457,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=231014&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "231014/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -7524,7 +7495,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=231014&seqNo=2"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "231014/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -7562,7 +7533,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=232152&seqNo=3"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "232152/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -7594,7 +7565,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=233278&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "233278/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -7626,7 +7597,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=234654&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "234654/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -7664,7 +7635,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=235723&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "235723/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -7702,7 +7673,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=237474&seqNo=2"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "237474/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -7734,7 +7705,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=238435&seqNo=2"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "238435/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -7766,7 +7737,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=238449&seqNo=3"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "238449/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -7804,7 +7775,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=241074&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "241074/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -7842,7 +7813,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=241192&seqNo=3"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "241192/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -7880,7 +7851,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=241486&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "241486/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -7918,7 +7889,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=241631&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "241631/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -7950,7 +7921,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=242970&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "242970/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -7988,7 +7959,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=242984&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "242984/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8026,7 +7997,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=243858&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "243858/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8058,7 +8029,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=243858&seqNo=2"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "243858/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8090,7 +8061,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=244932&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "244932/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8128,7 +8099,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=245635&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "245635/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8160,7 +8131,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=245863&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "245863/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8192,7 +8163,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=246161&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "246161/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8230,7 +8201,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=247038&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "247038/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8268,7 +8239,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=248235&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "248235/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8306,7 +8277,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=249199&seqNo=4"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "249199/4",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8338,7 +8309,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=250091&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "250091/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8370,7 +8341,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=250867&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "250867/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8402,7 +8373,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=251780&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "251780/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8434,7 +8405,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=252818&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "252818/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8466,7 +8437,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=254070&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "254070/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8498,7 +8469,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=254762&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "254762/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8530,7 +8501,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=256531&seqNo=2"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "256531/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8562,7 +8533,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=257987&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "257987/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8594,7 +8565,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=258549&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "258549/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8626,7 +8597,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=258597&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "258597/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8658,7 +8629,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=259285&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "259285/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8690,7 +8661,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=259389&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "259389/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8722,7 +8693,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=259896&seqNo=2"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "259896/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8754,7 +8725,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=260756&seqNo=1"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "260756/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8786,7 +8757,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=26985&seqNo=2"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "26985/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8818,7 +8789,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=43743&seqNo=5"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "43743/5",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8856,7 +8827,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=43779&seqNo=13"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "43779/13",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8894,7 +8865,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=43779&seqNo=14"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "43779/14",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8932,7 +8903,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=43779&seqNo=15"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "43779/15",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -8970,7 +8941,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=43964&seqNo=9"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "43964/9",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -9008,7 +8979,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=44087&seqNo=3"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "44087/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -9040,7 +9011,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=56394&seqNo=3"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "56394/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -9078,7 +9049,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=62883&seqNo=59"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "62883/59",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -9116,7 +9087,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=62883&seqNo=61"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "62883/61",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -9154,7 +9125,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=63939&seqNo=3"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "63939/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -9192,7 +9163,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=65409&seqNo=32"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "65409/32",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -9230,7 +9201,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=65409&seqNo=33"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "65409/33",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -9268,7 +9239,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=65409&seqNo=34"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "65409/34",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -9306,7 +9277,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=66891&seqNo=11"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "66891/11",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -9338,7 +9309,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=66891&seqNo=12"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "66891/12",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -9370,7 +9341,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=69462&seqNo=2"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "69462/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -9408,7 +9379,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=75892&seqNo=6"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "75892/6",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -9446,7 +9417,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=88705&seqNo=24"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "88705/24",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -9484,7 +9455,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=89220&seqNo=3"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "89220/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -9516,7 +9487,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=90044&seqNo=15"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "90044/15",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -9554,7 +9525,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=91032&seqNo=18"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "91032/18",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -9592,7 +9563,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=91032&seqNo=19"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "91032/19",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -9624,7 +9595,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=91277&seqNo=3"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "91277/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -9662,7 +9633,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=91839&seqNo=3"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "91839/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -9700,7 +9671,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=92522&seqNo=36"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "92522/36",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -9738,7 +9709,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=94925&seqNo=16"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "94925/16",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -9776,7 +9747,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=95696&seqNo=11"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "95696/11",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -9814,7 +9785,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=96516&seqNo=3"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "96516/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -9846,7 +9817,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=99191&seqNo=4"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "99191/4",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -9884,7 +9855,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=99191&seqNo=5"
       ],
-      "checked_at": "2026-12-14T05:17:51.500381+00:00",
+      "checked_at": "2026-12-15T11:39:07.808960+00:00",
       "record_number": "99191/5",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -9996,9 +9967,9 @@
       "source": "sjrwmd-erp",
       "status": "snapshot_checked",
       "sourceURL": "https://services.arcgis.com/s8wtJX9suxFen6TA/arcgis/rest/services/Environmental_Resource_Permit_ERP/FeatureServer/0",
-      "checkedAt": "2026-12-14T05:17:51.500381+00:00",
+      "checkedAt": "2026-12-15T11:39:07.808960+00:00",
       "sourceUpdatedAt": "2026-12-10",
-      "sourceAgeDays": 3.4,
+      "sourceAgeDays": 4.6,
       "sourceSHA256": "f992a0b43ad904dac94a980f673d430943254cba00e3fbbba6838e70b979b8c4",
       "records": 268,
       "withheld": 143,
@@ -10010,13 +9981,13 @@
       "source": "nassau-planning",
       "status": "bounded_listing_checked",
       "sourceURL": "https://aca-prod.accela.com/NASSAU/Cap/CapHome.aspx?module=Planning&TabName=Planning",
-      "checkedAt": "2026-12-14T05:17:51.500381+00:00",
-      "records": 3,
+      "checkedAt": "2026-12-15T11:39:07.808960+00:00",
+      "records": 2,
       "withheld": 0,
-      "windowStart": "2026-11-30",
-      "windowEnd": "2026-12-14",
+      "windowStart": "2026-12-01",
+      "windowEnd": "2026-12-15",
       "responseSHA256": [
-        "2e348f0f63f7e3646899d452c2f9a38cf5b9e819bcbcbb56fa2295a367d40358"
+        "8aa68719187442120e8fa6920c8c082aa53083f7033f0ccccef8668369d0f34f"
       ],
       "coverageComplete": false,
       "scope": "Past 15 inclusive calendar days of public planning search only. Older/unchanged applications, building, development services, stormwater and municipalities remain gaps. Listing date is not a construction date."
@@ -10602,5 +10573,5 @@
     }
   ],
   "notice": "Research inputs only. No new verified pins, construction dates or complete county coverage asserted. Stale snapshots require current source confirmation.",
-  "revision": "81532899efa1bf451547c4658a3f19857890866920af07603cc96fccad3f9c3c"
+  "revision": "45dd6f18d5d3d3978ad1be0293de7e70a164a7b0e7cc17c72d0857752fc5a7b5"
 }
