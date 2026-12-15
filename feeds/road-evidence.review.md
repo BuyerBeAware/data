@@ -1,6 +1,6 @@
 # BBA road evidence review
 
-Generated: 2026-12-14T02:34:08.631024+00:00
+Generated: 2026-12-15T08:48:47.373891+00:00
 
 Source-specific project schedules are subject to change. These are review records; construction activity and map locations are not established by this report. Funding/approval years are not work dates.
 
@@ -17,9 +17,7 @@ Source-specific project schedules are subject to change. These are review record
 | [State Road A1A Pedestrian Safety Improvements at St. Augustine Amphitheater](https://nflroads.com/ProjectDetails.aspx?p=6147) | Early 2027 | Mid 2027 | 444070-2 | Verify exact project geometry and construction phase |
 | [U.S. 17 (State Road 15) from Oak Street to Black Creek Roadway Improvements](https://nflroads.com/ProjectDetails.aspx?p=5591) | Late 2025 | Late 2026 | 208202-5 | Verify exact project geometry and construction phase |
 | [Blanding Boulevard (State Road 21) at Henley Road Proposed Access Changes](https://nflroads.com/ProjectDetails.aspx?p=6114) | NA | NA | Not stated | Resolve official financial ID |
-| [Blanding Boulevard south of Knight Boxx Road median modification](https://nflroads.com/ProjectDetails.aspx?p=5597) | TBD | TBD | Not stated | Resolve official financial ID |
 | [Coastal Highway from SR A1A to 24th Street drainage improvements & shared use path construction](https://nflroads.com/ProjectDetails.aspx?p=5690) | Winter 2028 | NA | 429931-1, 429931-2 | Multiple financial IDs; schedule is not automatically assigned to each phase |
-| [County Road 220 PD&E Study](https://nflroads.com/ProjectDetails.aspx?p=5185) | TBD | TBD | 430719-2 | Verify exact project geometry and construction phase |
 | [CR 210 at CR 2209 (St. Johns Parkway) Intersection Access Management Improvements](https://nflroads.com/ProjectDetails.aspx?p=6090) | TBD | TBD | 441371-1 | Verify exact project geometry and construction phase |
 | [SR 16 from IGP to I-95 PDE Study](https://nflroads.com/ProjectDetails.aspx?p=5615) | TBD | TBD | 210447-5-32-01 | Verify exact project geometry and construction phase |
 | [SR A1A Trail](https://nflroads.com/ProjectDetails.aspx?p=5601) | TBD | TBD | 447736-1 | Verify exact project geometry and construction phase |
@@ -36,6 +34,5 @@ Source-specific project schedules are subject to change. These are review record
 | [State Road A1A Trail from Marineland to the Matanzas Inlet Bridge](https://nflroads.com/ProjectDetails.aspx?p=5548) | TBD | TBD | 447064-1 | Verify exact project geometry and construction phase |
 | [State Road A1A Trail from Pope Road to Red Cox Drive](https://nflroads.com/ProjectDetails.aspx?p=5672) | Mid 2028 | TBD | 447060-1 | Verify exact project geometry and construction phase |
 | [U.S. 1 at Camacha Park Drive proposed traffic signal](https://nflroads.com/ProjectDetails.aspx?p=6144) | TBD | TBD | Not stated | Resolve official financial ID |
-| [U.S. 17 proposed median modification (5012 U.S. 17)](https://nflroads.com/ProjectDetails.aspx?p=5489) | TBD | TBD | Not stated | Resolve official financial ID |
 | [U.S. 1 (S.R. 5) from Hibiscus Avenue to Ridgewood Avenue](https://www.cflroads.com/project/454194-1) | Not stated | Not stated | 454194-1 | Verify exact project geometry and construction phase |
 | [U.S. 1 (S.R. 5) over Pellicer Creek Bridge Replacement](https://www.cflroads.com/project/447118-1) | Not stated | Fall 2027 | 447118-1 | Verify exact project geometry and construction phase |
