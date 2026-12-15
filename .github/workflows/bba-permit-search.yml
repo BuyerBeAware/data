@@ -47,6 +47,13 @@ jobs:
           if [[ -n "$SEARCH_FIELD" || -n "$SEARCH_QUERY" ]]; then args+=(--field "$SEARCH_FIELD" --query "$SEARCH_QUERY"); fi
           if [[ -n "$START_DATE" || -n "$END_DATE" ]]; then args+=(--start "$START_DATE" --end "$END_DATE"); fi
           python scripts/bba_permit_search.py "${args[@]}"
+      - name: Cross-check permit coverage and undated commercial applications
+        if: ${{ !cancelled() }}
+        shell: bash
+        run: |
+          if [[ -f research-output/permit-search/permit-search.review.json ]]; then
+            python scripts/bba_permit_crosscheck.py
+          fi
       - name: Preserve working app feeds
         if: always()
         run: git diff --exit-code -- projects.json feeds
