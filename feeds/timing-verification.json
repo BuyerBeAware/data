@@ -6,8 +6,8 @@
       "countyID": "FL-12019",
       "title": "2. County Road 209 from CR 315B to Highway 17",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
-      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -52,8 +52,8 @@
       "countyID": "FL-12019",
       "title": "6B. First Coast Connector from SR 23 to CR 315 - DB",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
-      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -149,8 +149,8 @@
       "countyID": "FL-12019",
       "title": "6A. First Coast Connector from US 17 to CR 315 - Group 2",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
-      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -194,8 +194,8 @@
       "countyID": "FL-12019",
       "title": "1. County Road 218 from Pine Tree Ln to Cosmos Ave",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
-      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2647,8 +2647,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 26-0015",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
-      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2692,8 +2692,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 26-0017",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
-      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2737,8 +2737,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 26-0017",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
-      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2782,8 +2782,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 26-0024",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
-      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2827,8 +2827,8 @@
       "countyID": "FL-12019",
       "title": "Laurelton (Governors Park)",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-08T02:59:38.541863+00:00",
-      "nextCheckAt": "2026-12-09T02:59:38.541863+00:00",
+      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -4395,9 +4395,249 @@
         "SJC-BP-12603426",
         "12603426"
       ]
+    },
+    "FL-12035:flagler-development:a4494f9d-f643-4bc6-90dd-5960b7c496ce:124": {
+      "fingerprint": "c6c2f88adbc0f6f7edf609a86970f1513a8a7702eeac19e9d9fa5a467b3b24ca",
+      "countyID": "FL-12035",
+      "title": "Somerset At Palm Coast Phase 2",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:a4494f9d-f643-4bc6-90dd-5960b7c496ce:124",
+        "a4494f9d-f643-4bc6-90dd-5960b7c496ce"
+      ]
+    },
+    "SJC-BP-12603456": {
+      "fingerprint": "d8a7875dbf233be733a8ebd87ab4ac74cd51016040f35157799cb9d3638c0f9d",
+      "countyID": "FL-12109",
+      "title": "Regus Office Suites (Interior Build Out)",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12603456",
+        "12603456"
+      ]
+    },
+    "FL-12035:flagler-development:a5783e05-6442-4bba-bd97-acb508e8b002:130": {
+      "fingerprint": "7d32921f4ac8ba05587d6d5486607c865b476c18e990c3d92a170313b4f9236a",
+      "countyID": "FL-12035",
+      "title": "Viva at Palm Coast",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:a5783e05-6442-4bba-bd97-acb508e8b002:130",
+        "a5783e05-6442-4bba-bd97-acb508e8b002"
+      ]
+    },
+    "SJC-BP-12603465": {
+      "fingerprint": "6373f57619064d2e267eddbb3364eb370e09e9dd3ce7459a5fb6c5f45f1a6f1b",
+      "countyID": "FL-12109",
+      "title": "Medloft Spa & Wellness",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12603465",
+        "12603465"
+      ]
+    },
+    "FL-12035:flagler-development:a8007c20-7680-41d4-be84-c2bf611b341e:34": {
+      "fingerprint": "2201c47c2a1791f9116908c7e3a5d802600b0852ee8f14141a35a624150d5b10",
+      "countyID": "FL-12035",
+      "title": "Grand Landings Phase 2B",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:a8007c20-7680-41d4-be84-c2bf611b341e:34",
+        "a8007c20-7680-41d4-be84-c2bf611b341e"
+      ]
+    },
+    "SJC-BP-12603659": {
+      "fingerprint": "3394c1801f3debb64bbbf2e824ea773c171e438d314f33275ffc14afcc449eb8",
+      "countyID": "FL-12109",
+      "title": "JN2605/Windjammer Concrete Repair",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12603659",
+        "12603659"
+      ]
+    },
+    "FL-12035:flagler-development:aaa6256a-36d8-4000-86b8-09d32520de05:213": {
+      "fingerprint": "a6224b0b70b3e36e6abd0a263775b48c2a71bf8d9abec7d22e3eeafa32023a98",
+      "countyID": "FL-12035",
+      "title": "Westlake Unit 10-A",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:aaa6256a-36d8-4000-86b8-09d32520de05:213",
+        "aaa6256a-36d8-4000-86b8-09d32520de05"
+      ]
+    },
+    "SJC-BP-12603676": {
+      "fingerprint": "e43f2e7027b5c906527dc6bed6d708e0fe0978c76e2c89d296746c3212d3fe01",
+      "countyID": "FL-12109",
+      "title": "Pure Health Interior Buildout",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12603676",
+        "12603676"
+      ]
+    },
+    "FL-12035:flagler-development:ab2edc65-a994-4849-b468-ef1438059bec:97": {
+      "fingerprint": "be14027d294c0f6664d76ecfa422627c4c2fb5308e161301e00ab87a2a9472c2",
+      "countyID": "FL-12035",
+      "title": "Reserve at Haw Creek",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:ab2edc65-a994-4849-b468-ef1438059bec:97",
+        "ab2edc65-a994-4849-b468-ef1438059bec"
+      ]
+    },
+    "SJC-BP-12603819": {
+      "fingerprint": "3b3838652b497c47170facd0c9234084ff1a8af279c5bcb158d27d27d5776b0a",
+      "countyID": "FL-12109",
+      "title": "Dunkin' Menu Board/Clearance Bar/Canopy Update",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12603819",
+        "12603819"
+      ]
+    },
+    "FL-12035:flagler-development:ab98f068-8b5a-4ccb-8c71-ec62da3ab668:133": {
+      "fingerprint": "9fe04130b35924c98d3178be9c1530d3007c19088bf83ee9572c5ceff9ceec6f",
+      "countyID": "FL-12035",
+      "title": "The Residences North and South Condominiums",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:ab98f068-8b5a-4ccb-8c71-ec62da3ab668:133",
+        "ab98f068-8b5a-4ccb-8c71-ec62da3ab668"
+      ]
+    },
+    "SJC-BP-12603825": {
+      "fingerprint": "2fabb0589099ccabb9082ab3654129d51123c68a6160a9d60430d92897aae6d8",
+      "countyID": "FL-12109",
+      "title": "Amazing Explorers/Silverleaf Addition",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12603825",
+        "12603825"
+      ]
+    },
+    "FL-12035:flagler-development:ac889a95-9c76-442e-b91f-e962b867db4f:76": {
+      "fingerprint": "6adfb33b3808a81137ee77d706b3d56398a03ec6044fb076ae015256f941c880",
+      "countyID": "FL-12035",
+      "title": "Old Kings Village",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:ac889a95-9c76-442e-b91f-e962b867db4f:76",
+        "ac889a95-9c76-442e-b91f-e962b867db4f"
+      ]
+    },
+    "SJC-BP-12604007": {
+      "fingerprint": "a87711e4c25f157958c777286657c4c71aaf6a39dc5d93f773588766ae9d8ff1",
+      "countyID": "FL-12109",
+      "title": "Veranda E Ste W4",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12604007",
+        "12604007"
+      ]
+    },
+    "FL-12035:flagler-development:ac8ea952-7a63-46ef-b016-e3e7e77cb35f:86": {
+      "fingerprint": "278c8c355fac02652e500abe097b6c5542d92ac32c92105d4a475561ff83592b",
+      "countyID": "FL-12035",
+      "title": "Pointe Grand Apts",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:ac8ea952-7a63-46ef-b016-e3e7e77cb35f:86",
+        "ac8ea952-7a63-46ef-b016-e3e7e77cb35f"
+      ]
+    },
+    "SJC-BP-12604278": {
+      "fingerprint": "7ca3bd4e0680f86d5a800e3b7ec797b66df46ab6990f674826dbbcb4d3ca24d2",
+      "countyID": "FL-12109",
+      "title": "Center for Living - Pool Canopy",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12604278",
+        "12604278"
+      ]
     }
   },
-  "generatedAt": "2026-12-14T04:25:39.130854+00:00",
+  "generatedAt": "2026-12-15T10:51:13.763606+00:00",
   "lastRun": {
     "aiRequested": false,
     "aiStatus": "not_requested",
