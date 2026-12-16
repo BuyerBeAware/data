@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-15T07:53:17.592337+00:00",
-  "revision": "0a6744da45254ffb854e8e0b2d70d7c1665e85814235e8954d8ad7a8cc034f26",
-  "count": 953,
+  "generatedAt": "2026-12-16T04:50:43.486654+00:00",
+  "revision": "d973c238aee59cd4e98dcd25cde191263cb6357f7c91c6cdbb90b1e75ed5941a",
+  "count": 968,
   "changes": {
-    "added": 106,
-    "updated": 672,
-    "retained": 924,
+    "added": 94,
+    "updated": 683,
+    "retained": 953,
     "withheld": [
       {
         "id": "COMM2026000102",
@@ -25,6 +25,12 @@
       }
     ],
     "retirements": [
+      {
+        "projectId": "REZ2026000017",
+        "disposition": "denied",
+        "sourceURL": "https://sjcfl.maps.arcgis.com/apps/instant/basic/index.html?appid=3fb1ca4c55be457bb294678067b8c9e6&find=REZ+2026-017",
+        "checkedAt": "2026-12-16T04:51:03.579611+00:00"
+      },
       {
         "projectId": "ENCERT2026000015",
         "disposition": "withdrawn",
@@ -486,12 +492,18 @@
         "disposition": "canceled",
         "sourceURL": "https://flaglercountyfl-fcmaps.opendata.arcgis.com/",
         "checkedAt": "2026-12-07T12:14:22.867639+00:00"
+      },
+      {
+        "projectId": "SJC-BP-12502208",
+        "disposition": "void",
+        "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12502208&PopUp=1",
+        "checkedAt": "2026-12-16T04:50:50.833065+00:00"
       }
     ]
   },
   "stJohns": {
-    "fetched": 298,
-    "accepted": 296,
+    "fetched": 300,
+    "accepted": 298,
     "locationReviews": [
       {
         "project_id": "REZ2026000014",
@@ -1010,7 +1022,7 @@
       },
       {
         "project_id": "REZ2026000017",
-        "name": "Arapaho Commercial Rezoning",
+        "name": "Arapaho Commercial Rezoning (DENIED)",
         "original_coordinate": {
           "latitude": 29.876829240895013,
           "longitude": -81.32130799907506
@@ -1139,19 +1151,6 @@
         "replacement_coordinate": null
       },
       {
-        "project_id": "MODCP2026000156",
-        "name": "Beachwalk Senior Living",
-        "original_coordinate": {
-          "latitude": 30.086279090311105,
-          "longitude": -81.47598042685301
-        },
-        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27MODCP2026000156%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
-        "checks": [],
-        "status": "not_checked_no_supported_statement",
-        "publication_allowed": false,
-        "replacement_coordinate": null
-      },
-      {
         "project_id": "COMM2026000127",
         "name": "Beth El Synagogue Improvements",
         "original_coordinate": {
@@ -1185,6 +1184,19 @@
           "longitude": -81.52678584969223
         },
         "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27NZVAR2026000028%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
+        "checks": [],
+        "status": "not_checked_no_supported_statement",
+        "publication_allowed": false,
+        "replacement_coordinate": null
+      },
+      {
+        "project_id": "MODCP2026000160",
+        "name": "Breakwater Villas",
+        "original_coordinate": {
+          "latitude": 29.916096543845924,
+          "longitude": -81.29464668595863
+        },
+        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27MODCP2026000160%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
         "checks": [],
         "status": "not_checked_no_supported_statement",
         "publication_allowed": false,
@@ -1601,6 +1613,19 @@
           "longitude": -81.30087606587279
         },
         "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27ZVAR2026000024%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
+        "checks": [],
+        "status": "not_checked_no_supported_statement",
+        "publication_allowed": false,
+        "replacement_coordinate": null
+      },
+      {
+        "project_id": "TUP2026000006",
+        "name": "Deep Creek Family Market",
+        "original_coordinate": {
+          "latitude": 29.715143861789485,
+          "longitude": -81.50616001513586
+        },
+        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27TUP2026000006%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
         "checks": [],
         "status": "not_checked_no_supported_statement",
         "publication_allowed": false,
@@ -2060,6 +2085,19 @@
           "longitude": -81.32711527321361
         },
         "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27VACROA2026000004%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
+        "checks": [],
+        "status": "not_checked_no_supported_statement",
+        "publication_allowed": false,
+        "replacement_coordinate": null
+      },
+      {
+        "project_id": "MODCP2026000158",
+        "name": "Heritage Park - CMAC Improvements",
+        "original_coordinate": {
+          "latitude": 29.928049613251098,
+          "longitude": -81.35448604609702
+        },
+        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27MODCP2026000158%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
         "checks": [],
         "status": "not_checked_no_supported_statement",
         "publication_allowed": false,
@@ -2924,19 +2962,6 @@
         "replacement_coordinate": null
       },
       {
-        "project_id": "MODCP2026000149",
-        "name": "Rivertown Pines (Parcel 42)",
-        "original_coordinate": {
-          "latitude": 30.053373849492306,
-          "longitude": -81.65875938186802
-        },
-        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27MODCP2026000149%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
-        "checks": [],
-        "status": "not_checked_no_supported_statement",
-        "publication_allowed": false,
-        "replacement_coordinate": null
-      },
-      {
         "project_id": "PLAT2026000023",
         "name": "Rivertown Pines (Parcel 42)",
         "original_coordinate": {
@@ -2983,6 +3008,19 @@
           "longitude": -81.60958790110581
         },
         "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27VACROA2018000005%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
+        "checks": [],
+        "status": "not_checked_no_supported_statement",
+        "publication_allowed": false,
+        "replacement_coordinate": null
+      },
+      {
+        "project_id": "MDP2026000047",
+        "name": "Roberts Village Retail",
+        "original_coordinate": {
+          "latitude": 30.05986305552337,
+          "longitude": -81.60728026478652
+        },
+        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27MDP2026000047%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
         "checks": [],
         "status": "not_checked_no_supported_statement",
         "publication_allowed": false,
@@ -3113,32 +3151,6 @@
           "longitude": -81.26593781586567
         },
         "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27VACROA2026000005%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
-        "checks": [],
-        "status": "not_checked_no_supported_statement",
-        "publication_allowed": false,
-        "replacement_coordinate": null
-      },
-      {
-        "project_id": "COMM2026000077",
-        "name": "SGCC Golf Course Improvements",
-        "original_coordinate": {
-          "latitude": 30.189193958206925,
-          "longitude": -81.37367233759709
-        },
-        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27COMM2026000077%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
-        "checks": [],
-        "status": "not_checked_no_supported_statement",
-        "publication_allowed": false,
-        "replacement_coordinate": null
-      },
-      {
-        "project_id": "MODCP2026000157",
-        "name": "Shafer Boat & RV Storage",
-        "original_coordinate": {
-          "latitude": 29.91307140595034,
-          "longitude": -81.38880161628853
-        },
-        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27MODCP2026000157%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
         "checks": [],
         "status": "not_checked_no_supported_statement",
         "publication_allowed": false,
@@ -3938,6 +3950,19 @@
         "replacement_coordinate": null
       },
       {
+        "project_id": "MDP2026000048",
+        "name": "Tidal Wave Auto Spa",
+        "original_coordinate": {
+          "latitude": 29.968453231990505,
+          "longitude": -81.4823713804491
+        },
+        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27MDP2026000048%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
+        "checks": [],
+        "status": "not_checked_no_supported_statement",
+        "publication_allowed": false,
+        "replacement_coordinate": null
+      },
+      {
         "project_id": "COMM2026000107",
         "name": "Tidal Wave Auto Spa",
         "original_coordinate": {
@@ -4250,6 +4275,19 @@
         "replacement_coordinate": null
       },
       {
+        "project_id": "RWCONST2026000007",
+        "name": "Water Plant Road Driveway Improvements",
+        "original_coordinate": {
+          "latitude": 29.866661980958533,
+          "longitude": -81.41561951564043
+        },
+        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27RWCONST2026000007%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
+        "checks": [],
+        "status": "not_checked_no_supported_statement",
+        "publication_allowed": false,
+        "replacement_coordinate": null
+      },
+      {
         "project_id": "MODCP2026000154",
         "name": "Westminster Woods",
         "original_coordinate": {
@@ -4408,7 +4446,7 @@
     ],
     "skipped": [
       {
-        "object_id": 233328,
+        "object_id": 233925,
         "reason": "identical duplicate application row merged"
       }
     ]
