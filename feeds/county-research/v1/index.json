@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "audience": "bba-county-research-index-v1",
-  "checkedAt": "2026-12-16T07:09:55.715098+00:00",
-  "sourceRunID": 49740833384,
+  "checkedAt": "2026-12-16T22:22:17.203524+00:00",
+  "sourceRunID": 49918966980,
   "countyDatasets": [
     {
       "countyID": "FL-12003",
@@ -13,7 +13,7 @@
       "datasetGeneratedAt": null,
       "revision": null,
       "sourceRunID": null,
-      "latestAttemptRunID": 49740833384,
+      "latestAttemptRunID": 49918966980,
       "latestAttemptIssues": [
         {
           "source": "https://www.bakercountyfl.org/communitydevelopment.php",
@@ -30,10 +30,10 @@
       "deliveryStatus": "updated_partial_research",
       "failure": null,
       "records": 404,
-      "datasetGeneratedAt": "2026-12-16T07:08:06.669897+00:00",
-      "revision": "ad3eb9e4f53d2f626179cda617cf0a13817a3e05eef6168f7aa2552264aed2e2",
-      "sourceRunID": 49740833384,
-      "latestAttemptRunID": 49740833384,
+      "datasetGeneratedAt": "2026-12-16T22:18:28.479464+00:00",
+      "revision": "13bf443343ae6c3d3653fcef6b9b184838bde3b7f7dd4ec1c896cbd94bdd1e4d",
+      "sourceRunID": 49918966980,
+      "latestAttemptRunID": 49918966980,
       "latestAttemptIssues": [
         {
           "source": "https://www.claycountygov.com/government/planning-and-zoning/planning",
@@ -73,11 +73,11 @@
       "name": "Duval",
       "deliveryStatus": "updated_partial_research",
       "failure": null,
-      "records": 1763,
-      "datasetGeneratedAt": "2026-12-16T07:08:11.934490+00:00",
-      "revision": "514163ad965d91766b5d62f0e7b5f2e4eee05ef1a9c9c7ab21170929aea8f33f",
-      "sourceRunID": 49740833384,
-      "latestAttemptRunID": 49740833384,
+      "records": 1765,
+      "datasetGeneratedAt": "2026-12-16T22:18:36.155849+00:00",
+      "revision": "56bc037d1de0652eef89094fba5918fe070a7d40f5446ce27a9728395377cb4a",
+      "sourceRunID": 49918966980,
+      "latestAttemptRunID": 49918966980,
       "latestAttemptIssues": [],
       "coverageComplete": false,
       "mapPublicationAllowed": false,
@@ -89,10 +89,10 @@
       "deliveryStatus": "updated_partial_research",
       "failure": null,
       "records": 710,
-      "datasetGeneratedAt": "2026-12-16T07:08:40.022506+00:00",
-      "revision": "233e8647ae23779ccca2a2988917fe61b1627f0b2619c99fbe6f52d0cd03a2d7",
-      "sourceRunID": 49740833384,
-      "latestAttemptRunID": 49740833384,
+      "datasetGeneratedAt": "2026-12-16T22:18:56.046454+00:00",
+      "revision": "1d8d0188318b34d43898830c263161f615b5473e57459241991bcd9592224215",
+      "sourceRunID": 49918966980,
+      "latestAttemptRunID": 49918966980,
       "latestAttemptIssues": [
         {
           "source": "https://www.flaglercounty.gov/County-Services/Geographic-Information-Systems",
@@ -114,11 +114,11 @@
       "name": "Nassau",
       "deliveryStatus": "updated_partial_research",
       "failure": null,
-      "records": 270,
-      "datasetGeneratedAt": "2026-12-16T07:08:31.501580+00:00",
-      "revision": "c4195e75826aff8b3bab9252c0f9040cd2c58fed09e1a08d8c7302116b735186",
-      "sourceRunID": 49740833384,
-      "latestAttemptRunID": 49740833384,
+      "records": 271,
+      "datasetGeneratedAt": "2026-12-16T22:18:54.293733+00:00",
+      "revision": "55116870d748d049bfe0b345cd5b0236fa1b0b443d4786b2572ffb5ad8299b24",
+      "sourceRunID": 49918966980,
+      "latestAttemptRunID": 49918966980,
       "latestAttemptIssues": [],
       "coverageComplete": false,
       "mapPublicationAllowed": false,
@@ -127,14 +127,35 @@
     {
       "countyID": "FL-12107",
       "name": "Putnam",
-      "deliveryStatus": "updated_partial_research",
-      "failure": null,
+      "deliveryStatus": "retained_previous_dataset",
+      "failure": "county_job_not_successful",
       "records": 129,
       "datasetGeneratedAt": "2026-12-16T07:08:51.061069+00:00",
       "revision": "a92abf771ad22121fcfd018e696d33255df4c69a7b2e25b1e2ad48195a0a25a4",
       "sourceRunID": 49740833384,
-      "latestAttemptRunID": 49740833384,
-      "latestAttemptIssues": [],
+      "latestAttemptRunID": 49918966980,
+      "latestAttemptIssues": [
+        {
+          "source": "news",
+          "status": "failed"
+        },
+        {
+          "source": "news",
+          "status": "failed"
+        },
+        {
+          "source": "news",
+          "status": "failed"
+        },
+        {
+          "source": "news",
+          "status": "failed"
+        },
+        {
+          "source": "news",
+          "status": "failed"
+        }
+      ],
       "coverageComplete": false,
       "mapPublicationAllowed": false,
       "sourceWarnings": []
@@ -144,11 +165,11 @@
       "name": "St. Johns",
       "deliveryStatus": "updated_partial_research",
       "failure": null,
-      "records": 2133,
-      "datasetGeneratedAt": "2026-12-16T07:09:16.385839+00:00",
-      "revision": "411f3de6615e0b09e6b8dfd410f2736cfa8bbb66118721d37e77f7f7e6d7b218",
-      "sourceRunID": 49740833384,
-      "latestAttemptRunID": 49740833384,
+      "records": 2191,
+      "datasetGeneratedAt": "2026-12-16T22:19:58.597623+00:00",
+      "revision": "f83322202344db92b028b6c6370b328a2de36d79b50f08bff7f8e085f249fd5b",
+      "sourceRunID": 49918966980,
+      "latestAttemptRunID": 49918966980,
       "latestAttemptIssues": [],
       "coverageComplete": false,
       "mapPublicationAllowed": false,
