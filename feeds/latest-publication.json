@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T04:50:43.486654+00:00",
-  "revision": "d973c238aee59cd4e98dcd25cde191263cb6357f7c91c6cdbb90b1e75ed5941a",
+  "generatedAt": "2026-12-16T20:00:46.722839+00:00",
+  "revision": "39009962224e3ce92223a32522ff212668d9dc04daa15b788083358ead72aa5e",
   "count": 968,
   "changes": {
-    "added": 94,
-    "updated": 683,
-    "retained": 953,
+    "added": 79,
+    "updated": 698,
+    "retained": 968,
     "withheld": [
       {
         "id": "COMM2026000102",
@@ -26,16 +26,16 @@
     ],
     "retirements": [
       {
-        "projectId": "REZ2026000017",
-        "disposition": "denied",
-        "sourceURL": "https://sjcfl.maps.arcgis.com/apps/instant/basic/index.html?appid=3fb1ca4c55be457bb294678067b8c9e6&find=REZ+2026-017",
-        "checkedAt": "2026-12-16T04:51:03.579611+00:00"
-      },
-      {
         "projectId": "ENCERT2026000015",
         "disposition": "withdrawn",
         "sourceURL": "https://sjcfl.maps.arcgis.com/apps/instant/basic/index.html?appid=3fb1ca4c55be457bb294678067b8c9e6&find=ENCERT+2026-015",
         "checkedAt": "2026-12-07T12:14:22.772729+00:00"
+      },
+      {
+        "projectId": "REZ2026000017",
+        "disposition": "denied",
+        "sourceURL": "https://sjcfl.maps.arcgis.com/apps/instant/basic/index.html?appid=3fb1ca4c55be457bb294678067b8c9e6&find=REZ+2026-017",
+        "checkedAt": "2026-12-16T20:01:04.716468+00:00"
       },
       {
         "projectId": "NZVAR2022000008",
@@ -497,7 +497,7 @@
         "projectId": "SJC-BP-12502208",
         "disposition": "void",
         "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12502208&PopUp=1",
-        "checkedAt": "2026-12-16T04:50:50.833065+00:00"
+        "checkedAt": "2026-12-16T20:00:54.254081+00:00"
       }
     ]
   },
@@ -4446,7 +4446,7 @@
     ],
     "skipped": [
       {
-        "object_id": 233925,
+        "object_id": 234225,
         "reason": "identical duplicate application row merged"
       }
     ]
