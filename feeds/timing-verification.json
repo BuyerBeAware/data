@@ -1147,8 +1147,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 23-0027",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
-      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
+      "checkedAt": "2026-12-17T18:28:11.768525+00:00",
+      "nextCheckAt": "2026-12-18T18:28:11.768525+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1192,8 +1192,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 23-0028",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
-      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
+      "checkedAt": "2026-12-17T18:28:11.768525+00:00",
+      "nextCheckAt": "2026-12-18T18:28:11.768525+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1237,8 +1237,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0001",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
-      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
+      "checkedAt": "2026-12-17T18:28:11.768525+00:00",
+      "nextCheckAt": "2026-12-18T18:28:11.768525+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1282,8 +1282,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0001",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
-      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
+      "checkedAt": "2026-12-17T18:28:11.768525+00:00",
+      "nextCheckAt": "2026-12-18T18:28:11.768525+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1327,8 +1327,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0001",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
-      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
+      "checkedAt": "2026-12-17T18:28:11.768525+00:00",
+      "nextCheckAt": "2026-12-18T18:28:11.768525+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1372,8 +1372,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0001",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
-      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
+      "checkedAt": "2026-12-17T18:28:11.768525+00:00",
+      "nextCheckAt": "2026-12-18T18:28:11.768525+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1417,8 +1417,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0001",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
-      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
+      "checkedAt": "2026-12-17T18:28:11.768525+00:00",
+      "nextCheckAt": "2026-12-18T18:28:11.768525+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1462,8 +1462,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0004",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
-      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
+      "checkedAt": "2026-12-17T18:28:11.768525+00:00",
+      "nextCheckAt": "2026-12-18T18:28:11.768525+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1507,8 +1507,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0008",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-11T06:38:36.802194+00:00",
-      "nextCheckAt": "2026-12-12T06:38:36.802194+00:00",
+      "checkedAt": "2026-12-17T18:28:11.768525+00:00",
+      "nextCheckAt": "2026-12-18T18:28:11.768525+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -5115,26 +5115,301 @@
         "SJC-BP-12607500",
         "12607500"
       ]
+    },
+    "FL-12035:flagler-development:bdf388e2-dd02-4ada-a35b-339f33f15f65:150": {
+      "fingerprint": "5c5f73255d91d7cf44609d633be7a212dd347cf3c5f43562adc3e5f19afa7337",
+      "countyID": "FL-12035",
+      "title": "Wilton Palm Coast",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-17T18:28:11.768525+00:00",
+      "nextCheckAt": "2026-12-18T18:28:11.768525+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:bdf388e2-dd02-4ada-a35b-339f33f15f65:150",
+        "bdf388e2-dd02-4ada-a35b-339f33f15f65"
+      ]
+    },
+    "SJC-BP-12607508": {
+      "fingerprint": "fe412a5b0d43c193b6b54dd5c7deda58bc76f67b05e43b31e6507f98f696742d",
+      "countyID": "FL-12109",
+      "title": "Dunkin @ Silverleaf",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-17T18:28:11.768525+00:00",
+      "nextCheckAt": "2026-12-18T18:28:11.768525+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12607508",
+        "12607508"
+      ]
+    },
+    "FL-12035:flagler-development:bdfcf019-a423-4dd9-8fb9-059a27f91ccd:198": {
+      "fingerprint": "f8d57f61fdaf238ff945c05c95085299722aacb5c484ea4ce9b120d459368a97",
+      "countyID": "FL-12035",
+      "title": "Chipotle",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-17T18:28:11.768525+00:00",
+      "nextCheckAt": "2026-12-18T18:28:11.768525+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:bdfcf019-a423-4dd9-8fb9-059a27f91ccd:198",
+        "bdfcf019-a423-4dd9-8fb9-059a27f91ccd"
+      ]
+    },
+    "SJC-BP-12607586": {
+      "fingerprint": "2d83913f9f1cf863daddd7b6b1a8b6a8c34b0f63a8e24f30a8677defb2fbc944",
+      "countyID": "FL-12109",
+      "title": "Capital Waste Change of Use",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-17T18:28:11.768525+00:00",
+      "nextCheckAt": "2026-12-18T18:28:11.768525+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12607586",
+        "12607586"
+      ]
+    },
+    "FL-12035:flagler-development:bfcc7b1d-c26b-46f6-9120-2ae2f885b178:16": {
+      "fingerprint": "311458e5162a9df7c7433884cccf5726546eace608d45d9e915e6bf632f21bdd",
+      "countyID": "FL-12035",
+      "title": "Colbert Landings Phase 1",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-17T18:28:11.768525+00:00",
+      "nextCheckAt": "2026-12-18T18:28:11.768525+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:bfcc7b1d-c26b-46f6-9120-2ae2f885b178:16",
+        "bfcc7b1d-c26b-46f6-9120-2ae2f885b178"
+      ]
+    },
+    "SJC-BP-12607589": {
+      "fingerprint": "e11929e739816d7cf12739f06e6f89bdac5e09de9650ad6e813ad5074b9db99c",
+      "countyID": "FL-12109",
+      "title": "Geneva Church Storage Shed",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-17T18:28:11.768525+00:00",
+      "nextCheckAt": "2026-12-18T18:28:11.768525+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12607589",
+        "12607589"
+      ]
+    },
+    "FL-12035:flagler-development:c14890fd-27ef-44d3-a258-24603f83c03d:91": {
+      "fingerprint": "a6c4197fd9cad239ae0b40a121a74c57947e8acaa79d92de9824c50f9d9978b0",
+      "countyID": "FL-12035",
+      "title": "Radiance Phase 3",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-17T18:28:11.768525+00:00",
+      "nextCheckAt": "2026-12-18T18:28:11.768525+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:c14890fd-27ef-44d3-a258-24603f83c03d:91",
+        "c14890fd-27ef-44d3-a258-24603f83c03d"
+      ]
+    },
+    "SJC-BP-12608024": {
+      "fingerprint": "166c7592a40400b71a2a250e623ff827ac60053ddd4b6dffec71bb6e9ab26fe1",
+      "countyID": "FL-12109",
+      "title": "The Now - Interior Build-out (102)",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-17T18:28:11.768525+00:00",
+      "nextCheckAt": "2026-12-18T18:28:11.768525+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12608024",
+        "12608024"
+      ]
+    },
+    "FL-12035:flagler-development:c34f0717-1215-43c8-b26e-c6f2a0fe7c8d:204": {
+      "fingerprint": "ba42bffc72b85f1a4265a83ffb5404ca196d9dcc0b50aedfbb6f7a1602d378c3",
+      "countyID": "FL-12035",
+      "title": "Project Butterfly Class I Landfill",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-17T18:28:11.768525+00:00",
+      "nextCheckAt": "2026-12-18T18:28:11.768525+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:c34f0717-1215-43c8-b26e-c6f2a0fe7c8d:204",
+        "c34f0717-1215-43c8-b26e-c6f2a0fe7c8d"
+      ]
+    },
+    "SJC-BP-12608138": {
+      "fingerprint": "ce68143f754aa596d5fe475396cfbd24e93af6aa8c67970ff0b9725a568821c9",
+      "countyID": "FL-12109",
+      "title": "Church of Eleven 22 Longleaf Reno",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-17T18:28:11.768525+00:00",
+      "nextCheckAt": "2026-12-18T18:28:11.768525+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12608138",
+        "12608138"
+      ]
+    },
+    "FL-12035:flagler-development:c509e83b-f13a-40d9-811a-e8947f9641aa:24": {
+      "fingerprint": "b0b6e82f2a5445361a8d67b50ec239890ca4a9476e22f1c213a6fd1985fb32c8",
+      "countyID": "FL-12035",
+      "title": "Enclave at Seminole Palms",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-17T18:28:11.768525+00:00",
+      "nextCheckAt": "2026-12-18T18:28:11.768525+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:c509e83b-f13a-40d9-811a-e8947f9641aa:24",
+        "c509e83b-f13a-40d9-811a-e8947f9641aa"
+      ]
+    },
+    "SJC-BP-12608583": {
+      "fingerprint": "244e566abe5a5c49c32c7794815d09f753f72a732a8575fdc46f624c17a22acb",
+      "countyID": "FL-12109",
+      "title": "PV Concert Hall Kitchen Addition",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-17T18:28:11.768525+00:00",
+      "nextCheckAt": "2026-12-18T18:28:11.768525+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12608583",
+        "12608583"
+      ]
+    },
+    "FL-12035:flagler-development:c55a6fb6-0ee8-4031-b2d2-9772f6d2aadb:12": {
+      "fingerprint": "0496231da7dd9db530d40b481c2742c5763d72fae9588fe1e6fcfe2e93756ee7",
+      "countyID": "FL-12035",
+      "title": "Palmetto Vista",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-17T18:28:11.768525+00:00",
+      "nextCheckAt": "2026-12-18T18:28:11.768525+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:c55a6fb6-0ee8-4031-b2d2-9772f6d2aadb:12",
+        "c55a6fb6-0ee8-4031-b2d2-9772f6d2aadb"
+      ]
+    },
+    "SJC-BP-12608622": {
+      "fingerprint": "90f5188562c3215b8701537dd0fe8ebd5ff042ed43446fb10bd6e4773bdb71be",
+      "countyID": "FL-12109",
+      "title": "Julington Square Suite 13 Interior Reno.",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-17T18:28:11.768525+00:00",
+      "nextCheckAt": "2026-12-18T18:28:11.768525+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12608622",
+        "12608622"
+      ]
+    },
+    "FL-12035:flagler-development:c5936479-1ac6-4234-b3f7-ede681fc8c4d:52": {
+      "fingerprint": "34e3bc8e9f83f880ccbc768e9054dd8623045d80735ff77e8581cea8a06a7b10",
+      "countyID": "FL-12035",
+      "title": "Hampton Manor Asst Living",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-17T18:28:11.768525+00:00",
+      "nextCheckAt": "2026-12-18T18:28:11.768525+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:c5936479-1ac6-4234-b3f7-ede681fc8c4d:52",
+        "c5936479-1ac6-4234-b3f7-ede681fc8c4d"
+      ]
+    },
+    "SJC-BP-12611196": {
+      "fingerprint": "6b15448b26211072bfa62710297cd1236fc6984f42960534d9d8025d6b49e533",
+      "countyID": "FL-12109",
+      "title": "Ruble Unit 406",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-17T18:28:11.768525+00:00",
+      "nextCheckAt": "2026-12-18T18:28:11.768525+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12611196",
+        "12611196"
+      ]
+    },
+    "FL-12035:palm-coast-capital:5f09da08-86c2-4ba3-9de4-18aabd74bcc7:504": {
+      "fingerprint": "3baeeea6a2f4956bbadaefa3ca2068d0ab3228e8ff3f8132b0e20a27ce5f6dd7",
+      "countyID": "FL-12035",
+      "title": "2026 Resurfacing",
+      "state": "verified_work_dates",
+      "checkedAt": "2026-12-17T18:28:11.768525+00:00",
+      "nextCheckAt": "2026-12-24T18:28:11.768525+00:00",
+      "accepted": [
+        {
+          "applicationID": "FL-12035:palm-coast-capital:5f09da08-86c2-4ba3-9de4-18aabd74bcc7:504",
+          "kind": "actual_completion",
+          "date": "2026-12-11",
+          "phase": "construction",
+          "sourceURL": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&returnGeometry=false&f=json",
+          "quote": "Dedicated agency phase and actual completion fields.",
+          "checkedAt": "2026-12-17T18:28:11.768525+00:00",
+          "sourceSHA256": "1c29377885f7987fd46ab34e9a07a9d4cec673738b20f4c4490c02d190e33658",
+          "method": "official_structured_phase_dates",
+          "fields": {
+            "GlobalID": "5f09da08-86c2-4ba3-9de4-18aabd74bcc7",
+            "projphase": "Complete",
+            "phasestatus": "Complete",
+            "actstart": 1782671301000,
+            "actend": 1796996039000
+          }
+        }
+      ],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:5f09da08-86c2-4ba3-9de4-18aabd74bcc7:504",
+        "5f09da08-86c2-4ba3-9de4-18aabd74bcc7"
+      ]
     }
   },
-  "generatedAt": "2026-12-16T21:46:35.036064+00:00",
+  "generatedAt": "2026-12-17T18:28:11.768525+00:00",
   "lastRun": {
     "aiRequested": false,
     "aiStatus": "not_requested",
     "aiProjectsAttempted": 0,
     "model": "gpt-4.1",
     "selected": 25,
-    "processed": 25,
+    "processed": 26,
     "textSourcesChecked": 0,
     "structuredSourceChecks": [
       {
         "sourceURL": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&returnGeometry=false&f=json",
         "status": "checked",
-        "sourceSHA256": "6fce49e7f047b9eec444d0406a6d374a0e84582586077242ebde904a34a1e95b"
+        "sourceSHA256": "1c29377885f7987fd46ab34e9a07a9d4cec673738b20f4c4490c02d190e33658"
       }
     ],
     "outcomes": {
-      "awaiting_ai_research": 25
+      "awaiting_ai_research": 25,
+      "verified_work_dates": 1
     },
     "mapCoordinatesChanged": 0,
     "policy": "No schedule is invented. Application events are separate from physical work; accepted work claims need exact identity and phase evidence."
