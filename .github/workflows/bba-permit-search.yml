@@ -61,6 +61,15 @@ jobs:
               --watch config/st-johns-permit-watches.json
             exit "$crosscheck_status"
           fi
+      - name: Restore commercial review queue
+        uses: actions/cache@v4
+        with:
+          path: research-output/permit-search/commercial-queue.json
+          key: sjc-commercial-review-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: sjc-commercial-review-v1-
+      - name: Discover commercial candidates without a site hint
+        if: ${{ !cancelled() }}
+        run: python scripts/bba_st_johns_review.py
       - name: Preserve working app feeds
         if: always()
         run: git diff --exit-code -- projects.json feeds
