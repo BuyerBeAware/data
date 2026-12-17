@@ -59,10 +59,15 @@ jobs:
               --out research-output/permit-search/permit-coverage.review.json \
               --channel production=projects.json --channel beta=feeds/beta-v2.json \
               --watch config/st-johns-permit-watches.json
+            if [[ "$crosscheck_status" -ne 0 ]] && jq -e '.status == "completed"' research-output/permit-search/permit-search.review.json >/dev/null && jq -e '(.errors | length > 0) and all(.errors[]; .reason == "Inspection table unavailable")' research-output/permit-search/permit-crosscheck.review.json >/dev/null; then
+              echo '::warning::Some public inspection tables are unavailable. The report retains those gaps and the commercial pass checks private-provider records.'
+              crosscheck_status=0
+            fi
             exit "$crosscheck_status"
           fi
       - name: Restore commercial review queue
-        uses: actions/cache@v4
+        if: ${{ !cancelled() }}
+        uses: actions/cache/restore@v4
         with:
           path: research-output/permit-search/commercial-queue.json
           key: sjc-commercial-review-v1-${{ github.run_id }}-${{ github.run_attempt }}
@@ -70,6 +75,12 @@ jobs:
       - name: Discover commercial candidates without a site hint
         if: ${{ !cancelled() }}
         run: python scripts/bba_st_johns_review.py
+      - name: Save commercial review queue
+        if: ${{ !cancelled() && hashFiles('research-output/permit-search/commercial-queue.json') != '' }}
+        uses: actions/cache/save@v4
+        with:
+          path: research-output/permit-search/commercial-queue.json
+          key: sjc-commercial-review-v1-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Preserve working app feeds
         if: always()
         run: git diff --exit-code -- projects.json feeds
