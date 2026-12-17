@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-16T20:00:46.722839+00:00",
-  "revision": "39009962224e3ce92223a32522ff212668d9dc04daa15b788083358ead72aa5e",
-  "count": 968,
+  "generatedAt": "2026-12-17T16:48:36.258857+00:00",
+  "revision": "b98fadaba85105f6a973bae683fc390124a4cf8d41a84602da88cf6726e4c84d",
+  "count": 996,
   "changes": {
-    "added": 79,
-    "updated": 698,
+    "added": 107,
+    "updated": 690,
     "retained": 968,
     "withheld": [
       {
@@ -26,6 +26,12 @@
     ],
     "retirements": [
       {
+        "projectId": "FL-12035:palm-coast-capital:5f09da08-86c2-4ba3-9de4-18aabd74bcc7:504",
+        "disposition": "completed",
+        "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+        "checkedAt": "2026-12-17T16:48:56.966969+00:00"
+      },
+      {
         "projectId": "ENCERT2026000015",
         "disposition": "withdrawn",
         "sourceURL": "https://sjcfl.maps.arcgis.com/apps/instant/basic/index.html?appid=3fb1ca4c55be457bb294678067b8c9e6&find=ENCERT+2026-015",
@@ -35,7 +41,7 @@
         "projectId": "REZ2026000017",
         "disposition": "denied",
         "sourceURL": "https://sjcfl.maps.arcgis.com/apps/instant/basic/index.html?appid=3fb1ca4c55be457bb294678067b8c9e6&find=REZ+2026-017",
-        "checkedAt": "2026-12-16T20:01:04.716468+00:00"
+        "checkedAt": "2026-12-17T16:48:57.027215+00:00"
       },
       {
         "projectId": "NZVAR2022000008",
@@ -492,12 +498,6 @@
         "disposition": "canceled",
         "sourceURL": "https://flaglercountyfl-fcmaps.opendata.arcgis.com/",
         "checkedAt": "2026-12-07T12:14:22.867639+00:00"
-      },
-      {
-        "projectId": "SJC-BP-12502208",
-        "disposition": "void",
-        "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12502208&PopUp=1",
-        "checkedAt": "2026-12-16T20:00:54.254081+00:00"
       }
     ]
   },
@@ -4446,13 +4446,13 @@
     ],
     "skipped": [
       {
-        "object_id": 234225,
+        "object_id": 234825,
         "reason": "identical duplicate application row merged"
       }
     ]
   },
   "flagler": {
-    "accepted": 453,
+    "accepted": 454,
     "withheld": [
       {
         "id": "FL-12035:palm-coast-capital:5b99b994-fb40-420a-8155-f5774816301e:37",
@@ -4475,11 +4475,11 @@
         "reason": "Geometry/county/description-side check needs review"
       }
     ],
-    "currentFeatures": 458,
+    "currentFeatures": 459,
     "physicalTiming": {
       "underConstruction": 4,
-      "completed": 63,
-      "withConflicts": 28
+      "completed": 64,
+      "withConflicts": 27
     }
   }
 }
