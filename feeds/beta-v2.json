@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "audience": "bba-beta",
-  "generatedAt": "2026-12-17T10:22:54.861605+00:00",
-  "revision": "c2c033efa4232ad87b435f4866f30dc293f9c8effcd9ac8c4be2e97149f6455c",
+  "generatedAt": "2026-12-17T11:40:40.904372+00:00",
+  "revision": "908f48f854eb6cdce3b1fc6670ad32a7b8ab882f54be0a8c24ebcf345704051e",
   "counties": [
     "FL-12109",
     "FL-12035",
@@ -29444,6 +29444,33 @@
         "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Address_Sites/FeatureServer/0/query?f=json&where=siteid%3D93981&outFields=address%2Csiteid&returnGeometry=true&outSR=4326"
       ],
       "locationReviewedAt": "2026-12-16T00:00:00Z",
+      "reviewOnly": true,
+      "publicationAllowed": false
+    },
+    {
+      "projectId": "COMM2022000088",
+      "countyID": "FL-12109",
+      "title": "Fairfield Inn & Suites at County Road 210 W",
+      "type": "Commercial Development",
+      "status": "Construction activity documented",
+      "plannedYear": "2026 construction activity",
+      "address": "1730 County Road 210 W",
+      "parcelNumber": "026155-0020",
+      "latitude": 30.066335815458622,
+      "longitude": -81.49965283301674,
+      "details": "Four-story Fairfield Inn & Suites hotel at 1730 County Road 210 W, parcel 026155-0020. County building permit 12611413 and associated plumbing permit 32604629.",
+      "schedule": "County private-provider records list an approved under-slab plumbing inspection on December 4, 2026. Work was underway by that date. Exact start, completion and opening dates are unverified.",
+      "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12611413&PopUp=1",
+      "locationSourceKind": "Official county GIS address point",
+      "locationSourceRef": "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Address_Sites/FeatureServer/0/query?where=siteid%3D1212317&outFields=address%2Csiteid&returnGeometry=true&outSR=4326&f=json",
+      "locationPrecision": "estimated",
+      "locationReviewedAt": "2026-12-17T00:00:00Z",
+      "locationEstimateBasis": "County address site 1212317 for 1730 County Road 210 W intersects the same parcel listed on associated permit 32604629. The marker represents the address point. The hotel footprint is unverified.",
+      "locationEvidenceURLs": [
+        "https://webapp.sjcfl.us/WATSWebX/Clrsht/ClrshtStatus.aspx?Clrsht=C2024-001784",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Address_Sites/FeatureServer/0/query?where=siteid%3D1212317&outFields=address%2Csiteid&returnGeometry=true&outSR=4326&f=json",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel/FeatureServer/0/query?where=1%3D1&geometry=-81.49965283301674%2C30.066335815458622&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=objectid%2Cpin%2Cprp_addr&returnGeometry=false&f=json"
+      ],
       "reviewOnly": true,
       "publicationAllowed": false
     }
