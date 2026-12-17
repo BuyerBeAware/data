@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "audience": "bba-beta",
-  "generatedAt": "2026-12-16T21:46:35.788172+00:00",
-  "revision": "b6a7894dc08fd3298eeaf11b473b7da2186fb1f50cf677759af2b3daeddbaa07",
+  "generatedAt": "2026-12-17T10:22:54.861605+00:00",
+  "revision": "c2c033efa4232ad87b435f4866f30dc293f9c8effcd9ac8c4be2e97149f6455c",
   "counties": [
     "FL-12109",
     "FL-12035",
@@ -29422,6 +29422,30 @@
         "acceptedWorkClaims": 0,
         "conflicts": []
       }
+    },
+    {
+      "projectId": "COMM2026000043",
+      "countyID": "FL-12109",
+      "title": "Taco Bell at County Road 210 W",
+      "type": "Commercial Development",
+      "status": "Construction activity documented",
+      "plannedYear": "2026 construction activity",
+      "latitude": 30.06869701556865,
+      "longitude": -81.49214013695571,
+      "details": "1549 County Road 210 W, parcel 026150-0010. Building permit 12608859 covers a 2,115-square-foot Taco Bell. Permit 12610737 covers menu boards, a clearance bar, and canopies.",
+      "schedule": "Approved building inspections documented work August 25 through October 21, 2026. Current completion and opening date are unverified.",
+      "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12608859&PopUp=1",
+      "locationSourceKind": "Official county GIS address point",
+      "locationSourceRef": "St. Johns County Address Sites 93981",
+      "locationPrecision": "estimated",
+      "locationEstimateBasis": "County address site 93981 at 1549 County Road 210 W intersects shared parcel 026150-0010. The marker represents the address. The building footprint is unverified.",
+      "locationEvidenceURLs": [
+        "https://webapp.sjcfl.us/WATSWebX/Clrsht/ClrshtStatus.aspx?Clrsht=C2026-002260",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Address_Sites/FeatureServer/0/query?f=json&where=siteid%3D93981&outFields=address%2Csiteid&returnGeometry=true&outSR=4326"
+      ],
+      "locationReviewedAt": "2026-12-16T00:00:00Z",
+      "reviewOnly": true,
+      "publicationAllowed": false
     }
   ],
   "researchProjects": [
