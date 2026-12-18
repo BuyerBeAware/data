@@ -1522,8 +1522,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0009",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
-      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
+      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1567,8 +1567,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0013",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
-      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
+      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1612,8 +1612,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0013",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
-      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
+      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1657,8 +1657,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0016",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
-      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
+      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1702,8 +1702,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0027",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
-      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
+      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1747,8 +1747,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0031",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
-      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
+      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1792,8 +1792,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0032",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
-      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
+      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1837,8 +1837,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0033",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
-      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
+      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1882,8 +1882,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0036",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-12T06:35:21.543657+00:00",
-      "nextCheckAt": "2026-12-13T06:35:21.543657+00:00",
+      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -5389,27 +5389,266 @@
         "FL-12035:palm-coast-capital:5f09da08-86c2-4ba3-9de4-18aabd74bcc7:504",
         "5f09da08-86c2-4ba3-9de4-18aabd74bcc7"
       ]
+    },
+    "FL-12035:flagler-development:c60c5508-c5bd-4c07-9593-6c5fc9ab2b07:196": {
+      "fingerprint": "a212560603cb5ccf4fff009eb0ca8d0f2622a8b5687d4e0843675d16d046d24f",
+      "countyID": "FL-12035",
+      "title": "Hillpointe Way Self Storage",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:c60c5508-c5bd-4c07-9593-6c5fc9ab2b07:196",
+        "c60c5508-c5bd-4c07-9593-6c5fc9ab2b07"
+      ]
+    },
+    "SJC-BP-12611264": {
+      "fingerprint": "b34a480747974f637cfbce2ca6116816f763bb7f7b86ce5434b84396ef8e29cf",
+      "countyID": "FL-12109",
+      "title": "Cabinet IQ Interior Build Out",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12611264",
+        "12611264"
+      ]
+    },
+    "FL-12035:flagler-development:c8bcc18d-0cfc-4712-9c0c-3d9a1a5cdf1e:67": {
+      "fingerprint": "e50ff2e7b78f468e836350b3eafaa61cc5ed5e4d156ed65be9d8352d89fce599",
+      "countyID": "FL-12035",
+      "title": "Madison Green",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:c8bcc18d-0cfc-4712-9c0c-3d9a1a5cdf1e:67",
+        "c8bcc18d-0cfc-4712-9c0c-3d9a1a5cdf1e"
+      ]
+    },
+    "SJC-BP-12611653": {
+      "fingerprint": "587aab7b06b2a9458b3b31cfdf53043e7564ab85a2e41177789468f15abb9753",
+      "countyID": "FL-12109",
+      "title": "New Bank 2,579 SF (Fifth Third Bank)",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12611653",
+        "12611653"
+      ]
+    },
+    "FL-12035:flagler-development:c95f5ee6-fe09-4652-9705-3678998b19cd:85": {
+      "fingerprint": "c23fb0fef99c7f76c042dd10c4eee7a3c1d94c4511929bc59aafa81cc6110bcd",
+      "countyID": "FL-12035",
+      "title": "Pointe Grand at Town Center",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:c95f5ee6-fe09-4652-9705-3678998b19cd:85",
+        "c95f5ee6-fe09-4652-9705-3678998b19cd"
+      ]
+    },
+    "SJC-BP-12611794": {
+      "fingerprint": "7e353a67510c471579ba29d7db1bf8ef76010e37d27cff72414208c18246effb",
+      "countyID": "FL-12109",
+      "title": "Interior Build Out (Jeff's Bagel Run)",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12611794",
+        "12611794"
+      ]
+    },
+    "FL-12035:flagler-development:ccec1a56-217a-461c-8699-45dd0903b4e9:134": {
+      "fingerprint": "6f2fcceb14c664b50bff6dc23385972dcdfcecfa10d0e14c0b6fe54217f8d898",
+      "countyID": "FL-12035",
+      "title": "The Trails",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:ccec1a56-217a-461c-8699-45dd0903b4e9:134",
+        "ccec1a56-217a-461c-8699-45dd0903b4e9"
+      ]
+    },
+    "SJC-BP-12612038": {
+      "fingerprint": "6b696eec5b9c572a16348ea2383315b7a0638efc203b948847d8c1a525e8a39f",
+      "countyID": "FL-12109",
+      "title": "Walmart Expansion/Addition",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12612038",
+        "12612038"
+      ]
+    },
+    "FL-12035:flagler-development:cf7bf090-b11e-4c6c-a4bd-630864d72c00:151": {
+      "fingerprint": "499186d7d3f7b4993c71982c81de649e9c34dbd6f987e2e65ac52ffcf8957faa",
+      "countyID": "FL-12035",
+      "title": "Woodside at Ormond Station",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:cf7bf090-b11e-4c6c-a4bd-630864d72c00:151",
+        "cf7bf090-b11e-4c6c-a4bd-630864d72c00"
+      ]
+    },
+    "SJC-BP-12612112": {
+      "fingerprint": "00e3159fd8a56e4d87682342947054d369b6d9ce2d917c7f86b44fb9fedd1924",
+      "countyID": "FL-12109",
+      "title": "The Blake Fire Remediation/Reno",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12612112",
+        "12612112"
+      ]
+    },
+    "FL-12035:flagler-development:d213fa24-8406-4c18-a666-becfb3474cba:49": {
+      "fingerprint": "7ceefa992c1a5af5f841ecdcac1cf682827b1d5002aab6582c4bdfb8f059b424",
+      "countyID": "FL-12035",
+      "title": "Groveside Ormond Station",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:d213fa24-8406-4c18-a666-becfb3474cba:49",
+        "d213fa24-8406-4c18-a666-becfb3474cba"
+      ]
+    },
+    "SJC-BP-12612116": {
+      "fingerprint": "f2325c119684cf52f5a066d7513b169b1f44899b3721a1303333df00e853b9d9",
+      "countyID": "FL-12109",
+      "title": "RBM Plumbing Systems Interior Build Out",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12612116",
+        "12612116"
+      ]
+    },
+    "FL-12035:flagler-development:d262991c-f04b-4fd8-abaf-2c994557ff96:149": {
+      "fingerprint": "aaf8256c2afcf54b6aaa88beffd76114fd355cdaf629d68dfcafe7a3c9913a97",
+      "countyID": "FL-12035",
+      "title": "Whiteview Village Phase 2",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:d262991c-f04b-4fd8-abaf-2c994557ff96:149",
+        "d262991c-f04b-4fd8-abaf-2c994557ff96"
+      ]
+    },
+    "SJC-BP-12612132": {
+      "fingerprint": "b10bcb4e42a1e3850ebf65852febb77acea3e3ac73bdc694fe9765b7198cf0e4",
+      "countyID": "FL-12109",
+      "title": "Ascension Nocatee Corner Primary Care",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12612132",
+        "12612132"
+      ]
+    },
+    "FL-12035:flagler-development:d4ddb31b-ebed-4acb-b824-ca73f75c5cfd:127": {
+      "fingerprint": "1ddbfe8cf35b6ef22c9472958071d57bd2ee88facea3bb5de7624221387c35cd",
+      "countyID": "FL-12035",
+      "title": "Stillwell Apartments",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:d4ddb31b-ebed-4acb-b824-ca73f75c5cfd:127",
+        "d4ddb31b-ebed-4acb-b824-ca73f75c5cfd"
+      ]
+    },
+    "SJC-BP-12612177": {
+      "fingerprint": "93244dd292f09128b423b2ef984c0f4d18b6693b74e831cdad458e58654b9435",
+      "countyID": "FL-12109",
+      "title": "Sandpiper Remodel Unit 111",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12612177",
+        "12612177"
+      ]
     }
   },
-  "generatedAt": "2026-12-17T18:28:11.768525+00:00",
+  "generatedAt": "2026-12-18T18:08:59.888618+00:00",
   "lastRun": {
     "aiRequested": false,
     "aiStatus": "not_requested",
     "aiProjectsAttempted": 0,
     "model": "gpt-4.1",
     "selected": 25,
-    "processed": 26,
+    "processed": 25,
     "textSourcesChecked": 0,
     "structuredSourceChecks": [
       {
         "sourceURL": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&returnGeometry=false&f=json",
         "status": "checked",
-        "sourceSHA256": "1c29377885f7987fd46ab34e9a07a9d4cec673738b20f4c4490c02d190e33658"
+        "sourceSHA256": "af5dbc2eb0c7c24e084481521f4ee318c19b241020bbb12b15e9eeb3838d25c1"
       }
     ],
     "outcomes": {
-      "awaiting_ai_research": 25,
-      "verified_work_dates": 1
+      "awaiting_ai_research": 25
     },
     "mapCoordinatesChanged": 0,
     "policy": "No schedule is invented. Application events are separate from physical work; accepted work claims need exact identity and phase evidence."
