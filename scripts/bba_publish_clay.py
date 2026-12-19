@@ -69,6 +69,8 @@ def run(root,artifacts):
     merged,changes=core.merge(baseline,incoming)
     from bba_timing_policy import apply_file as apply_timing
     merged=apply_timing(merged,root)
+    from bba_silverleaf_beta import apply_reviewed
+    merged=apply_reviewed(merged,root,prior_output.get('displayExclusions',[])+base_changes.get('retirements',[])+changes.get('retirements',[]))
     research=legacy.get('researchProjects',[])
     output={'schemaVersion':1,'audience':'bba-beta','generatedAt':stamp,'revision':core.digest({'projects':merged,'researchProjects':research} if research else merged),
         'counties':[core.SJC,core.FLAGLER,CLAY],'projects':merged,'researchProjects':legacy.get('researchProjects',[]),
