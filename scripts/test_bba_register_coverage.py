@@ -45,7 +45,7 @@ class RegisterCoverageTests(unittest.TestCase):
     def test_project_data_requires_identity_and_parcel_link(self):
         session = Mock()
         response=session.get.return_value
-        response.url='https://webapp.sjcfl.us/CSubmitalWeb/ProjData.aspx?ApplType=COMM&ApplNum=2026000076'
+        response.url='https://webapp.sjcfl.us/CSubmitalWeb/ProjData?ApplType=COMM&ApplNum=2026000076'
         response.text="""
             <input id="ContentPlaceHolder1_txtProjName" value="Silverleaf Corner Shoppes">
             <table id="ContentPlaceHolder1_gdvParcels">
