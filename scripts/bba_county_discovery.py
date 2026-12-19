@@ -126,6 +126,8 @@ def enrich_register(s, row):
             item={'url':canonical,'label':a.get_text(' ',strip=True)[:150]}
             if item not in related:related.append(item)
     row['related_records']=related
+    # County clearance references can link a closed planning record to a later building permit.
+    row['clearance_ids']=sorted(set(re.findall(r'\bC\d{4}-\d{1,6}(?:\*\d{3})?\b', soup.get_text(' ',strip=True))))
     row['source_urls']=list(dict.fromkeys(row['source_urls']+[r['url'] for r in related]))
     row['detail_checked_at']=STAMP
 
@@ -332,14 +334,46 @@ def run(county, out, state_dir, history_years=1):
         if cached.get('updated')==row.get('application_updated') and cached.get('data'):
             row.update(cached['data'])
     eligible=[r for r in rows if r.get('record_number')]
-    eligible.sort(key=lambda r:(bool(detail_state.get(r['id'],{}).get('data')) and detail_state.get(r['id'],{}).get('updated')==r.get('application_updated'),detail_state.get(r['id'],{}).get('checked',''),r['id']))
+    eligible.sort(key=lambda r:('clearance_ids' in detail_state.get(r['id'],{}).get('data',{}) and detail_state.get(r['id'],{}).get('updated')==r.get('application_updated'),detail_state.get(r['id'],{}).get('checked',''),r['id']))
     for row in eligible[:60]:
         if not budget():break
         try:
             enrich_register(s,row)
-            detail_state[row['id']]={'updated':row.get('application_updated'),'checked':STAMP,'data':{k:row[k] for k in ('description','detail_heading','related_records','source_urls','detail_checked_at') if k in row}}
+            if county['id']=='FL-12109' and budget():
+                from bba_register_coverage import project_data_review
+                try:
+                    row['project_data']=project_data_review(s,row)
+                    row.pop('project_data_error',None)
+                except Exception as e:
+                    row['project_data_error']=str(e)[:180]
+            prior=detail_state.get(row['id'],{})
+            data={k:row[k] for k in ('description','detail_heading','related_records','clearance_ids','source_urls','detail_checked_at','project_data','project_data_error') if k in row}
+            updated={'updated':row.get('application_updated'),'checked':STAMP,'data':data}
+            if prior.get('data',{}).get('clearance_ids')==row['clearance_ids'] and prior.get('clearance_checked'):
+                updated['clearance_checked']=prior['clearance_checked']
+                data['clearance_checks']=prior['data'].get('clearance_checks',[])
+                row['clearance_checks']=data['clearance_checks']
+            detail_state[row['id']]=updated
         except Exception as e:
             row['detail_error']=str(e)[:300]
+    if county['id']=='FL-12109':
+        from bba_register_coverage import clearance_review
+        from bba_permit_search import Client
+        clearance_client=Client()
+        pending=[r for r in eligible if r.get('clearance_ids') and r['record_type']=='COMM']
+        pending.sort(key=lambda r: (detail_state[r['id']].get('clearance_checked',''),r['id']))
+        for row in pending[:8]:
+            if not budget():break
+            checks=[]
+            for reference in row['clearance_ids'][:4]:
+                if not budget():break
+                try:
+                    checks.append(clearance_review(clearance_client,row,reference))
+                except Exception as e:
+                    checks.append({'reference':reference,'error':str(e)[:180]})
+            row['clearance_checks']=checks
+            detail_state[row['id']]['clearance_checked']=STAMP
+            detail_state[row['id']]['data']['clearance_checks']=checks
     coverage.append({'source':'register-detail-budget','status':'partial_detail_coverage',
                      'checked':min(60,len(eligible)),'deferred':max(0,len(eligible)-60)})
     for cfg in county['gis']:
@@ -403,6 +437,9 @@ def run(county, out, state_dir, history_years=1):
         'search_tasks':[{'query':q,'source_class':c} for q,c in search_queries(county)]}
     (out/(county['id']+'.review.json')).write_text(json.dumps(report,indent=2)+'\n')
     (out/(county['id']+'.pin-candidates.json')).write_text(json.dumps({'county_id':county['id'],'publication_eligible':False,'candidates':candidates},indent=2)+'\n')
+    if county['id']=='FL-12109':
+        from bba_register_coverage import write_review
+        write_review(rows, out/'FL-12109.register-coverage.review.json')
     state_file.write_text(json.dumps(state,indent=2)+'\n')
     print(json.dumps({'county':county['id'],'records':len(rows),'leads':len(leads),'failed_sources':sum(c['status']=='failed' for c in coverage)}))
     # Fail visibly on broken core intake, but still upload all review evidence.
