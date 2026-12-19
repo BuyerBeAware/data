@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T16:27:40.104791+00:00",
-  "revision": "9d13bf37c6ca907fe9520e8a9c772a266f9b543a2742e0e4ac9bacbeda63358d",
+  "generatedAt": "2026-12-19T15:33:39.991178+00:00",
+  "revision": "f4e75ef46ca0cc4ef5d286c1f0a6c4646567ed42a52ab639c0cf396a1d5ab49e",
   "count": 996,
   "changes": {
     "added": 79,
@@ -35,7 +35,7 @@
         "projectId": "REZ2026000017",
         "disposition": "denied",
         "sourceURL": "https://sjcfl.maps.arcgis.com/apps/instant/basic/index.html?appid=3fb1ca4c55be457bb294678067b8c9e6&find=REZ+2026-017",
-        "checkedAt": "2026-12-18T16:27:58.018370+00:00"
+        "checkedAt": "2026-12-19T15:33:55.789871+00:00"
       },
       {
         "projectId": "NZVAR2022000008",
@@ -449,7 +449,7 @@
         "projectId": "FL-12035:palm-coast-capital:5f09da08-86c2-4ba3-9de4-18aabd74bcc7:504",
         "disposition": "completed",
         "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
-        "checkedAt": "2026-12-18T16:27:58.018663+00:00"
+        "checkedAt": "2026-12-19T15:33:55.790171+00:00"
       },
       {
         "projectId": "FL-12035:flagler-development:56033d4e-0e78-43bd-a792-202c88bf83b7:3",
@@ -4446,7 +4446,7 @@
     ],
     "skipped": [
       {
-        "object_id": 234825,
+        "object_id": 235425,
         "reason": "identical duplicate application row merged"
       }
     ]
