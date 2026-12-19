@@ -1,5 +1,6 @@
 """Retain county permit leads and prepare evidence-backed review candidates."""
 import json
+from functools import lru_cache
 import re
 from datetime import date, timedelta
 from pathlib import Path
@@ -25,28 +26,40 @@ def gis(url, params):
     return payload["features"], response.url
 
 
+@lru_cache(maxsize=1)
+def county_rings():
+    from bba_county_discovery import session
+    from bba_publish_feed import county_boundary, SJC
+    return county_boundary(session(), SJC)
+
+
 def exact_location(row):
     address = row["address"].upper()
     street_number = re.match(r"^\d+", address)
     if not street_number:
         return None
+    from bba_address_location import unique_address_point, current_parcels
+    from bba_county_discovery import inside
     features, address_url = gis(ADDRESS, {
-        "where": "hsnum=" + street_number[0], "outFields": "address,siteid",
+        "where": "hsnum=" + street_number[0],
+        "outFields": "address,siteid,unit,unit_type",
         "returnGeometry": "true", "outSR": 4326,
     })
-    matches = [f for f in features if address_key(f["attributes"]["address"]) == address_key(address)]
-    if len(matches) != 1:
+    point = unique_address_point(address, features)
+    if point is None:
         return None
-    site = matches[0]
-    point = site["geometry"]
+    if not inside((point['longitude'], point['latitude']), county_rings()):
+        return None
     parcels, parcel_url = gis(PARCEL, {
-        "geometry": f"{point['x']},{point['y']}", "geometryType": "esriGeometryPoint",
+        "geometry": f"{point['longitude']},{point['latitude']}", "geometryType": "esriGeometryPoint",
         "inSR": 4326, "spatialRel": "esriSpatialRelIntersects",
         "outFields": "pin", "returnGeometry": "false",
     })
-    if {pin_id(f["attributes"]["pin"]) for f in parcels} != {row["parcel_id"]}:
+    ids = current_parcels(parcels)
+    if not ids:
         return None
-    return dict(latitude=point["y"], longitude=point["x"], siteID=site["attributes"]["siteid"],
+    return dict(**point, siteID=point['siteIDs'][0], currentParcelIDs=ids,
+                permitParcelID=row["parcel_id"], permitParcelMatches=row["parcel_id"] in ids,
                 sourceURLs=[address_url, parcel_url], precision="county-address-point")
 
 
