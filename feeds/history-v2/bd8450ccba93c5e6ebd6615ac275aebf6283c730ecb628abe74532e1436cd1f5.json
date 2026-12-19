@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "audience": "bba-beta",
-  "generatedAt": "2026-12-19T17:41:37.578400+00:00",
-  "revision": "ace806ae285f69d5045c46420eb78984939e56f4037f9869da66e7dfae173a3b",
+  "generatedAt": "2026-12-19T17:43:06.179494+00:00",
+  "revision": "bd8450ccba93c5e6ebd6615ac275aebf6283c730ecb628abe74532e1436cd1f5",
   "counties": [
     "FL-12109",
     "FL-12035",
@@ -39377,11 +39377,11 @@
     {
       "projectId": "SJC-BP-12514094",
       "title": "The Landing @ Saint Johns Amenity Ctr Shade Struct",
-      "status": "County permit: Open; physical work not independently verified",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
       "summary": "Shade Structures Site: 10 LAGOON CLUB DR. Permit issued 2025-12-05.",
       "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12514094&PopUp=1",
-      "checkedAt": "2026-12-10T01:04:37.428522+00:00",
-      "locationStatus": "Not mapped: Parcel absent or multiple distinct geometries",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate.",
       "evidenceEvents": [
         {
           "date": "2025-12-05",
@@ -39395,11 +39395,11 @@
     {
       "projectId": "SJC-BP-12514095",
       "title": "The Landing @ St Johns Sun Shades",
-      "status": "County permit: Open; physical work not independently verified",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
       "summary": "Sun Shade Site: 15 LAGOON CLUB DR. Permit issued 2025-12-05.",
       "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12514095&PopUp=1",
-      "checkedAt": "2026-12-10T01:04:37.428522+00:00",
-      "locationStatus": "Not mapped: Parcel absent or multiple distinct geometries",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate.",
       "evidenceEvents": [
         {
           "date": "2025-12-05",
@@ -39593,11 +39593,11 @@
     {
       "projectId": "SJC-BP-12607864",
       "title": "M Shack",
-      "status": "County permit: Open; physical work not independently verified",
+      "status": "County permit: Certificate Occupancy; physical work not independently verified",
       "summary": "M Shack - Interior Build-Out (3,300 SF) Site: 1995 SILVERLEAF PKWY STE 112. Permit issued 2026-07-17.",
       "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12607864&PopUp=1",
-      "checkedAt": "2026-11-28T18:23:31.293873+00:00",
-      "locationStatus": "Not mapped: Parcel absent or multiple distinct geometries",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate.",
       "evidenceEvents": [
         {
           "date": "2026-07-17",
@@ -39737,11 +39737,11 @@
     {
       "projectId": "SJC-BP-12608740",
       "title": "Mavis Tire SR 16",
-      "status": "County permit: Open; physical work not independently verified",
+      "status": "County permit: Certificate Occupancy; physical work not independently verified",
       "summary": "6952 SF Tire & Brake Shop Site: 2767 STATE ROAD 16. Permit issued 2026-07-29.",
       "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12608740&PopUp=1",
-      "checkedAt": "2026-11-28T18:23:31.293873+00:00",
-      "locationStatus": "Not mapped: Parcel absent or multiple distinct geometries",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate.",
       "evidenceEvents": [
         {
           "date": "2026-07-29",
@@ -39845,11 +39845,11 @@
     {
       "projectId": "SJC-BP-12608823",
       "title": "Vicars A-104 Interior Renovation",
-      "status": "County permit: Open; physical work not independently verified",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
       "summary": "Vicars A-104 Interior Renovation Site: 1023 CANTERBURY LN. Permit issued 2026-07-31.",
       "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12608823&PopUp=1",
-      "checkedAt": "2026-11-28T18:23:31.293873+00:00",
-      "locationStatus": "Not mapped: Permit and parcel site addresses differ",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate.",
       "evidenceEvents": [
         {
           "date": "2026-07-31",
@@ -39989,11 +39989,11 @@
     {
       "projectId": "SJC-BP-12606275",
       "title": "Driftwood Dentistry",
-      "status": "County permit: Open; physical work not independently verified",
+      "status": "County permit: Certificate Occupancy; physical work not independently verified",
       "summary": "Interior Build-Out - Dental Office (301) Site: 10620 US 1 N STE 301. Permit issued 2026-06-12.",
       "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12606275&PopUp=1",
-      "checkedAt": "2026-11-29T18:52:44.732720+00:00",
-      "locationStatus": "Not mapped: Permit and parcel site addresses differ",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate.",
       "evidenceEvents": [
         {
           "date": "2026-06-12",
@@ -40403,11 +40403,11 @@
     {
       "projectId": "SJC-BP-12607319",
       "title": "C-103 Renovation",
-      "status": "County permit: Open; physical work not independently verified",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
       "summary": "Inter-Renovation - C-103 Site: 1017 CANTERBURY LN UNIT C103. Permit issued 2026-06-29.",
       "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12607319&PopUp=1",
-      "checkedAt": "2026-11-29T18:52:44.732720+00:00",
-      "locationStatus": "Not mapped: Permit and parcel site addresses differ",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate.",
       "evidenceEvents": [
         {
           "date": "2026-06-29",
@@ -40421,11 +40421,11 @@
     {
       "projectId": "SJC-BP-12606676",
       "title": "Chick-Fil-A Bartram Park Order Canopy",
-      "status": "County permit: Open; physical work not independently verified",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
       "summary": "Order Canopy Site: 15455 BARTRAM PARK BLVD. Permit issued 2026-06-12.",
       "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12606676&PopUp=1",
-      "checkedAt": "2026-11-29T18:52:44.732720+00:00",
-      "locationStatus": "Not mapped: Permit and parcel site addresses differ",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate.",
       "evidenceEvents": [
         {
           "date": "2026-06-12",
@@ -40439,11 +40439,11 @@
     {
       "projectId": "SJC-BP-12606644",
       "title": "Chick-Fil-A Bartram Park Pickup Canopy",
-      "status": "County permit: Open; physical work not independently verified",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
       "summary": "Pickup Canopy Site: 15455 BARTRAM PARK BLVD. Permit issued 2026-06-10.",
       "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12606644&PopUp=1",
-      "checkedAt": "2026-11-29T18:52:44.732720+00:00",
-      "locationStatus": "Not mapped: Permit and parcel site addresses differ",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate.",
       "evidenceEvents": [
         {
           "date": "2026-06-10",
@@ -40457,11 +40457,11 @@
     {
       "projectId": "SJC-BP-12606998",
       "title": "PVIC - Conference Ctr Ballroom Renovation",
-      "status": "County permit: Open; physical work not independently verified",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
       "summary": "PVIC - Conference Center Interior Renovation Site: 210 PONTE VEDRA BLVD. Permit issued 2026-06-22.",
       "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12606998&PopUp=1",
-      "checkedAt": "2026-11-29T18:52:44.732720+00:00",
-      "locationStatus": "Not mapped: Parcel absent or multiple distinct geometries",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate.",
       "evidenceEvents": [
         {
           "date": "2026-06-22",
@@ -40709,11 +40709,11 @@
     {
       "projectId": "SJC-BP-12613518",
       "title": "COMMERCIAL RENOVATION — 2 DONDANVILLE RD 703",
-      "status": "County permit: Open; physical work not independently verified",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
       "summary": "MASTER SHOWER REPLACEMENT Site: 2 DONDANVILLE RD 703. Permit issued 2026-11-30.",
       "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12613518&PopUp=1",
-      "checkedAt": "2026-12-10T01:04:37.428522+00:00",
-      "locationStatus": "Not mapped: Parcel absent or multiple distinct geometries",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate.",
       "evidenceEvents": [
         {
           "date": "2026-11-30",
@@ -41195,11 +41195,11 @@
     {
       "projectId": "SJC-BP-12604532",
       "title": "Interior Alteration- Publix #0099",
-      "status": "County permit: Open; physical work not independently verified",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
       "summary": "Interior Alteration- Publix #0099 Site: 125 JENKINS ST. Permit issued 2026-04-23.",
       "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12604532&PopUp=1",
-      "checkedAt": "2026-12-02T08:11:30.566199+00:00",
-      "locationStatus": "Not mapped: Parcel absent or multiple distinct geometries",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate.",
       "evidenceEvents": [
         {
           "date": "2026-04-23",
@@ -41843,11 +41843,11 @@
     {
       "projectId": "SJC-BP-12601198",
       "title": "UF Health Durbin MOB - Core Buildout Phase",
-      "status": "County permit: Open; physical work not independently verified",
+      "status": "County permit: Certificate Occupancy; physical work not independently verified",
       "summary": "Interior Build Out (Core-Medical Office Building) Site: 120 UF HEALTH WAY. Permit issued 2026-02-05.",
       "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12601198&PopUp=1",
-      "checkedAt": "2026-12-04T19:20:56.265965+00:00",
-      "locationStatus": "Not mapped: Parcel absent or multiple distinct geometries",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate.",
       "evidenceEvents": [
         {
           "date": "2026-02-05",
@@ -41987,11 +41987,11 @@
     {
       "projectId": "SJC-BP-12600391",
       "title": "Elevation Pointe Retail Shell Bldg 6A",
-      "status": "County permit: Open; physical work not independently verified",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
       "summary": "9600 SF BLDG (OP-6) Site: 2781 STATE ROAD 16. Permit issued 2026-02-20.",
       "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12600391&PopUp=1",
-      "checkedAt": "2026-12-04T19:20:56.265965+00:00",
-      "locationStatus": "Not mapped: Parcel absent or multiple distinct geometries",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate.",
       "evidenceEvents": [
         {
           "date": "2026-02-20",
@@ -42383,11 +42383,11 @@
     {
       "projectId": "SJC-BP-12514696",
       "title": "Sparling Ceiling Repair/Unit 124",
-      "status": "County permit: Open; physical work not independently verified",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
       "summary": "Ceiling repair add insulation Site: 611 PONTE VEDRA BLVD UNIT 124. Permit issued 2026-01-08.",
       "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12514696&PopUp=1",
-      "checkedAt": "2026-12-05T18:52:24.732742+00:00",
-      "locationStatus": "Not mapped: Parcel absent or multiple distinct geometries",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate.",
       "evidenceEvents": [
         {
           "date": "2026-01-08",
@@ -42617,11 +42617,11 @@
     {
       "projectId": "SJC-BP-12513603",
       "title": "Elevation Pointe Retail Shell Bldg 6B",
-      "status": "County permit: Open; physical work not independently verified",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
       "summary": "6000 SF BLDG ( OP-6B ) SHELL Site: 2771 STATE ROAD 16. Permit issued 2025-11-21.",
       "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12513603&PopUp=1",
-      "checkedAt": "2026-12-07T23:57:16.468252+00:00",
-      "locationStatus": "Not mapped: Parcel absent or multiple distinct geometries",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate.",
       "evidenceEvents": [
         {
           "date": "2025-11-21",
@@ -43679,11 +43679,11 @@
     {
       "projectId": "SJC-BP-12511592",
       "title": "The Landings @ Saint Johns Amenity Ctr Bldg A",
-      "status": "County permit: Open; physical work not independently verified",
+      "status": "County permit: Certificate Occupancy; physical work not independently verified",
       "summary": "14,296 Sf clubhouse Site: 10 LAGOON CLUB DR. Permit issued 2025-09-23.",
       "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12511592&PopUp=1",
-      "checkedAt": "2026-12-09T14:03:08.105136+00:00",
-      "locationStatus": "Not mapped: Parcel absent or multiple distinct geometries",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate.",
       "evidenceEvents": [
         {
           "date": "2025-09-23",
@@ -43697,11 +43697,11 @@
     {
       "projectId": "SJC-BP-12511593",
       "title": "The Landings @ Saint Johns Fitness Ctr Bldg B",
-      "status": "County permit: Open; physical work not independently verified",
+      "status": "County permit: Certificate Occupancy; physical work not independently verified",
       "summary": "4787 SF Fitness Center Site: 15 LAGOON CLUB DR. Permit issued 2025-09-23.",
       "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12511593&PopUp=1",
-      "checkedAt": "2026-12-09T14:03:08.105136+00:00",
-      "locationStatus": "Not mapped: Parcel absent or multiple distinct geometries",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate.",
       "evidenceEvents": [
         {
           "date": "2025-09-23",
@@ -43715,11 +43715,11 @@
     {
       "projectId": "SJC-BP-12511634",
       "title": "The Landing @ St Johns Pool Equip Enclosure",
-      "status": "County permit: Open; physical work not independently verified",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
       "summary": "Pool Equipment Enclosure Site: 15 LAGOON CLUB DR. Permit issued 2025-09-23.",
       "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12511634&PopUp=1",
-      "checkedAt": "2026-12-09T14:03:08.105136+00:00",
-      "locationStatus": "Not mapped: Parcel absent or multiple distinct geometries",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate.",
       "evidenceEvents": [
         {
           "date": "2025-09-23",
@@ -43733,11 +43733,11 @@
     {
       "projectId": "SJC-BP-12511635",
       "title": "The Landing @ St Johns Cart Pavilion",
-      "status": "County permit: Open; physical work not independently verified",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
       "summary": "Cart Pavilion Site: 10 LAGOON CLUB DR. Permit issued 2025-09-23.",
       "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12511635&PopUp=1",
-      "checkedAt": "2026-12-09T14:03:08.105136+00:00",
-      "locationStatus": "Not mapped: Parcel absent or multiple distinct geometries",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate.",
       "evidenceEvents": [
         {
           "date": "2025-09-23",
@@ -43751,11 +43751,11 @@
     {
       "projectId": "SJC-BP-12511637",
       "title": "The Landing @ St Johns Garden Pavilion",
-      "status": "County permit: Open; physical work not independently verified",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
       "summary": "Garden Pavilion Site: 10 LAGOON CLUB DR. Permit issued 2025-09-23.",
       "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12511637&PopUp=1",
-      "checkedAt": "2026-12-09T14:03:08.105136+00:00",
-      "locationStatus": "Not mapped: Parcel absent or multiple distinct geometries",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate.",
       "evidenceEvents": [
         {
           "date": "2025-09-23",
@@ -43769,11 +43769,11 @@
     {
       "projectId": "SJC-BP-12511638",
       "title": "The Landing @ St Johns Swing Arbors",
-      "status": "County permit: Open; physical work not independently verified",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
       "summary": "Swing Arbors Site: 10 LAGOON CLUB DR. Permit issued 2025-09-23.",
       "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12511638&PopUp=1",
-      "checkedAt": "2026-12-09T14:03:08.105136+00:00",
-      "locationStatus": "Not mapped: Parcel absent or multiple distinct geometries",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate.",
       "evidenceEvents": [
         {
           "date": "2025-09-23",

@@ -9071,5 +9071,139 @@
       "address": "8550 A1A S BLDG 6",
       "reason": "Address remains ambiguous or not found"
     }
+  ],
+  "researchStatusUpdates": [
+    {
+      "projectId": "SJC-BP-12511592",
+      "status": "County permit: Certificate Occupancy; physical work not independently verified",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate."
+    },
+    {
+      "projectId": "SJC-BP-12511593",
+      "status": "County permit: Certificate Occupancy; physical work not independently verified",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate."
+    },
+    {
+      "projectId": "SJC-BP-12511634",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate."
+    },
+    {
+      "projectId": "SJC-BP-12511635",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate."
+    },
+    {
+      "projectId": "SJC-BP-12511637",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate."
+    },
+    {
+      "projectId": "SJC-BP-12511638",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate."
+    },
+    {
+      "projectId": "SJC-BP-12513603",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate."
+    },
+    {
+      "projectId": "SJC-BP-12514094",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate."
+    },
+    {
+      "projectId": "SJC-BP-12514095",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate."
+    },
+    {
+      "projectId": "SJC-BP-12514696",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate."
+    },
+    {
+      "projectId": "SJC-BP-12601198",
+      "status": "County permit: Certificate Occupancy; physical work not independently verified",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate."
+    },
+    {
+      "projectId": "SJC-BP-12600391",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate."
+    },
+    {
+      "projectId": "SJC-BP-12604532",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate."
+    },
+    {
+      "projectId": "SJC-BP-12606275",
+      "status": "County permit: Certificate Occupancy; physical work not independently verified",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate."
+    },
+    {
+      "projectId": "SJC-BP-12607319",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate."
+    },
+    {
+      "projectId": "SJC-BP-12606676",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate."
+    },
+    {
+      "projectId": "SJC-BP-12606644",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate."
+    },
+    {
+      "projectId": "SJC-BP-12606998",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate."
+    },
+    {
+      "projectId": "SJC-BP-12607864",
+      "status": "County permit: Certificate Occupancy; physical work not independently verified",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate."
+    },
+    {
+      "projectId": "SJC-BP-12608740",
+      "status": "County permit: Certificate Occupancy; physical work not independently verified",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate."
+    },
+    {
+      "projectId": "SJC-BP-12608823",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate."
+    },
+    {
+      "projectId": "SJC-BP-12613518",
+      "status": "County permit: Certificate Completion; physical work not independently verified",
+      "checkedAt": "2026-12-19T17:36:07.093411+00:00",
+      "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate."
+    }
   ]
 }

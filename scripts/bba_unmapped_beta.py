@@ -28,7 +28,17 @@ def apply_reviewed(rows, research, root=ROOT, retired=()):
     represented = {r['permitID'] for r in manifest['alreadyRepresented']
                    if any(key in by_id for key in r['mappedProjectIDs'])}
     mapped = set(by_id) | represented
-    return list(by_id.values()), [r for r in research if r['projectId'] not in mapped]
+    updates = {r['projectId']: r for r in manifest.get('researchStatusUpdates', [])}
+    remaining = []
+    for row in research:
+        if row['projectId'] in mapped:
+            continue
+        update = updates.get(row['projectId'])
+        # Keep later source observations when the research catalogue refreshes.
+        if update and row.get('checkedAt', '') < update['checkedAt']:
+            row = dict(row, **update)
+        remaining.append(row)
+    return list(by_id.values()), remaining
 
 
 def publish(root=ROOT):
