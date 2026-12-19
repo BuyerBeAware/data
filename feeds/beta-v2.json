@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "audience": "bba-beta",
-  "generatedAt": "2026-12-19T17:43:06.179494+00:00",
-  "revision": "bd8450ccba93c5e6ebd6615ac275aebf6283c730ecb628abe74532e1436cd1f5",
+  "generatedAt": "2026-12-19T20:15:01.735229+00:00",
+  "revision": "66e8b797513812a766e42030b9f40aa74413db17c7a1337c034f72f9c5077292",
   "counties": [
     "FL-12109",
     "FL-12035",
@@ -39119,6 +39119,334 @@
           "checkedAt": "2026-12-19T17:36:07.093411+00:00"
         }
       ]
+    },
+    {
+      "projectId": "SJC-BP-12512133",
+      "title": "Ponte Vedra Breakers — Condominium Renovation",
+      "type": "Commercial Building Permit",
+      "status": "County permit: Open; construction activity not independently verified",
+      "plannedYear": "Not provided",
+      "latitude": 30.21653205277682,
+      "longitude": -81.37101748175922,
+      "details": "Interior Renovation\nSite: 621 PONTE VEDRA BLVD UNIT 621 B. Permit 12512133. County permit parcel 0614850010. Permit lists Unit 621 B; county address site lists Unit B at 621 Ponte Vedra Boulevard within the exact permit parcel.",
+      "schedule": "Permit issued 2025-10-03; physical work dates and expected completion not verified.",
+      "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12512133&PopUp=1",
+      "countyID": "FL-12109",
+      "reviewOnly": true,
+      "publicationAllowed": false,
+      "locationPrecision": "estimated",
+      "projectHorizon": "unknown",
+      "locationSourceKind": "County permit parcel and official site geometry",
+      "locationSourceRef": "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Address_Sites/FeatureServer/0/query?f=json&where=hsnum%3D621&outFields=address%2Cfulladdress%2Csiteid%2Cunit%2Cunit_type%2Croadname&returnGeometry=true&outSR=4326",
+      "locationEstimateBasis": "County unit B address point intersecting exact permit parcel. Representative address point; work footprint not surveyed.",
+      "locationEvidenceURLs": [
+        "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12512133&PopUp=1",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel/FeatureServer/0/query?where=pin+IN+%28%27061485+0010%27%29&outFields=pin%2Cprp_addr&returnGeometry=true&outSR=4326&f=json",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Address_Sites/FeatureServer/0/query?f=json&where=hsnum%3D621&outFields=address%2Cfulladdress%2Csiteid%2Cunit%2Cunit_type%2Croadname&returnGeometry=true&outSR=4326"
+      ],
+      "locationReviewedAt": "2026-12-19T20:15:00.468591+00:00",
+      "evidenceEvents": [
+        {
+          "date": "2025-10-03",
+          "kind": "Permit issued",
+          "summary": "County permit issuance; not a construction start or opening date.",
+          "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12512133&PopUp=1",
+          "checkedAt": "2026-12-19T20:15:00.468591+00:00"
+        }
+      ]
+    },
+    {
+      "projectId": "SJC-BP-12515199",
+      "title": "Stratford Mill — Building 5 Renovation",
+      "type": "Commercial Building Permit",
+      "status": "County permit: Open; construction activity not independently verified",
+      "plannedYear": "Not provided",
+      "latitude": 29.925360296501182,
+      "longitude": -81.40785253461661,
+      "details": "Stratford Mills Renovation Bldg. 5\nSite: 210 STRATFORD MILL BLVD BLDG 5. Permit 12515199. County permit parcel 0865300010. County plan-log and permit identify renovation of Building 5, 210 Stratford Mill Boulevard. The permit parcel contains the Stratford Mill community at 110 Stratford Mill Boulevard, verified by county GIS and the community’s published address. The exact Building 5 point has not been established. Marker represents the apartment community parcel area.",
+      "schedule": "Permit issued 2026-01-09; physical work dates and expected completion not verified.",
+      "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12515199&PopUp=1",
+      "countyID": "FL-12109",
+      "reviewOnly": true,
+      "publicationAllowed": false,
+      "locationPrecision": "estimated",
+      "projectHorizon": "unknown",
+      "locationSourceKind": "County permit parcel and official site geometry",
+      "locationSourceRef": "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel_Dissolve/FeatureServer/0/query?f=json&where=pin+IN+%28%270865300010%27%2C%27086530+0010%27%29&outFields=pin&returnGeometry=true&outSR=4326",
+      "locationEstimateBasis": "Representative interior point of the unique dissolved county permit parcel. Approximate property area; the specific work footprint has not been established.",
+      "locationEvidenceURLs": [
+        "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12515199&PopUp=1",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel/FeatureServer/0/query?where=pin+IN+%28%27086530+0010%27%29&outFields=pin%2Cprp_addr&returnGeometry=true&outSR=4326&f=json",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Address_Sites/FeatureServer/0/query?f=json&where=hsnum%3D210&outFields=address%2Cfulladdress%2Csiteid%2Cunit%2Cunit_type%2Croadname&returnGeometry=true&outSR=4326",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel_Dissolve/FeatureServer/0/query?f=json&where=pin+IN+%28%270865300010%27%2C%27086530+0010%27%29&outFields=pin&returnGeometry=true&outSR=4326",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Address_Sites/FeatureServer/0/query?f=json&where=UPPER%28roadname%29+LIKE+%27%25STRATFORD+MILL%25%27&outFields=address%2Cfulladdress%2Csiteid%2Cunit%2Cunit_type%2Croadname&returnGeometry=true&outSR=4326",
+        "https://webapp.sjcfl.us/WATSWebX/PlanLog/LogReg.aspx?Dt=12%2F17%2F2025",
+        "https://www.stratfordmill.com/Contact.aspx"
+      ],
+      "locationReviewedAt": "2026-12-19T20:15:00.468591+00:00",
+      "evidenceEvents": [
+        {
+          "date": "2026-01-09",
+          "kind": "Permit issued",
+          "summary": "County permit issuance; not a construction start or opening date.",
+          "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12515199&PopUp=1",
+          "checkedAt": "2026-12-19T20:15:00.468591+00:00"
+        }
+      ]
+    },
+    {
+      "projectId": "SJC-BP-12605650",
+      "title": "Pelican Inlet — Unit C-218 Bathroom Remodel",
+      "type": "Commercial Building Permit",
+      "status": "County permit: Open; construction activity not independently verified",
+      "plannedYear": "Not provided",
+      "latitude": 29.76294254836606,
+      "longitude": -81.25174829427388,
+      "details": "Larimer Bathroom Remodel\nSite: 7175 A1A S UNIT C-218. Permit 12605650. County permit parcel 1810800218. Exact permit parcel matches condominium GIS legal unit C-218 and the site street address.",
+      "schedule": "Permit issued 2026-06-24; physical work dates and expected completion not verified.",
+      "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12605650&PopUp=1",
+      "countyID": "FL-12109",
+      "reviewOnly": true,
+      "publicationAllowed": false,
+      "locationPrecision": "estimated",
+      "projectHorizon": "unknown",
+      "locationSourceKind": "County permit parcel and official site geometry",
+      "locationSourceRef": "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel_Condo/FeatureServer/0/query?f=json&where=strap+IN+%28%271810800218%27%2C%27181080+0218%27%2C%27181080-0218%27%29&outFields=strap%2Ccondo%2Cprp_addr%2Clegal_summary&returnGeometry=true&outSR=4326",
+      "locationEstimateBasis": "Representative interior point of the unique official condominium GIS polygon matched by exact permit parcel identifier. Estimated building area; unit and physical work footprint not surveyed.",
+      "locationEvidenceURLs": [
+        "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12605650&PopUp=1",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel/FeatureServer/0/query?where=pin+IN+%28%27181080+0218%27%29&outFields=pin%2Cprp_addr&returnGeometry=true&outSR=4326&f=json",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Address_Sites/FeatureServer/0/query?f=json&where=hsnum%3D7175&outFields=address%2Cfulladdress%2Csiteid%2Cunit%2Cunit_type%2Croadname&returnGeometry=true&outSR=4326",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel_Condo/FeatureServer/0/query?f=json&where=strap+IN+%28%271810800218%27%2C%27181080+0218%27%2C%27181080-0218%27%29&outFields=strap%2Ccondo%2Cprp_addr%2Clegal_summary&returnGeometry=true&outSR=4326"
+      ],
+      "locationReviewedAt": "2026-12-19T20:15:00.468591+00:00",
+      "evidenceEvents": [
+        {
+          "date": "2026-06-24",
+          "kind": "Permit issued",
+          "summary": "County permit issuance; not a construction start or opening date.",
+          "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12605650&PopUp=1",
+          "checkedAt": "2026-12-19T20:15:00.468591+00:00"
+        }
+      ]
+    },
+    {
+      "projectId": "SJC-BP-12611907",
+      "title": "Pelican Inlet — Unit A-203 Renovation",
+      "type": "Commercial Building Permit",
+      "status": "County permit: Open; construction activity not independently verified",
+      "plannedYear": "Not provided",
+      "latitude": 29.762032952749582,
+      "longitude": -81.25256256874613,
+      "details": "Pelican Inlet A203\nSite: 7175 A1A S UNIT A203. Permit 12611907. County permit parcel 1810800203. Exact permit parcel matches condominium GIS legal unit A-203 and site street address.",
+      "schedule": "Permit issued 2026-10-16; physical work dates and expected completion not verified.",
+      "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12611907&PopUp=1",
+      "countyID": "FL-12109",
+      "reviewOnly": true,
+      "publicationAllowed": false,
+      "locationPrecision": "estimated",
+      "projectHorizon": "unknown",
+      "locationSourceKind": "County permit parcel and official site geometry",
+      "locationSourceRef": "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel_Condo/FeatureServer/0/query?f=json&where=strap+IN+%28%271810800203%27%2C%27181080+0203%27%2C%27181080-0203%27%29&outFields=strap%2Ccondo%2Cprp_addr%2Clegal_summary&returnGeometry=true&outSR=4326",
+      "locationEstimateBasis": "Representative interior point of the unique official condominium GIS polygon matched by exact permit parcel identifier. Estimated building area; unit and physical work footprint not surveyed.",
+      "locationEvidenceURLs": [
+        "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12611907&PopUp=1",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel/FeatureServer/0/query?where=pin+IN+%28%27181080+0203%27%29&outFields=pin%2Cprp_addr&returnGeometry=true&outSR=4326&f=json",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Address_Sites/FeatureServer/0/query?f=json&where=hsnum%3D7175&outFields=address%2Cfulladdress%2Csiteid%2Cunit%2Cunit_type%2Croadname&returnGeometry=true&outSR=4326",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel_Condo/FeatureServer/0/query?f=json&where=strap+IN+%28%271810800203%27%2C%27181080+0203%27%2C%27181080-0203%27%29&outFields=strap%2Ccondo%2Cprp_addr%2Clegal_summary&returnGeometry=true&outSR=4326"
+      ],
+      "locationReviewedAt": "2026-12-19T20:15:00.468591+00:00",
+      "evidenceEvents": [
+        {
+          "date": "2026-10-16",
+          "kind": "Permit issued",
+          "summary": "County permit issuance; not a construction start or opening date.",
+          "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12611907&PopUp=1",
+          "checkedAt": "2026-12-19T20:15:00.468591+00:00"
+        }
+      ]
+    },
+    {
+      "projectId": "SJC-BP-12611888",
+      "title": "Summerhouse III — Condominium Renovation",
+      "type": "Commercial Building Permit",
+      "status": "County permit: Open; construction activity not independently verified",
+      "plannedYear": "Not provided",
+      "latitude": 29.718813419327688,
+      "longitude": -81.23261231556444,
+      "details": "Summerhouse Unit 341 Renovation\nSite: 8550 A1A S UNIT 341. Permit 12611888. County permit parcel 1865334241. Permit describes Unit 341; county condominium GIS legal description lists unit 34241 on the exact permit parcel. Both reference 8550 A1A South, Summerhouse III. Marker denotes the county condominium polygon area; unit designation discrepancy remains unresolved.",
+      "schedule": "Permit issued 2026-10-16; physical work dates and expected completion not verified.",
+      "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12611888&PopUp=1",
+      "countyID": "FL-12109",
+      "reviewOnly": true,
+      "publicationAllowed": false,
+      "locationPrecision": "estimated",
+      "projectHorizon": "unknown",
+      "locationSourceKind": "County permit parcel and official site geometry",
+      "locationSourceRef": "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel_Condo/FeatureServer/0/query?f=json&where=strap+IN+%28%271865334241%27%2C%27186533+4241%27%2C%27186533-4241%27%29&outFields=strap%2Ccondo%2Cprp_addr%2Clegal_summary&returnGeometry=true&outSR=4326",
+      "locationEstimateBasis": "Representative interior point of the unique official condominium GIS polygon matched by exact permit parcel identifier. Estimated building area; unit and physical work footprint not surveyed.",
+      "locationEvidenceURLs": [
+        "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12611888&PopUp=1",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel/FeatureServer/0/query?where=pin+IN+%28%27186533+4241%27%29&outFields=pin%2Cprp_addr&returnGeometry=true&outSR=4326&f=json",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Address_Sites/FeatureServer/0/query?f=json&where=hsnum%3D8550&outFields=address%2Cfulladdress%2Csiteid%2Cunit%2Cunit_type%2Croadname&returnGeometry=true&outSR=4326",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel_Condo/FeatureServer/0/query?f=json&where=strap+IN+%28%271865334241%27%2C%27186533+4241%27%2C%27186533-4241%27%29&outFields=strap%2Ccondo%2Cprp_addr%2Clegal_summary&returnGeometry=true&outSR=4326"
+      ],
+      "locationReviewedAt": "2026-12-19T20:15:00.468591+00:00",
+      "evidenceEvents": [
+        {
+          "date": "2026-10-16",
+          "kind": "Permit issued",
+          "summary": "County permit issuance; not a construction start or opening date.",
+          "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12611888&PopUp=1",
+          "checkedAt": "2026-12-19T20:15:00.468591+00:00"
+        }
+      ]
+    },
+    {
+      "projectId": "SJC-BP-12612971",
+      "title": "Sand Dollar I — Unit 202 Bathroom Renovation",
+      "type": "Commercial Building Permit",
+      "status": "County permit: Open; construction activity not independently verified",
+      "plannedYear": "Not provided",
+      "latitude": 29.737914195518705,
+      "longitude": -81.24094079666759,
+      "details": "7990 A1A S Unit 202 Bathroom Renovation\nSite: 7990 A1A S UNIT 202. Permit 12612971. County permit parcel 1861900202. Permit lists 7990 A1A South Unit 202; county condominium GIS lists 7980 A1A South, legal Unit 202, on the exact permit parcel. County 2023 compliance report identifies Sand Dollar complex at 7980–8000 A1A South. Marker represents the exact county condominium parcel.",
+      "schedule": "Permit issued 2026-11-13; physical work dates and expected completion not verified.",
+      "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12612971&PopUp=1",
+      "countyID": "FL-12109",
+      "reviewOnly": true,
+      "publicationAllowed": false,
+      "locationPrecision": "estimated",
+      "projectHorizon": "unknown",
+      "locationSourceKind": "County permit parcel and official site geometry",
+      "locationSourceRef": "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel_Condo/FeatureServer/0/query?f=json&where=strap+IN+%28%271861900202%27%2C%27186190+0202%27%2C%27186190-0202%27%29&outFields=strap%2Ccondo%2Cprp_addr%2Clegal_summary&returnGeometry=true&outSR=4326",
+      "locationEstimateBasis": "Representative interior point of the unique official condominium GIS polygon matched by exact permit parcel identifier. Estimated building area; unit and physical work footprint not surveyed.",
+      "locationEvidenceURLs": [
+        "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12612971&PopUp=1",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel/FeatureServer/0/query?where=pin+IN+%28%27186190+0202%27%29&outFields=pin%2Cprp_addr&returnGeometry=true&outSR=4326&f=json",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Address_Sites/FeatureServer/0/query?f=json&where=hsnum%3D7990&outFields=address%2Cfulladdress%2Csiteid%2Cunit%2Cunit_type%2Croadname&returnGeometry=true&outSR=4326",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel_Condo/FeatureServer/0/query?f=json&where=strap+IN+%28%271861900202%27%2C%27186190+0202%27%2C%27186190-0202%27%29&outFields=strap%2Ccondo%2Cprp_addr%2Clegal_summary&returnGeometry=true&outSR=4326",
+        "https://www.sjcfl.us/wp-content/uploads/2024/09/2023_sjc_annual_compliance_report-combined.pdf#page=73"
+      ],
+      "locationReviewedAt": "2026-12-19T20:15:00.468591+00:00",
+      "evidenceEvents": [
+        {
+          "date": "2026-11-13",
+          "kind": "Permit issued",
+          "summary": "County permit issuance; not a construction start or opening date.",
+          "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12612971&PopUp=1",
+          "checkedAt": "2026-12-19T20:15:00.468591+00:00"
+        }
+      ]
+    },
+    {
+      "projectId": "SJC-BP-12613643",
+      "title": "Devil’s Elbow — Bait Shop Rebuild",
+      "type": "Commercial Building Permit",
+      "status": "County permit: Open; construction activity not independently verified",
+      "plannedYear": "Not provided",
+      "latitude": 29.753562477386687,
+      "longitude": -81.2487333509718,
+      "details": "Re-Build Baitshop over existing concrete\nSite: 7507 A1A S. Permit 12613643. County permit parcel 1854000000. Two county address points match 7507 A1A South within parcel 185400-0000; the dissolved official parcel geometry establishes a single representative property area. Resort website confirms the bait shop is located at 7507 A1A South. Exact shop footprint not established.",
+      "schedule": "Permit issued 2026-12-02; physical work dates and expected completion not verified.",
+      "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12613643&PopUp=1",
+      "countyID": "FL-12109",
+      "reviewOnly": true,
+      "publicationAllowed": false,
+      "locationPrecision": "estimated",
+      "projectHorizon": "unknown",
+      "locationSourceKind": "County permit parcel and official site geometry",
+      "locationSourceRef": "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel_Dissolve/FeatureServer/0/query?f=json&where=pin+IN+%28%271854000000%27%2C%27185400+0000%27%29&outFields=pin&returnGeometry=true&outSR=4326",
+      "locationEstimateBasis": "Representative interior point of the unique dissolved county permit parcel. Approximate property area; the specific work footprint has not been established.",
+      "locationEvidenceURLs": [
+        "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12613643&PopUp=1",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel/FeatureServer/0/query?where=pin+IN+%28%27185400+0000%27%29&outFields=pin%2Cprp_addr&returnGeometry=true&outSR=4326&f=json",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Address_Sites/FeatureServer/0/query?f=json&where=hsnum%3D7507&outFields=address%2Cfulladdress%2Csiteid%2Cunit%2Cunit_type%2Croadname&returnGeometry=true&outSR=4326",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel_Dissolve/FeatureServer/0/query?f=json&where=pin+IN+%28%271854000000%27%2C%27185400+0000%27%29&outFields=pin&returnGeometry=true&outSR=4326",
+        "https://devilselbowfishingresort.com/boat-rentals/"
+      ],
+      "locationReviewedAt": "2026-12-19T20:15:00.468591+00:00",
+      "evidenceEvents": [
+        {
+          "date": "2026-12-02",
+          "kind": "Permit issued",
+          "summary": "County permit issuance; not a construction start or opening date.",
+          "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12613643&PopUp=1",
+          "checkedAt": "2026-12-19T20:15:00.468591+00:00"
+        }
+      ]
+    },
+    {
+      "projectId": "SJC-BP-12613351",
+      "title": "Seaside of Vilano — Unit 3 Condominium Renovation",
+      "type": "Commercial Building Permit",
+      "status": "County permit: Open; construction activity not independently verified",
+      "plannedYear": "Not provided",
+      "latitude": 29.93274787361977,
+      "longitude": -81.29808777170486,
+      "details": "Condo/Bathroom Reno\nSite: 3385 N COASTAL HWY UNIT 3. Permit 12613351. County permit parcel 1426560030. Exact permit parcel matches condominium GIS legal Unit 3, 3385 Coastal Highway, Seaside of Vilano. Permit includes north directional prefix; GIS parcel address omits it.",
+      "schedule": "Permit issued 2026-12-04; physical work dates and expected completion not verified.",
+      "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12613351&PopUp=1",
+      "countyID": "FL-12109",
+      "reviewOnly": true,
+      "publicationAllowed": false,
+      "locationPrecision": "estimated",
+      "projectHorizon": "unknown",
+      "locationSourceKind": "County permit parcel and official site geometry",
+      "locationSourceRef": "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel_Condo/FeatureServer/0/query?f=json&where=strap+IN+%28%271426560030%27%2C%27142656+0030%27%2C%27142656-0030%27%29&outFields=strap%2Ccondo%2Cprp_addr%2Clegal_summary&returnGeometry=true&outSR=4326",
+      "locationEstimateBasis": "Representative interior point of the unique official condominium GIS polygon matched by exact permit parcel identifier. Estimated building area; unit and physical work footprint not surveyed.",
+      "locationEvidenceURLs": [
+        "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12613351&PopUp=1",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel/FeatureServer/0/query?where=pin+IN+%28%27142656+0030%27%29&outFields=pin%2Cprp_addr&returnGeometry=true&outSR=4326&f=json",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Address_Sites/FeatureServer/0/query?f=json&where=hsnum%3D3385&outFields=address%2Cfulladdress%2Csiteid%2Cunit%2Cunit_type%2Croadname&returnGeometry=true&outSR=4326",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel_Condo/FeatureServer/0/query?f=json&where=strap+IN+%28%271426560030%27%2C%27142656+0030%27%2C%27142656-0030%27%29&outFields=strap%2Ccondo%2Cprp_addr%2Clegal_summary&returnGeometry=true&outSR=4326"
+      ],
+      "locationReviewedAt": "2026-12-19T20:15:00.468591+00:00",
+      "evidenceEvents": [
+        {
+          "date": "2026-12-04",
+          "kind": "Permit issued",
+          "summary": "County permit issuance; not a construction start or opening date.",
+          "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12613351&PopUp=1",
+          "checkedAt": "2026-12-19T20:15:00.468591+00:00"
+        }
+      ]
+    },
+    {
+      "projectId": "SJC-BP-12613706",
+      "title": "Summerhouse II — Condominium Renovation",
+      "type": "Commercial Building Permit",
+      "status": "County permit: Open; construction activity not independently verified",
+      "plannedYear": "Not provided",
+      "latitude": 29.72053012493342,
+      "longitude": -81.23293744767733,
+      "details": "Summerhouse Unit 209 Renovation\nSite: 8550 A1A S BLDG 6. Permit 12613706. County permit parcel 1865320129. Permit description identifies Unit 209, Building 6; county condominium GIS legal description lists unit 2129 on the exact permit parcel at 8550 A1A South, Summerhouse II. Marker denotes county condominium polygon area; unit designation discrepancy remains unresolved.",
+      "schedule": "Permit issued 2026-12-04; physical work dates and expected completion not verified.",
+      "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12613706&PopUp=1",
+      "countyID": "FL-12109",
+      "reviewOnly": true,
+      "publicationAllowed": false,
+      "locationPrecision": "estimated",
+      "projectHorizon": "unknown",
+      "locationSourceKind": "County permit parcel and official site geometry",
+      "locationSourceRef": "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel_Condo/FeatureServer/0/query?f=json&where=strap+IN+%28%271865320129%27%2C%27186532+0129%27%2C%27186532-0129%27%29&outFields=strap%2Ccondo%2Cprp_addr%2Clegal_summary&returnGeometry=true&outSR=4326",
+      "locationEstimateBasis": "Representative interior point of the unique official condominium GIS polygon matched by exact permit parcel identifier. Estimated building area; unit and physical work footprint not surveyed.",
+      "locationEvidenceURLs": [
+        "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12613706&PopUp=1",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel/FeatureServer/0/query?where=pin+IN+%28%27186532+0129%27%29&outFields=pin%2Cprp_addr&returnGeometry=true&outSR=4326&f=json",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Address_Sites/FeatureServer/0/query?f=json&where=hsnum%3D8550&outFields=address%2Cfulladdress%2Csiteid%2Cunit%2Cunit_type%2Croadname&returnGeometry=true&outSR=4326",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel_Condo/FeatureServer/0/query?f=json&where=strap+IN+%28%271865320129%27%2C%27186532+0129%27%2C%27186532-0129%27%29&outFields=strap%2Ccondo%2Cprp_addr%2Clegal_summary&returnGeometry=true&outSR=4326"
+      ],
+      "locationReviewedAt": "2026-12-19T20:15:00.468591+00:00",
+      "evidenceEvents": [
+        {
+          "date": "2026-12-04",
+          "kind": "Permit issued",
+          "summary": "County permit issuance; not a construction start or opening date.",
+          "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12613706&PopUp=1",
+          "checkedAt": "2026-12-19T20:15:00.468591+00:00"
+        }
+      ]
     }
   ],
   "researchProjects": [
@@ -39897,42 +40225,6 @@
       ]
     },
     {
-      "projectId": "SJC-BP-12611907",
-      "title": "Pelican Inlet A203",
-      "status": "County permit: Open; physical work not independently verified",
-      "summary": "Pelican Inlet A203 Site: 7175 A1A S UNIT A203. Permit issued 2026-10-16.",
-      "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12611907&PopUp=1",
-      "checkedAt": "2026-11-29T18:52:44.732720+00:00",
-      "locationStatus": "Not mapped: Parcel absent or multiple distinct geometries",
-      "evidenceEvents": [
-        {
-          "date": "2026-10-16",
-          "kind": "Permit issued",
-          "summary": "County permit issuance; not a construction start or opening date.",
-          "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12611907&PopUp=1",
-          "checkedAt": "2026-11-29T18:52:44.732720+00:00"
-        }
-      ]
-    },
-    {
-      "projectId": "SJC-BP-12611888",
-      "title": "Summerhouse Unit 341 Renovation",
-      "status": "County permit: Open; physical work not independently verified",
-      "summary": "Summerhouse Unit 341 Renovation Site: 8550 A1A S UNIT 341. Permit issued 2026-10-16.",
-      "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12611888&PopUp=1",
-      "checkedAt": "2026-11-29T18:52:44.732720+00:00",
-      "locationStatus": "Not mapped: Parcel absent or multiple distinct geometries",
-      "evidenceEvents": [
-        {
-          "date": "2026-10-16",
-          "kind": "Permit issued",
-          "summary": "County permit issuance; not a construction start or opening date.",
-          "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12611888&PopUp=1",
-          "checkedAt": "2026-11-29T18:52:44.732720+00:00"
-        }
-      ]
-    },
-    {
       "projectId": "SJC-BP-12612811",
       "title": "Stoney Condo Unit A404",
       "status": "County permit: Certificate Completion; physical work not independently verified",
@@ -39946,24 +40238,6 @@
           "kind": "Permit issued",
           "summary": "County permit issuance; not a construction start or opening date.",
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12612811&PopUp=1",
-          "checkedAt": "2026-12-10T01:04:37.428522+00:00"
-        }
-      ]
-    },
-    {
-      "projectId": "SJC-BP-12612971",
-      "title": "Sand Dollar I Condo Bathroom Renovation Unit 202",
-      "status": "County permit: Open; physical work not independently verified",
-      "summary": "7990 A1A S Unit 202 Bathroom Renovation Site: 7990 A1A S UNIT 202. Permit issued 2026-11-13.",
-      "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12612971&PopUp=1",
-      "checkedAt": "2026-12-10T01:04:37.428522+00:00",
-      "locationStatus": "Not mapped: Parcel absent or multiple distinct geometries",
-      "evidenceEvents": [
-        {
-          "date": "2026-11-13",
-          "kind": "Permit issued",
-          "summary": "County permit issuance; not a construction start or opening date.",
-          "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12612971&PopUp=1",
           "checkedAt": "2026-12-10T01:04:37.428522+00:00"
         }
       ]
@@ -40468,24 +40742,6 @@
           "kind": "Permit issued",
           "summary": "County permit issuance; not a construction start or opening date.",
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12606998&PopUp=1",
-          "checkedAt": "2026-11-29T18:52:44.732720+00:00"
-        }
-      ]
-    },
-    {
-      "projectId": "SJC-BP-12605650",
-      "title": "Larimer Bathroom Remodel",
-      "status": "County permit: Open; physical work not independently verified",
-      "summary": "Larimer Bathroom Remodel Site: 7175 A1A S UNIT C-218. Permit issued 2026-06-24.",
-      "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12605650&PopUp=1",
-      "checkedAt": "2026-11-29T18:52:44.732720+00:00",
-      "locationStatus": "Not mapped: Parcel absent or multiple distinct geometries",
-      "evidenceEvents": [
-        {
-          "date": "2026-06-24",
-          "kind": "Permit issued",
-          "summary": "County permit issuance; not a construction start or opening date.",
-          "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12605650&PopUp=1",
           "checkedAt": "2026-11-29T18:52:44.732720+00:00"
         }
       ]
@@ -41751,24 +42007,6 @@
       ]
     },
     {
-      "projectId": "SJC-BP-12613643",
-      "title": "Devils Elbow Baitshop",
-      "status": "County permit: Open; physical work not independently verified",
-      "summary": "Re-Build Baitshop over existing concrete Site: 7507 A1A S. Permit issued 2026-12-02.",
-      "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12613643&PopUp=1",
-      "checkedAt": "2026-12-10T01:04:37.428522+00:00",
-      "locationStatus": "Not mapped: Parcel absent or multiple distinct geometries",
-      "evidenceEvents": [
-        {
-          "date": "2026-12-02",
-          "kind": "Permit issued",
-          "summary": "County permit issuance; not a construction start or opening date.",
-          "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12613643&PopUp=1",
-          "checkedAt": "2026-12-10T01:04:37.428522+00:00"
-        }
-      ]
-    },
-    {
       "projectId": "SJC-BP-12601031",
       "title": "Closet Factory Interior Build Out (Suite 113)",
       "status": "County permit: Certificate Occupancy; physical work not independently verified",
@@ -42165,42 +42403,6 @@
       ]
     },
     {
-      "projectId": "SJC-BP-12613351",
-      "title": "Reese Condo Renovation",
-      "status": "County permit: Open; physical work not independently verified",
-      "summary": "Condo/Bathroom Reno Site: 3385 N COASTAL HWY UNIT 3. Permit issued 2026-12-04.",
-      "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12613351&PopUp=1",
-      "checkedAt": "2026-12-10T01:04:37.428522+00:00",
-      "locationStatus": "Not mapped: Parcel absent or multiple distinct geometries",
-      "evidenceEvents": [
-        {
-          "date": "2026-12-04",
-          "kind": "Permit issued",
-          "summary": "County permit issuance; not a construction start or opening date.",
-          "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12613351&PopUp=1",
-          "checkedAt": "2026-12-10T01:04:37.428522+00:00"
-        }
-      ]
-    },
-    {
-      "projectId": "SJC-BP-12613706",
-      "title": "Summerhouse Unit 209 Renovation",
-      "status": "County permit: Open; physical work not independently verified",
-      "summary": "Summerhouse Unit 209 Renovation Site: 8550 A1A S BLDG 6. Permit issued 2026-12-04.",
-      "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12613706&PopUp=1",
-      "checkedAt": "2026-12-10T01:04:37.428522+00:00",
-      "locationStatus": "Not mapped: Parcel absent or multiple distinct geometries",
-      "evidenceEvents": [
-        {
-          "date": "2026-12-04",
-          "kind": "Permit issued",
-          "summary": "County permit issuance; not a construction start or opening date.",
-          "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12613706&PopUp=1",
-          "checkedAt": "2026-12-10T01:04:37.428522+00:00"
-        }
-      ]
-    },
-    {
       "projectId": "SJC-BP-12600870",
       "title": "COMMERCIAL RENOVATION — 65 VILLAGE DEL PRADO CIR",
       "status": "County permit: Certificate Completion; physical work not independently verified",
@@ -42412,24 +42614,6 @@
           "kind": "Permit issued",
           "summary": "County permit issuance; not a construction start or opening date.",
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12513552&PopUp=1",
-          "checkedAt": "2026-12-05T18:52:24.732742+00:00"
-        }
-      ]
-    },
-    {
-      "projectId": "SJC-BP-12515199",
-      "title": "Stratford Mills Renovation Bldg. 5 (24 Units)",
-      "status": "County permit: Open; physical work not independently verified",
-      "summary": "Stratford Mills Renovation Bldg. 5 Site: 210 STRATFORD MILL BLVD BLDG 5. Permit issued 2026-01-09.",
-      "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12515199&PopUp=1",
-      "checkedAt": "2026-12-05T18:52:24.732742+00:00",
-      "locationStatus": "Not mapped: Parcel absent or multiple distinct geometries",
-      "evidenceEvents": [
-        {
-          "date": "2026-01-09",
-          "kind": "Permit issued",
-          "summary": "County permit issuance; not a construction start or opening date.",
-          "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12515199&PopUp=1",
           "checkedAt": "2026-12-05T18:52:24.732742+00:00"
         }
       ]
@@ -43222,24 +43406,6 @@
           "kind": "Permit issued",
           "summary": "County permit issuance; not a construction start or opening date.",
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12511708&PopUp=1",
-          "checkedAt": "2026-12-08T22:00:42.713809+00:00"
-        }
-      ]
-    },
-    {
-      "projectId": "SJC-BP-12512133",
-      "title": "Walden Condo Renovation Unit 621 B",
-      "status": "County permit: Open; physical work not independently verified",
-      "summary": "Interior Renovation Site: 621 PONTE VEDRA BLVD UNIT 621 B. Permit issued 2025-10-03.",
-      "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12512133&PopUp=1",
-      "checkedAt": "2026-12-08T22:00:42.713809+00:00",
-      "locationStatus": "Not mapped: Permit and parcel site addresses differ",
-      "evidenceEvents": [
-        {
-          "date": "2025-10-03",
-          "kind": "Permit issued",
-          "summary": "County permit issuance; not a construction start or opening date.",
-          "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12512133&PopUp=1",
           "checkedAt": "2026-12-08T22:00:42.713809+00:00"
         }
       ]
