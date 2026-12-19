@@ -339,8 +339,15 @@ def run(county, out, state_dir, history_years=1):
         if not budget():break
         try:
             enrich_register(s,row)
+            if county['id']=='FL-12109' and budget():
+                from bba_register_coverage import project_data_review
+                try:
+                    row['project_data']=project_data_review(s,row)
+                    row.pop('project_data_error',None)
+                except Exception as e:
+                    row['project_data_error']=str(e)[:180]
             prior=detail_state.get(row['id'],{})
-            data={k:row[k] for k in ('description','detail_heading','related_records','clearance_ids','source_urls','detail_checked_at') if k in row}
+            data={k:row[k] for k in ('description','detail_heading','related_records','clearance_ids','source_urls','detail_checked_at','project_data','project_data_error') if k in row}
             updated={'updated':row.get('application_updated'),'checked':STAMP,'data':data}
             if prior.get('data',{}).get('clearance_ids')==row['clearance_ids'] and prior.get('clearance_checked'):
                 updated['clearance_checked']=prior['clearance_checked']

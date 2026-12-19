@@ -8,6 +8,38 @@ from bba_display_policy import disposition
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def project_data_review(session, row):
+    """Read exact application parcel references from the separate county project-data page."""
+    from bs4 import BeautifulSoup
+    from sjc_permits import pin_id
+    from urllib.parse import urlencode, urlparse, parse_qs
+
+    params = {'ApplType': row['record_type'], 'ApplNum': row['record_number']}
+    url = 'https://webapp.sjcfl.us/CSubmitalWeb/ProjData.aspx?' + urlencode(params)
+    response = session.get(url, timeout=35)
+    response.raise_for_status()
+    parsed = urlparse(response.url)
+    if (parsed.scheme != 'https' or parsed.hostname != 'webapp.sjcfl.us'
+            or parsed.path != '/CSubmitalWeb/ProjData.aspx'
+            or parse_qs(parsed.query) != {key: [value] for key, value in params.items()}):
+        raise ValueError('Project data identity URL mismatch')
+    soup = BeautifulSoup(response.text, 'html.parser')
+
+    def value(key):
+        node = soup.find(id='ContentPlaceHolder1_' + key)
+        return (node.get('value', '') or node.get_text(' ', strip=True)).strip() if node else ''
+
+    name = value('txtProjName')
+    if not name or ' '.join(name.split()).casefold() != ' '.join(row['title'].split()).casefold():
+        raise ValueError('Project data name does not match register')
+    grid = soup.find(id='ContentPlaceHolder1_gdvParcels')
+    parcels = sorted({pin_id(a.get_text(' ', strip=True))
+                      for a in grid.select('a[id*="_Parcel_"]')}) if grid else []
+    return dict(sourceURL=url, projectName=name, address=value('txtAddr'),
+                location=value('txtLOC'), description=value('txtProjDesc'),
+                parcelIDs=parcels, publicationAllowed=False)
+
+
 def clearance_review(client, row, reference):
     from bs4 import BeautifulSoup
     from bba_permit_crosscheck import CLEARANCE, check_permit
@@ -89,6 +121,8 @@ def audit(records, channels):
                                            for name, (ids, _) in indexes.items()},
                              clearanceIDs=row.get('clearance_ids', []),
                              clearanceChecks=row.get('clearance_checks', []),
+                             projectData=row.get('project_data'),
+                             projectDataError=row.get('project_data_error'),
                              channelCoverage=coverage, applicationDisposition=terminal,
                              priority='construction-plan' if typ in {'COMM', 'CGCP', 'MODCP', 'SUBCON'} else 'planning',
                              followup=['Check linked construction permits and inspections',

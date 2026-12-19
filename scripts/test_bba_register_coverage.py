@@ -1,6 +1,6 @@
 import unittest
 from unittest.mock import Mock
-from bba_register_coverage import audit, clearance_review
+from bba_register_coverage import audit, clearance_review, project_data_review
 
 
 class RegisterCoverageTests(unittest.TestCase):
@@ -41,3 +41,21 @@ class RegisterCoverageTests(unittest.TestCase):
         self.assertIn('125 Arbor Wood', result['address'])
         with self.assertRaises(ValueError):
             clearance_review(client, dict(record_type='COMM', record_number='2026000008'), 'C2026-3356')
+
+    def test_project_data_requires_identity_and_parcel_link(self):
+        session = Mock()
+        response=session.get.return_value
+        response.url='https://webapp.sjcfl.us/CSubmitalWeb/ProjData.aspx?ApplType=COMM&ApplNum=2026000076'
+        response.text="""
+            <input id="ContentPlaceHolder1_txtProjName" value="Silverleaf Corner Shoppes">
+            <table id="ContentPlaceHolder1_gdvParcels">
+              <tr><td><a id="ContentPlaceHolder1_gdvParcels_Parcel_0">026920-0013</a></td></tr>
+            </table>
+        """
+        row=dict(record_type='COMM', record_number='2026000076', title='Silverleaf Corner Shoppes')
+        result=project_data_review(session,row)
+        self.assertEqual(result['parcelIDs'], ['0269200013'])
+        self.assertFalse(result['publicationAllowed'])
+        row['title']='Different project'
+        with self.assertRaises(ValueError):
+            project_data_review(session,row)
