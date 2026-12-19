@@ -16,7 +16,9 @@
           "MAJMOD",
           "PUD",
           "REZ",
-          "COMM"
+          "COMM",
+          "SUBCON",
+          "PLAT"
         ],
         "history_start": 1998
       },
@@ -32,13 +34,15 @@
         "news4jax.com",
         "staugustine.com",
         "actionnewsjax.com",
-        "firstcoastnews.com"
+        "firstcoastnews.com",
+        "jaxdailyrecord.com"
       ],
       "queries": [
         "St Johns County Florida clearing grading permit fire station",
         "Twin Creeks Beachwalk fire station Accolade",
         "CR 210 US 1 St Johns development construction",
-        "St Johns County capital improvement zoning utilities development"
+        "St Johns County capital improvement zoning utilities development",
+        "St Johns County Silverleaf Parkway CR 16A SR 16 construction site plan clearing grading"
       ],
       "coverage_gaps": [
         "Building permits outside the selected commercial pilot",
