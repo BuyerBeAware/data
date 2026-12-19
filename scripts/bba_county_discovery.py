@@ -334,7 +334,7 @@ def run(county, out, state_dir, history_years=1):
         if cached.get('updated')==row.get('application_updated') and cached.get('data'):
             row.update(cached['data'])
     eligible=[r for r in rows if r.get('record_number')]
-    eligible.sort(key=lambda r:('clearance_ids' in detail_state.get(r['id'],{}).get('data',{}) and detail_state.get(r['id'],{}).get('updated')==r.get('application_updated'),detail_state.get(r['id'],{}).get('checked',''),r['id']))
+    eligible.sort(key=lambda r:(bool(detail_state.get(r['id'],{}).get('data',{}).get('project_data')) and detail_state.get(r['id'],{}).get('updated')==r.get('application_updated'),detail_state.get(r['id'],{}).get('checked',''),r['id']))
     for row in eligible[:60]:
         if not budget():break
         try:

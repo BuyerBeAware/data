@@ -20,7 +20,7 @@ def project_data_review(session, row):
     response.raise_for_status()
     parsed = urlparse(response.url)
     if (parsed.scheme != 'https' or parsed.hostname != 'webapp.sjcfl.us'
-            or parsed.path != '/CSubmitalWeb/ProjData.aspx'
+            or parsed.path not in {'/CSubmitalWeb/ProjData.aspx', '/CSubmitalWeb/ProjData'}
             or parse_qs(parsed.query) != {key: [value] for key, value in params.items()}):
         raise ValueError('Project data identity URL mismatch')
     soup = BeautifulSoup(response.text, 'html.parser')
@@ -78,8 +78,13 @@ def clearance_review(client, row, reference):
 
 def audit(records, channels):
     indexes = {}
+    channel_links = {}
     for name, data in channels.items():
         rows = data if isinstance(data, list) else data['projects']
+        channel_links[name] = {}
+        for row in rows:
+            for related in row.get('relatedApplicationIDs', []):
+                channel_links[name].setdefault(related, set()).add(row['projectId'])
         indexes[name] = (
             {row['projectId'] for row in rows},
             {row['projectId']: row.get('disposition') for row in
@@ -117,7 +122,7 @@ def audit(records, channels):
                              applicationCreated=row.get('application_created'),
                              applicationUpdated=row.get('application_updated'),
                              linkedRecords=row.get('related_records', []),
-                             linkedMapIDs={name: sorted(links.get(identity, set()) & ids)
+                             linkedMapIDs={name: sorted((links.get(identity, set()) & ids) | channel_links[name].get(identity, set()))
                                            for name, (ids, _) in indexes.items()},
                              clearanceIDs=row.get('clearance_ids', []),
                              clearanceChecks=row.get('clearance_checks', []),
