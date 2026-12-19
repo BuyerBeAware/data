@@ -72,8 +72,10 @@ def run(root,artifacts):
     from bba_silverleaf_beta import apply_reviewed
     merged=apply_reviewed(merged,root,prior_output.get('displayExclusions',[])+base_changes.get('retirements',[])+changes.get('retirements',[]))
     research=legacy.get('researchProjects',[])
+    from bba_unmapped_beta import apply_reviewed as recover_addresses
+    merged,research=recover_addresses(merged,research,root,prior_output.get('displayExclusions',[])+base_changes.get('retirements',[])+changes.get('retirements',[]))
     output={'schemaVersion':1,'audience':'bba-beta','generatedAt':stamp,'revision':core.digest({'projects':merged,'researchProjects':research} if research else merged),
-        'counties':[core.SJC,core.FLAGLER,CLAY],'projects':merged,'researchProjects':legacy.get('researchProjects',[]),
+        'counties':[core.SJC,core.FLAGLER,CLAY],'projects':merged,'researchProjects':research,
         'coverage':{'scope':'Three-county beta v2; incomplete permit/work-date coverage. Unsupported evidence remains in review.','clayAccepted':len(incoming)}}
     if len(json.dumps(output,ensure_ascii=False).encode())>8_000_000:raise ValueError('Client feed byte limit exceeded')
     output=core.display_policy.apply_output(output,base_changes.get('retirements',[])+changes.get('retirements',[]),root=root,previous=prior_output)
