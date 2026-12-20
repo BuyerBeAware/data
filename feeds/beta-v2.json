@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "audience": "bba-beta",
-  "generatedAt": "2026-12-20T20:11:14.973727+00:00",
-  "revision": "af8b75bf8588312e152efdfdb75c0f183f901bcb5cb4aa0d247851e186563a25",
+  "generatedAt": "2026-12-20T20:11:45.244511+00:00",
+  "revision": "794b41a1d16df6ca140a4c385c2c3845be1b6dbda795b1d31c254f37ee3b2d94",
   "counties": [
     "FL-12109",
     "FL-12035",
@@ -15271,7 +15271,14 @@
       "projectHorizon": "unknown",
       "locationSourceRef": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?objectIds=517&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&outSR=4326&f=pjson",
       "agencyProjectPhase": "PreDesign",
-      "agencyPhaseStatus": "In Progress"
+      "agencyPhaseStatus": "In Progress",
+      "researchContext": "Timing verification: 2026-12-20 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-20T20:11:43.448478+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-capital:cd369ea6-73da-455d-829a-ea69c5018f81:518",
@@ -18166,7 +18173,14 @@
       "locationSourceKind": "Estimated representative project area; not a surveyed work footprint",
       "coordinateVerification": "official_project_area_estimate",
       "evidenceConfidence": "official_geometry_estimated_work_location",
-      "projectHorizon": "unknown"
+      "projectHorizon": "unknown",
+      "researchContext": "Timing verification: 2026-12-20 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-20T20:11:43.448478+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:flagler-development:35c0bab3-dbe3-4598-b2d0-1292afc4076d:99",
@@ -22736,10 +22750,10 @@
       "evidenceConfidence": "official_geometry_estimated_work_location",
       "projectHorizon": "unknown",
       "locationSourceRef": "https://services9.arcgis.com/pH6fw9gU2oojPvt8/arcgis/rest/services/Clay_County_Bonding_Projects_GIS_Viewer_WFL1/FeatureServer/3/query?objectIds=5&outFields=FID%2CId%2CProject%2CProjectNo%2CProject_Name&outSR=4326&f=pjson",
-      "researchContext": "Timing verification: 2026-12-15 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "researchContext": "Timing verification: 2026-12-20 — Construction timing still needs verification. Planning events are separate from construction schedules.",
       "timingVerificationSummary": {
         "state": "awaiting_ai_research",
-        "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+        "checkedAt": "2026-12-20T20:11:43.448478+00:00",
         "acceptedWorkClaims": 0,
         "conflicts": []
       }
@@ -41221,7 +41235,14 @@
       ],
       "locationReviewedAt": "2026-12-20T20:10:34.801829+00:00",
       "evidenceConfidence": "official_geometry_estimated_work_location",
-      "coordinateVerification": "official_project_area_estimate"
+      "coordinateVerification": "official_project_area_estimate",
+      "researchContext": "Timing verification: 2026-12-20 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-20T20:11:43.448478+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "Olive Land Farms",
@@ -43803,7 +43824,14 @@
       "coordinateVerification": "official_project_area_estimate",
       "evidenceConfidence": "official_geometry_estimated_work_location",
       "projectHorizon": "unknown",
-      "locationSourceRef": "https://maps.claycountygov.com/server/rest/services/EnerGov_CSS_Dev_Map/MapServer/26/query?objectIds=3174&outFields=OBJECTID%2CSOURCE%2CAMMENDED%2CORDINANCE_2&outSR=4326&f=pjson"
+      "locationSourceRef": "https://maps.claycountygov.com/server/rest/services/EnerGov_CSS_Dev_Map/MapServer/26/query?objectIds=3174&outFields=OBJECTID%2CSOURCE%2CAMMENDED%2CORDINANCE_2&outSR=4326&f=pjson",
+      "researchContext": "Timing verification: 2026-12-20 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-20T20:11:43.448478+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     }
   ],
   "researchProjects": [

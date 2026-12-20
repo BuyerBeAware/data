@@ -6,8 +6,8 @@
       "countyID": "FL-12019",
       "title": "2. County Road 209 from CR 315B to Highway 17",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
-      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
+      "checkedAt": "2026-12-20T20:11:43.448478+00:00",
+      "nextCheckAt": "2026-12-21T20:11:43.448478+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -6110,16 +6110,77 @@
         "SJC-BP-12508598",
         "12508598"
       ]
+    },
+    "FL-12019:clay-zoning-ordinances:PUD 26-0011:3174": {
+      "fingerprint": "8120c34245bba9c8db221db729055b1669c0433c554091b287ad6528f70315e0",
+      "countyID": "FL-12019",
+      "title": "Clay zoning record: PUD 26-0011",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-20T20:11:43.448478+00:00",
+      "nextCheckAt": "2026-12-21T20:11:43.448478+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:clay-zoning-ordinances:PUD 26-0011:3174",
+        "PUD 26-0011"
+      ]
+    },
+    "FL-12035:palm-coast-capital:8683a3fb-78d6-44b4-9de2-307f11a644fd:517": {
+      "fingerprint": "8eb4d1a0e2abdacf7fa0014e5e397b940f8ea16befcc04bc5c49642e150647a4",
+      "countyID": "FL-12035",
+      "title": "Burroughs Stormwater Park",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-20T20:11:43.448478+00:00",
+      "nextCheckAt": "2026-12-21T20:11:43.448478+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:8683a3fb-78d6-44b4-9de2-307f11a644fd:517",
+        "8683a3fb-78d6-44b4-9de2-307f11a644fd"
+      ]
+    },
+    "MCPR2026000030": {
+      "fingerprint": "8e1924be1cc34e0e6618c2f979e13735d0af4fbf356032b1757f8c1da64a564b",
+      "countyID": "FL-12109",
+      "title": "Marsh Harbor South",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-20T20:11:43.448478+00:00",
+      "nextCheckAt": "2026-12-21T20:11:43.448478+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "MCPR2026000030",
+        "MCPR 2026-30",
+        "MCPR 2026-030"
+      ]
+    },
+    "FL-12035:flagler-development:eaf7e96f-e22e-47c9-8713-1cf1d4f011f4:98": {
+      "fingerprint": "a6cacd1cedb93337b8ac5b0078bd409967103bd36f2e96b0df3c54705dc5eee1",
+      "countyID": "FL-12035",
+      "title": "Retreat at Town Center Phase 1",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-20T20:11:43.448478+00:00",
+      "nextCheckAt": "2026-12-21T20:11:43.448478+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:eaf7e96f-e22e-47c9-8713-1cf1d4f011f4:98",
+        "eaf7e96f-e22e-47c9-8713-1cf1d4f011f4"
+      ]
     }
   },
-  "generatedAt": "2026-12-20T17:48:06.603488+00:00",
+  "generatedAt": "2026-12-20T20:11:43.448478+00:00",
   "lastRun": {
     "aiRequested": false,
     "aiStatus": "not_requested",
     "aiProjectsAttempted": 0,
     "model": "gpt-4.1",
-    "selected": 25,
-    "processed": 25,
+    "selected": 5,
+    "processed": 5,
     "textSourcesChecked": 0,
     "structuredSourceChecks": [
       {
@@ -6129,7 +6190,7 @@
       }
     ],
     "outcomes": {
-      "awaiting_ai_research": 25
+      "awaiting_ai_research": 5
     },
     "mapCoordinatesChanged": 0,
     "policy": "No schedule is invented. Application events are separate from physical work; accepted work claims need exact identity and phase evidence."

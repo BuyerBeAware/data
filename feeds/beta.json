@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "audience": "bba-beta",
-  "generatedAt": "2026-12-20T20:10:34.801829+00:00",
-  "revision": "e9177fad9fdcadaec240b38f008b226ee63ab15d0b01f3bcb4d1ad670088b511",
+  "generatedAt": "2026-12-20T20:11:43.666266+00:00",
+  "revision": "9afcdd59946ad632c938953b923fcd0d3eddc2ec5d6400da1cd9c1fef2379ff4",
   "counties": [
     "FL-12109",
     "FL-12035"
@@ -15222,7 +15222,14 @@
       "projectHorizon": "unknown",
       "locationSourceRef": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?objectIds=517&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&outSR=4326&f=pjson",
       "agencyProjectPhase": "PreDesign",
-      "agencyPhaseStatus": "In Progress"
+      "agencyPhaseStatus": "In Progress",
+      "researchContext": "Timing verification: 2026-12-20 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-20T20:11:43.448478+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-capital:cd369ea6-73da-455d-829a-ea69c5018f81:518",
@@ -18117,7 +18124,14 @@
       "locationSourceKind": "Estimated representative project area; not a surveyed work footprint",
       "coordinateVerification": "official_project_area_estimate",
       "evidenceConfidence": "official_geometry_estimated_work_location",
-      "projectHorizon": "unknown"
+      "projectHorizon": "unknown",
+      "researchContext": "Timing verification: 2026-12-20 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-20T20:11:43.448478+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:flagler-development:35c0bab3-dbe3-4598-b2d0-1292afc4076d:99",
@@ -28985,7 +28999,14 @@
       ],
       "locationReviewedAt": "2026-12-20T20:10:34.801829+00:00",
       "evidenceConfidence": "official_geometry_estimated_work_location",
-      "coordinateVerification": "official_project_area_estimate"
+      "coordinateVerification": "official_project_area_estimate",
+      "researchContext": "Timing verification: 2026-12-20 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-20T20:11:43.448478+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "Olive Land Farms",
