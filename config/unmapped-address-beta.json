@@ -9343,6 +9343,53 @@
           "checkedAt": "2026-12-19T20:15:00.468591+00:00"
         }
       ]
+    },
+    {
+      "projectId": "SJC-BP-12609530",
+      "title": "Beachwalk Compass Hotel (Key Hotel)",
+      "type": "Commercial Building Permit",
+      "status": "County building permit issued; construction status unverified",
+      "plannedYear": "Not provided",
+      "latitude": 30.08050827621485,
+      "longitude": -81.4807727933667,
+      "details": "330 Beachwalk Shore Drive. County commercial approval COMM2025000084 is for a four-story, 65,117-square-foot hotel and associated infrastructure. County permit 12609530 issued on August 24, 2026. Address point intersects parcel 023700-0208. Building footprint and completion date unverified.",
+      "schedule": "Building permit issued August 24, 2026; physical construction dates and opening date unverified.",
+      "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12609530&PopUp=1",
+      "countyID": "FL-12109",
+      "reviewOnly": true,
+      "publicationAllowed": false,
+      "locationPrecision": "estimated",
+      "projectHorizon": "unknown",
+      "locationSourceKind": "Official county GIS address point",
+      "locationSourceRef": "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Address_Sites/FeatureServer/0/query?f=json&where=siteid%3D1223769&outFields=address%2Csiteid&returnGeometry=true&outSR=4326",
+      "locationEstimateBasis": "Exact permit site address matched to the unique unsuffixed county GIS address point 1223769; intersects parcel 023700-0208. Cottage address points were excluded. Marker represents the hotel address, not a surveyed footprint.",
+      "locationEvidenceURLs": [
+        "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12609530&PopUp=1",
+        "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2025000084&ApplType=COMM",
+        "https://webapp.sjcfl.us/WATSWebX/Clrsht/ClrshtStatus.aspx?Clrsht=C2025-005513",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Address_Sites/FeatureServer/0/query?f=json&where=siteid%3D1223769&outFields=address%2Csiteid&returnGeometry=true&outSR=4326",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel/FeatureServer/0/query?f=json&geometry=-81.4807727933667%2C30.08050827621485&geometryType=esriGeometryPoint&inSR=4326&outFields=pin%2Cprp_addr&returnGeometry=false"
+      ],
+      "locationReviewedAt": "2026-12-20T19:01:41.773938+00:00",
+      "relatedApplicationIDs": [
+        "COMM2025000084"
+      ],
+      "evidenceEvents": [
+        {
+          "date": "2025-12-23",
+          "kind": "Commercial application approved",
+          "summary": "County commercial project review approved for four-story hotel.",
+          "sourceURL": "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2025000084&ApplType=COMM",
+          "checkedAt": "2026-12-20T19:01:41.773938+00:00"
+        },
+        {
+          "date": "2026-08-24",
+          "kind": "Permit issued",
+          "summary": "County building permit issuance; physical progress unverified.",
+          "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12609530&PopUp=1",
+          "checkedAt": "2026-12-20T19:01:41.773938+00:00"
+        }
+      ]
     }
   ],
   "alreadyRepresented": [
