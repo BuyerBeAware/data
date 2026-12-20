@@ -144,10 +144,10 @@ def publish(root,ledger):
         old=json.loads(target.read_text());rows=policy.enrich(old['projects'],ledger,config);core.validate(rows)
         if [(r['projectId'],r['latitude'],r['longitude']) for r in rows]!=[(r['projectId'],r['latitude'],r['longitude']) for r in old['projects']]:raise ValueError('Pin mutation rejected')
         new=dict(old,projects=rows,generatedAt=datetime.now(timezone.utc).isoformat())
-        new['revision']=core.digest({'projects':rows,'researchProjects':old.get('researchProjects',[])} if old.get('researchProjects') else rows)
+        new=core.display_policy.apply_output(new,root=root,previous=old)
         core.write(root/'feeds'/history/(old['revision']+'.json'),old)
         core.write(root/'feeds'/history/(new['revision']+'.json'),new);core.write(target,new)
-        changed[name]=len(rows)
+        changed[name]=len(new["projects"])
     return changed
 
 
