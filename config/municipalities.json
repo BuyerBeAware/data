@@ -15,7 +15,14 @@
     "search_domains": [
       "citystaug.com",
       "staugustinefl.new.swagit.com"
-    ]
+    ],
+    "civicclerk": {
+      "api": "https://staugustinefl.api.civicclerk.com/v1",
+      "category_ids": [
+        29
+      ],
+      "authority_page": "https://www.citystaug.com/1059/Agendas-and-Minutes"
+    }
   },
   {
     "id": "FL-12109-st-augustine-beach",

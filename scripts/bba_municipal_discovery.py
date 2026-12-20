@@ -12,8 +12,8 @@ from pypdf import PdfReader
 from bba_county_discovery import ROOT, session, rss_leads
 
 BOARD = re.compile(r'planning.{0,12}zoning|historic architectural|corridor review|development review', re.I)
-CASE = re.compile(r'\b(?:PZB|HARB|CRC|DRC|PZ|VAR|REZ)[ -]?\d{4}[- ]\d{2,6}\b', re.I)
-ADDRESS = re.compile(r'\b\d{1,5}\s+(?:[NSEW]\.?\s+)?[A-Za-z][A-Za-z .\'-]{1,45}\s+(?:Street|St\.?|Road|Rd\.?|Avenue|Ave\.?|Drive|Dr\.?|Lane|Ln\.?|Boulevard|Blvd\.?|Court|Ct\.?|Way)\b', re.I)
+CASE = re.compile(r'\b(?:PZB|HARB|CRC|DRC|PZ|VAR|REZ|CU)[ -]?\d{4}[- ]\d{2,6}\b', re.I)
+ADDRESS = re.compile(r'\b\d{1,5}\s+(?:[NSEW]\.?\s+)?[A-Za-z0-9][A-Za-z0-9 .\'-]{1,45}\s+(?:Street|St\.?|Road|Rd\.?|Avenue|Ave\.?|Drive|Dr\.?|Lane|Ln\.?|Boulevard|Blvd\.?|Court|Ct\.?|Way)\b', re.I)
 
 
 def agenda_links(html, url, year):
@@ -29,6 +29,32 @@ def agenda_links(html, url, year):
         if key not in links or 'html=true' in href:
             links[key] = (href, label)
     return list(links.values())
+
+
+def civicclerk_links(client, config, year):
+    """Enumerate the public CivicClerk event list and agenda files, following its cursor."""
+    base = config['api']
+    categories = json.dumps(config['category_ids'], separators=(',', ':'))
+    cursor = 0
+    seen = set()
+    links = []
+    while True:
+        path = (f"/Events/GetEventsList(fromDate='{year}-01-01',toDate='{year}-12-31',"
+                f"categoryIds={categories},skip=0,sortDescending=true,cursorId={cursor})")
+        response = client.get(base + path, timeout=25)
+        response.raise_for_status()
+        data = response.json()
+        for event in data['items']:
+            for item in event.get('publishedFiles', []):
+                if item['type'] == 'Agenda':
+                    url = base + f"/Meetings/GetMeetingFileStream(fileId={item['fileId']},plainText=false)"
+                    links.append((url, event['eventDate'] + ' ' + event['categoryName']))
+        if not data['hasMore']:
+            return links
+        cursor = data['items'][-1]['id']
+        if cursor in seen:
+            raise ValueError('Repeated CivicClerk cursor')
+        seen.add(cursor)
 
 
 def extract_document(response):
@@ -83,6 +109,13 @@ def run(city, client, feed, year):
     except Exception as exc:
         report['agenda_index_status'] = 'unavailable: ' + str(exc)[:250]
         links = []
+    if city.get('civicclerk'):
+        try:
+            current_links = civicclerk_links(client, city['civicclerk'], year)
+            report['civicclerk_status'] = 'listing retrieved'
+            links = current_links + links
+        except Exception as exc:
+            report['civicclerk_status'] = 'failed: ' + str(exc)[:250]
     for url, label in links[:24]:
         try:
             response = client.get(url, timeout=35)
