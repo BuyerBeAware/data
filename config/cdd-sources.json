@@ -4,15 +4,41 @@
     "county": "FL-12109",
     "name": "Madeira CDD",
     "index": "https://www.madeiracdd.org/meetings",
-    "allowed_hosts": ["www.madeiracdd.org", "madeiracdd.org", "campussuite-storage.s3.amazonaws.com"],
-    "watch_terms": ["Ponce Island", "Camacha Park", "Maralinda", "Ponce Commercial", "Ponce Associates"]
+    "allowed_hosts": [
+      "www.madeiracdd.org",
+      "madeiracdd.org",
+      "campussuite-storage.s3.amazonaws.com"
+    ],
+    "watch_terms": [
+      "Ponce Island",
+      "Camacha Park",
+      "Maralinda",
+      "Ponce Commercial",
+      "Ponce Associates"
+    ],
+    "environmental_permit_ids": [
+      94964
+    ],
+    "fallback_documents": [
+      "https://campussuite-storage.s3.amazonaws.com/prod/1558922/ca6e41fa-eaaa-11e9-b014-0aa01e52b234/3173622/803f5ba4-ed00-11f1-bc2a-0a58a9feac02/file/2026-12-01%20-%20Madeira%20CDD%20-%20Revised%20Final%20Agenda.pdf",
+      "https://campussuite-storage.s3.amazonaws.com/prod/1558922/ca6e41fa-eaaa-11e9-b014-0aa01e52b234/3112918/f5f331ba-69b9-11f1-9aba-0a58a9feac02/file/2026-06-23%20-%20Madeira%20CDD%20-%20Final%20Agenda.pdf",
+      "https://campussuite-storage.s3.amazonaws.com/prod/1558922/ca6e41fa-eaaa-11e9-b014-0aa01e52b234/3062013/d2b4ae04-f63c-11f0-a88b-0a58a9feac02/file/2026-01-27%20-%20Madeira%20CDD%20-%20Final%20Agenda%20Package%20Reduced.pdf"
+    ]
   },
   {
     "id": "FL-12109-twin-creeks-north",
     "county": "FL-12109",
     "name": "Twin Creeks North CDD",
     "index": "https://twincreeksnorthcdd.net/documents",
-    "allowed_hosts": ["twincreeksnorthcdd.net", "www.twincreeksnorthcdd.net"],
-    "watch_terms": ["Beachwalk", "County Road 210", "CR 210", "Ford's Garage"]
+    "allowed_hosts": [
+      "twincreeksnorthcdd.net",
+      "www.twincreeksnorthcdd.net"
+    ],
+    "watch_terms": [
+      "Beachwalk",
+      "County Road 210",
+      "CR 210",
+      "Ford's Garage"
+    ]
   }
 ]

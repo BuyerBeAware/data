@@ -9,7 +9,8 @@ from urllib.parse import unquote, urljoin, urlsplit
 from bs4 import BeautifulSoup
 from pypdf import PdfReader
 
-from bba_county_discovery import ROOT, session
+from bba_county_discovery import ROOT, session, request_json
+from bba_county_datasets import ERP, ERP_FIELDS
 
 DATE = re.compile(r'20\d{2}-\d{2}-\d{2}')
 TOPIC = re.compile(r'\b(?:construction|site work|site plan|grading|clearing|infrastructure|permit|traffic signal|commercial parcel|development order|platting|road improvements)\b', re.I)
@@ -67,8 +68,14 @@ def run(district, client, year):
         links = agenda_links(res.text, district, year)
     except Exception as exc:
         report['index_status'] = 'failed: '+str(exc)[:200]
-        return report
-    report['index_status'] = 'listed' if links else 'no matching public documents; incomplete coverage'
+        links = []
+        for url in district.get('fallback_documents', []):
+            date = DATE.search(unquote(urlsplit(url).path))
+            if allowed(url, district) and date:
+                links.append((date.group(), url))
+        report['fallback_documents_used'] = len(links)
+    else:
+        report['index_status'] = 'listed' if links else 'no matching public documents; incomplete coverage'
     report['listed_documents'] = len(links)
     # Read recent documents each run. Explicitly report remaining coverage.
     report['deferred_documents'] = max(0, len(links)-6)
@@ -93,6 +100,26 @@ def run(district, client, year):
         except Exception as exc:
             report['documents'].append({'url':url, 'date':date, 'status':'failed', 'error':str(exc)[:200]})
     report['leads'] = list({row['id']: row for row in report['leads']}.values())
+    report['environmental_permits'] = []
+    report['environmental_checks'] = []
+    # Explicit district permit families plus permit references discovered in packets.
+    families = set(district.get('environmental_permit_ids', []))
+    for row in report['leads']:
+        for ref in row['permit_references']:
+            if '-' in ref:
+                families.add(int(ref.split('-')[0]))
+    for family in sorted(families)[:20]:
+        try:
+            data = request_json(client, ERP+'/query', {
+                'f':'json', 'where':f'OFFCL_PRMT_ID={family}',
+                'outFields': ERP_FIELDS, 'returnGeometry':'false'
+            })
+            records = [f['attributes'] for f in data['features'] if f['attributes'].get('COUNTY') == 'St. Johns']
+            unique = {(r['OFFCL_PRMT_ID'], r['SEQ_NO']): r for r in records}
+            report['environmental_permits'].extend(unique.values())
+            report['environmental_checks'].append({'family':family,'status':'checked','count':len(unique),'source':ERP})
+        except Exception as exc:
+            report['environmental_checks'].append({'family':family,'status':'failed','error':str(exc)[:200]})
     return report
 
 
