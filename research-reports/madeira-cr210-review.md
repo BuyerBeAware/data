@@ -24,3 +24,10 @@ https://webapp.sjcfl.us/WATSWebX/Permit/Inspection.aspx?PermitNo=12515106&PopUp=
 
 Additional county planning lead MDP2026000049, Beachwalk Parcel 9 Outparcel 1, 21,360 SF commercial/retail, routed December 18, 2026. The county GIS project point search returned no match. Keep review-only pending parcel/geometry.
 https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2026000049&ApplType=MDP
+
+Follow-up: County permit 12609530 and linked clearance C2025-005513 connect the Beachwalk Compass Hotel commercial approval COMM2025000084 to the Key Hotel permit at 330 Beachwalk Shore Drive. Exact unsuffixed county GIS address site 1223769 intersects parcel 023700-0208; 68 cottage-specific sites were excluded. The project is a four-story 65,117 SF hotel. A permitted-stage Beta pin is approved, with physical activity unverified (public inspection table unavailable).
+https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12609530&PopUp=1
+https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2025000084&ApplType=COMM
+
+Beachwalk Shops developer lists 87 Beachwalk Boulevard; county address site 1156569 intersects parcel 023700-0203, address 115 Beachwalk Boulevard. Permit 12611595 at that address is titled Ford's Garage New TPO Roof (different scope); permit 12413441 is BJ's segmented wall. Neither establishes the new retail shell. Maintain review lead.
+https://ashcocenters.com/property/beachwalk-shops/
