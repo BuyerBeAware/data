@@ -2272,8 +2272,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 25-0025",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-14T04:25:39.130854+00:00",
-      "nextCheckAt": "2026-12-15T04:25:39.130854+00:00",
+      "checkedAt": "2026-12-20T17:48:06.603488+00:00",
+      "nextCheckAt": "2026-12-21T17:48:06.603488+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2317,8 +2317,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 25-0029",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-14T04:25:39.130854+00:00",
-      "nextCheckAt": "2026-12-15T04:25:39.130854+00:00",
+      "checkedAt": "2026-12-20T17:48:06.603488+00:00",
+      "nextCheckAt": "2026-12-21T17:48:06.603488+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2362,8 +2362,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 25-0033",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-14T04:25:39.130854+00:00",
-      "nextCheckAt": "2026-12-15T04:25:39.130854+00:00",
+      "checkedAt": "2026-12-20T17:48:06.603488+00:00",
+      "nextCheckAt": "2026-12-21T17:48:06.603488+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2407,8 +2407,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 25-0037",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-14T04:25:39.130854+00:00",
-      "nextCheckAt": "2026-12-15T04:25:39.130854+00:00",
+      "checkedAt": "2026-12-20T17:48:06.603488+00:00",
+      "nextCheckAt": "2026-12-21T17:48:06.603488+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2452,8 +2452,8 @@
       "countyID": "FL-12019",
       "title": "5082 CR 218 — zoning BA-2 to BA (ZON 25-0038)",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-14T04:25:39.130854+00:00",
-      "nextCheckAt": "2026-12-15T04:25:39.130854+00:00",
+      "checkedAt": "2026-12-20T17:48:06.603488+00:00",
+      "nextCheckAt": "2026-12-21T17:48:06.603488+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2497,8 +2497,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 26-0005",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-14T04:25:39.130854+00:00",
-      "nextCheckAt": "2026-12-15T04:25:39.130854+00:00",
+      "checkedAt": "2026-12-20T17:48:06.603488+00:00",
+      "nextCheckAt": "2026-12-21T17:48:06.603488+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2542,8 +2542,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 26-0007",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-14T04:25:39.130854+00:00",
-      "nextCheckAt": "2026-12-15T04:25:39.130854+00:00",
+      "checkedAt": "2026-12-20T17:48:06.603488+00:00",
+      "nextCheckAt": "2026-12-21T17:48:06.603488+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2587,8 +2587,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 26-0010",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-14T04:25:39.130854+00:00",
-      "nextCheckAt": "2026-12-15T04:25:39.130854+00:00",
+      "checkedAt": "2026-12-20T17:48:06.603488+00:00",
+      "nextCheckAt": "2026-12-21T17:48:06.603488+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2632,8 +2632,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 26-0011",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-14T04:25:39.130854+00:00",
-      "nextCheckAt": "2026-12-15T04:25:39.130854+00:00",
+      "checkedAt": "2026-12-20T17:48:06.603488+00:00",
+      "nextCheckAt": "2026-12-21T17:48:06.603488+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -5870,9 +5870,249 @@
         "SJC-BP-12613001",
         "12613001"
       ]
+    },
+    "FL-12035:flagler-development:de8ae862-a37a-498b-aad9-70a6423788fd:22": {
+      "fingerprint": "c82efe17d1892ac447554e4ced5f8f3fcb33de352b559061917f755b8695fb29",
+      "countyID": "FL-12035",
+      "title": "Cypress Lake",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-20T17:48:06.603488+00:00",
+      "nextCheckAt": "2026-12-21T17:48:06.603488+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:de8ae862-a37a-498b-aad9-70a6423788fd:22",
+        "de8ae862-a37a-498b-aad9-70a6423788fd"
+      ]
+    },
+    "SJC-BP-12510800": {
+      "fingerprint": "2343e868d5f5e3ab482d0be27ad7b9d9782fd69e040306578ca3e3a52a17f039",
+      "countyID": "FL-12109",
+      "title": "NW Water Treatment Plant New Office Bldg",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-20T17:48:06.603488+00:00",
+      "nextCheckAt": "2026-12-21T17:48:06.603488+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12510800",
+        "12510800"
+      ]
+    },
+    "FL-12035:flagler-development:dee5f367-cb93-4685-b811-bc7c8773ef9c:57": {
+      "fingerprint": "40bf6321cd24f04982f72c23fa1b113860fe1e7fdf728af27969f70dec960466",
+      "countyID": "FL-12035",
+      "title": "Lake Pointe Villas Apartments",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-20T17:48:06.603488+00:00",
+      "nextCheckAt": "2026-12-21T17:48:06.603488+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:dee5f367-cb93-4685-b811-bc7c8773ef9c:57",
+        "dee5f367-cb93-4685-b811-bc7c8773ef9c"
+      ]
+    },
+    "SJC-BP-12514196": {
+      "fingerprint": "7c2eb2a9148c5b217f24f9ba9c88c17e44b5af272b0d5974cf304f24033ab7b5",
+      "countyID": "FL-12109",
+      "title": "Protea Senior Living",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-20T17:48:06.603488+00:00",
+      "nextCheckAt": "2026-12-21T17:48:06.603488+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12514196",
+        "12514196"
+      ]
+    },
+    "FL-12035:flagler-development:e4d76608-eae8-41e2-b661-f65498ebc21b:82": {
+      "fingerprint": "a1a51cc03fda56f96dd6fb76f13e2a9d3ac403980bcd1cd57c30d5167e270a6d",
+      "countyID": "FL-12035",
+      "title": "Sunside at Ormond Station",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-20T17:48:06.603488+00:00",
+      "nextCheckAt": "2026-12-21T17:48:06.603488+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:e4d76608-eae8-41e2-b661-f65498ebc21b:82",
+        "e4d76608-eae8-41e2-b661-f65498ebc21b"
+      ]
+    },
+    "SJC-BP-12515434": {
+      "fingerprint": "c2954b2b0ab651f282ea2402f35777cb63421f449fb72f847c33ec935018f01e",
+      "countyID": "FL-12109",
+      "title": "SJC Silverleaf Fire Station & Sheriff's Office",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-20T17:48:06.603488+00:00",
+      "nextCheckAt": "2026-12-21T17:48:06.603488+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12515434",
+        "12515434"
+      ]
+    },
+    "FL-12035:flagler-development:e4ec4d10-1de7-44f7-96c2-7c4193809c29:39": {
+      "fingerprint": "365f43b15b4793f46846c7bc58325d2421f5dbbe18d49161c8654e57b83543f5",
+      "countyID": "FL-12035",
+      "title": "Grand Landings Phase 4",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-20T17:48:06.603488+00:00",
+      "nextCheckAt": "2026-12-21T17:48:06.603488+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:e4ec4d10-1de7-44f7-96c2-7c4193809c29:39",
+        "e4ec4d10-1de7-44f7-96c2-7c4193809c29"
+      ]
+    },
+    "SJC-BP-12602307": {
+      "fingerprint": "45fe0e5a91c1214eb57a32da11fdd7e82b78952b2fba028b498c392094dd37b9",
+      "countyID": "FL-12109",
+      "title": "Westminster @ Julington Crk Ind Living",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-20T17:48:06.603488+00:00",
+      "nextCheckAt": "2026-12-21T17:48:06.603488+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12602307",
+        "12602307"
+      ]
+    },
+    "FL-12035:flagler-development:e581a6e2-a30a-485d-baf3-7c7752974483:112": {
+      "fingerprint": "5d415e5ff8190b564c5f71f81bad17f6f736a9f63d9c600a3432ae30a604c924",
+      "countyID": "FL-12035",
+      "title": "Sawmill Branch Phase 6",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-20T17:48:06.603488+00:00",
+      "nextCheckAt": "2026-12-21T17:48:06.603488+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:e581a6e2-a30a-485d-baf3-7c7752974483:112",
+        "e581a6e2-a30a-485d-baf3-7c7752974483"
+      ]
+    },
+    "SJC-BP-12613351": {
+      "fingerprint": "b3b9f6f78c31a0ac041c074de80c92d480fc76e792272e8fea23afd7c69785c9",
+      "countyID": "FL-12109",
+      "title": "Seaside of Vilano — Unit 3 Condominium Renovation",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-20T17:48:06.603488+00:00",
+      "nextCheckAt": "2026-12-21T17:48:06.603488+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12613351",
+        "12613351"
+      ]
+    },
+    "FL-12035:flagler-development:e76841dd-5d4b-4c93-ac60-c24c783f564b:156": {
+      "fingerprint": "ba348477226e4996f1b3ebd3f228e596e84b6e43b2cb5f199b7ded3f5b0b4dd6",
+      "countyID": "FL-12035",
+      "title": "Empire Mesa Industrial Park",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-20T17:48:06.603488+00:00",
+      "nextCheckAt": "2026-12-21T17:48:06.603488+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:e76841dd-5d4b-4c93-ac60-c24c783f564b:156",
+        "e76841dd-5d4b-4c93-ac60-c24c783f564b"
+      ]
+    },
+    "SJC-BP-12508149": {
+      "fingerprint": "50ffacd0f6da05a77adac8a17adc462d95499f0015377dcd6ee1e2b09b8f843a",
+      "countyID": "FL-12109",
+      "title": "Dackert Condo Bath Remodel",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-20T17:48:06.603488+00:00",
+      "nextCheckAt": "2026-12-21T17:48:06.603488+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12508149",
+        "12508149"
+      ]
+    },
+    "FL-12035:flagler-development:e7b44a62-bb7d-4fd9-b34b-22c5554ff5ed:9": {
+      "fingerprint": "1c6e7fec537d122903547c1362e58a5a8beadee5dd03805ffdd3c23ca10df7eb",
+      "countyID": "FL-12035",
+      "title": "Beach Park Village",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-20T17:48:06.603488+00:00",
+      "nextCheckAt": "2026-12-21T17:48:06.603488+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:e7b44a62-bb7d-4fd9-b34b-22c5554ff5ed:9",
+        "e7b44a62-bb7d-4fd9-b34b-22c5554ff5ed"
+      ]
+    },
+    "SJC-BP-12508597": {
+      "fingerprint": "010070399c741b24c7cd190014eb066b11a32c9a9ce6fab699261efb7bb9a760",
+      "countyID": "FL-12109",
+      "title": "The Cottages of St Aug Trash Compactor",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-20T17:48:06.603488+00:00",
+      "nextCheckAt": "2026-12-21T17:48:06.603488+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12508597",
+        "12508597"
+      ]
+    },
+    "FL-12035:flagler-development:e8a467b6-53b1-40b1-a53c-9b589813ca25:102": {
+      "fingerprint": "11cb3616030b96ae21116fff9450397e15338287427383d98502ff20100b965a",
+      "countyID": "FL-12035",
+      "title": "Ria",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-20T17:48:06.603488+00:00",
+      "nextCheckAt": "2026-12-21T17:48:06.603488+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:e8a467b6-53b1-40b1-a53c-9b589813ca25:102",
+        "e8a467b6-53b1-40b1-a53c-9b589813ca25"
+      ]
+    },
+    "SJC-BP-12508598": {
+      "fingerprint": "0ff8ed260fbe4d730fe4f4570de0123bf82f8d679b371fcbdb008c03f6b69fcc",
+      "countyID": "FL-12109",
+      "title": "The Cottages of St Aug. Pergola #1",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-20T17:48:06.603488+00:00",
+      "nextCheckAt": "2026-12-21T17:48:06.603488+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12508598",
+        "12508598"
+      ]
     }
   },
-  "generatedAt": "2026-12-19T17:39:53.552997+00:00",
+  "generatedAt": "2026-12-20T17:48:06.603488+00:00",
   "lastRun": {
     "aiRequested": false,
     "aiStatus": "not_requested",
