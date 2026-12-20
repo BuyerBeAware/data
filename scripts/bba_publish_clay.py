@@ -3,6 +3,7 @@
 import argparse
 from datetime import datetime,timezone
 import json
+import requests
 from pathlib import Path
 from urllib.parse import urlencode
 
@@ -65,7 +66,18 @@ def run(root,artifacts):
     for document in county.get('project_documents',[]):
         matches=[i for i,r in enumerate(incoming) if r['projectId']==document['recordID']]
         if len(matches)!=1:raise ValueError('Configured document identity not in current snapshot')
-        incoming[matches[0]]=enrich(incoming[matches[0]],document,session(),stamp)
+        index=matches[0]
+        try:
+            incoming[index]=enrich(incoming[index],document,session(),stamp)
+        except requests.RequestException as exc:
+            # Retain previously verified, exact identity evidence during source outages.
+            candidate=incoming[index]
+            prior=next((r for r in previous if r['projectId']==candidate['projectId']),None)
+            if prior and prior.get('coordinateVerification')=='exact_case_document_parcel_contains_existing_point' and document['url'] in prior.get('locationEvidenceURLs',[]) and all(prior[k]==candidate[k] for k in ('latitude','longitude','countyID')):
+                incoming[index]=prior
+                diagnostics.setdefault('documentRechecks',[]).append({'recordID':candidate['projectId'],'status':'source_unavailable_previous_verified_evidence_retained','error':str(exc)[:200]})
+            else:
+                raise
     merged,changes=core.merge(baseline,incoming)
     from bba_timing_policy import apply_file as apply_timing
     merged=apply_timing(merged,root)

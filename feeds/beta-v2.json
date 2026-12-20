@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "audience": "bba-beta",
-  "generatedAt": "2026-12-20T19:01:42.080202+00:00",
-  "revision": "fc8068aa36d92c7141af99d94c398c6e885d28b52d198bd61def7e08fcc30723",
+  "generatedAt": "2026-12-20T20:08:03.968584+00:00",
+  "revision": "acfb193b90e8623339d583ce6f72eb66eb41dd9429b92efa9474dc1546517f82",
   "counties": [
     "FL-12109",
     "FL-12035",
@@ -15058,65 +15058,6 @@
         "acceptedWorkClaims": 0,
         "conflicts": []
       }
-    },
-    {
-      "projectId": "FL-12035:palm-coast-capital:5f09da08-86c2-4ba3-9de4-18aabd74bcc7:504",
-      "title": "2026 Resurfacing",
-      "type": "Development Application",
-      "status": "Official project listed; physical construction status not verified",
-      "details": "This project consists of the milling & resurfacing of Palm Coast Pkwy. from Us-1 to Palm Harbor Pkwy. This will include milling 1.5 inches of asphalt and replacing with 1.5 inches of asphalt to include, striping and utility valve/ manhole adjustments. All paving operations will be overnight, between  8:00PM & 7:00AM.\nAgency record status (not confirmation of physical completion): Executive Approval\nTiming review required: Ongoing construction has an expired planned work window; current activity needs corroboration. No work dates inferred.",
-      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
-      "latitude": 29.552813145228647,
-      "longitude": -81.26176973962421,
-      "countyID": "FL-12035",
-      "reviewOnly": true,
-      "publicationAllowed": false,
-      "locationPrecision": "estimated",
-      "locationEstimateBasis": "Official Palm Coast geometry for this record, checked inside Flagler County. interior point of official project polygon; not a building footprint. The exact work footprint/phase is not verified.",
-      "locationEvidenceURLs": [
-        "https://www.palmcoast.gov/geographic-information-system",
-        "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?objectIds=504&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&outSR=4326&f=pjson"
-      ],
-      "locationReviewedAt": "2026-12-10T01:04:37.428522+00:00",
-      "locationSourceKind": "Estimated representative project area; not a surveyed work footprint",
-      "coordinateVerification": "official_project_area_estimate",
-      "evidenceConfidence": "official_geometry_estimated_work_location",
-      "projectHorizon": "unknown",
-      "locationSourceRef": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?objectIds=504&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&outSR=4326&f=pjson",
-      "agencyProjectPhase": "Construction",
-      "agencyPhaseStatus": "In Progress",
-      "timingEvidenceConflicts": [
-        "Ongoing construction has an expired planned work window; current activity needs corroboration"
-      ],
-      "evidenceEvents": [
-        {
-          "date": "2026-12-11",
-          "kind": "Construction completed",
-          "summary": "Construction completed: 2026-12-11. Source-reported event; not independent field inspection.",
-          "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
-          "checkedAt": "2026-12-17T18:28:11.768525+00:00",
-          "applicationID": "FL-12035:palm-coast-capital:5f09da08-86c2-4ba3-9de4-18aabd74bcc7:504"
-        }
-      ],
-      "researchContext": "Timing verification: 2026-12-17 — Source-supported construction dates recorded. Planning events are separate from construction schedules.",
-      "timingVerificationSummary": {
-        "state": "verified_work_dates",
-        "checkedAt": "2026-12-17T18:28:11.768525+00:00",
-        "acceptedWorkClaims": 1,
-        "conflicts": []
-      },
-      "plannedYear": "2026",
-      "schedule": "Construction completed: 2026-12-11 (agency-reported)",
-      "timingVerificationBaseline": {
-        "plannedYear": "Not provided",
-        "schedule": "Work dates not verified"
-      },
-      "projectedCompletionDate": "2026-12-11",
-      "dateSourceURL": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&returnGeometry=false&f=json",
-      "dateCheckedAt": "2026-12-17T18:28:11.768525+00:00",
-      "dateCheckStatus": "Source-verified physical work dates; planned dates are tentative",
-      "constructionStatus": "Completed",
-      "timingVerificationProducer": "dedicated_timing_verifier_v1"
     },
     {
       "projectId": "FL-12035:palm-coast-capital:7911f687-53b4-4634-8be6-dc01a6f9e65a:507",
@@ -39624,6 +39565,47 @@
           "checkedAt": "2026-12-20T19:01:41.773938+00:00"
         }
       ]
+    },
+    {
+      "projectId": "PREAPP2026000105",
+      "title": "Beachwalk Shops",
+      "type": "Commercial Development Application",
+      "status": "Pre-application filed; construction permit not verified",
+      "plannedYear": "Not provided",
+      "latitude": 30.084750732488413,
+      "longitude": -81.47387773936916,
+      "details": "Mixed-use commercial building proposed at 87 Beachwalk Boulevard. County PREAPP 2026-105 and linked CLTR 2026-200 identify the project and address; the letter lists former parcel 023700-0167. The current county GIS address point intersects parcel 023700-0203 (115 Beachwalk Blvd). Retail shell permit is not verified.",
+      "schedule": "Pre-application filed July 10, 2026. Confirmation-letter review completed October 7, 2026. Developer targets Q2 2027 opening; construction and opening dates unverified.",
+      "sourceURL": "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2026000105&ApplType=PREAPP",
+      "countyID": "FL-12109",
+      "reviewOnly": true,
+      "publicationAllowed": false,
+      "locationPrecision": "estimated",
+      "projectHorizon": "unknown",
+      "locationSourceKind": "Official county GIS address point",
+      "locationSourceRef": "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Address_Sites/FeatureServer/0/query?f=json&where=siteid%3D1156569&outFields=address%2Csiteid&returnGeometry=true&outSR=4326",
+      "locationEstimateBasis": "Exact address in a linked county application matches county site 1156569. Site intersects current parcel 023700-0203; parent parcel reference differs. The marker represents the address, not the proposed building footprint.",
+      "locationEvidenceURLs": [
+        "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2026000105&ApplType=PREAPP",
+        "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2026000200&ApplType=CLTR",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Address_Sites/FeatureServer/0/query?f=json&where=siteid%3D1156569&outFields=address%2Csiteid&returnGeometry=true&outSR=4326",
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel/FeatureServer/0/query?f=json&geometry=-81.47387773936916%2C30.084750732488413&geometryType=esriGeometryPoint&inSR=4326&outFields=pin%2Cprp_addr&returnGeometry=false",
+        "https://ashcocenters.com/property/beachwalk-shops/"
+      ],
+      "locationReviewedAt": "2026-12-20T20:07:59.538723+00:00",
+      "relatedApplicationIDs": [
+        "CLTR2026000200",
+        "CLTR2025000091"
+      ],
+      "evidenceEvents": [
+        {
+          "date": "2026-07-10",
+          "kind": "Pre-application filed",
+          "summary": "County mixed-use commercial project pre-application filed.",
+          "sourceURL": "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2026000105&ApplType=PREAPP",
+          "checkedAt": "2026-12-20T20:07:59.538723+00:00"
+        }
+      ]
     }
   ],
   "researchProjects": [
@@ -45184,6 +45166,12 @@
       "disposition": "void",
       "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12602651&PopUp=1",
       "checkedAt": "2026-12-03T12:48:26.848015+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:5f09da08-86c2-4ba3-9de4-18aabd74bcc7:504",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-20T20:07:59.538723+00:00"
     }
   ]
 }

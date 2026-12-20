@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "audience": "bba-beta",
-  "generatedAt": "2026-12-20T17:48:07.277445+00:00",
-  "revision": "1a9e342d788769d97f7a31e792f2d43f386335e05c177d23037b8e1a1e0af211",
+  "generatedAt": "2026-12-20T20:08:00.015902+00:00",
+  "revision": "c56c2d61146cdb18e6cf620d279a4f6c327e7a9c199416cb40a7c078fc851991",
   "counties": [
     "FL-12109",
     "FL-12035"
@@ -46785,7 +46785,7 @@
       "projectId": "FL-12035:palm-coast-capital:5f09da08-86c2-4ba3-9de4-18aabd74bcc7:504",
       "disposition": "completed",
       "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
-      "checkedAt": "2026-12-20T15:51:47.481100+00:00"
+      "checkedAt": "2026-12-20T20:07:59.538723+00:00"
     }
   ]
 }

@@ -495,6 +495,12 @@
       "disposition": "void",
       "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12602651&PopUp=1",
       "checkedAt": "2026-12-03T12:48:26.848015+00:00"
+    },
+    {
+      "projectId": "FL-12035:palm-coast-capital:5f09da08-86c2-4ba3-9de4-18aabd74bcc7:504",
+      "disposition": "completed",
+      "sourceURL": "https://www.palmcoast.gov/geographic-information-system",
+      "checkedAt": "2026-12-20T20:07:59.538723+00:00"
     }
   ]
 }
