@@ -109,13 +109,25 @@ def road_snapshot(fields,sha):
  if not all(x in scope for x in ['Beach Boulevard','Atlantic Boulevard','Emerson Street']):raise ValueError('Project limits changed')
  return {'schemaVersion':1,'status':'completed','generatedAt':stamp(),'projects':[{'id':'FL-12031:coj-capital:011356:sidewalk-design','title':'Art Museum Drive Sidewalks — Beach to Atlantic','summary':'Jacksonville capital project011356 identifies missing sidewalks along Art Museum Drive between Beach Boulevard and Atlantic Boulevard, including bridge work and sidewalks beneath the Emerson Street overpass. The city currently labels the project Planning. Physical construction dates and the identity of any separate engineering proposal are not verified. The separate Art Museum Drive Bridge repair record is not merged into this project. A representative map pin is withheld because this capital record has no geometry.','status':'Planning','county':'Duval','sourceURL':'https://maps.coj.net/capitalprojects/','checkedAt':stamp(),'start':None,'completion':None,'aliases':['Art Museum Drive','011356'],'documents':[{'title':'City capital project dashboard — project011356','url':'https://maps.coj.net/capitalprojects/'}],'mapURL':None,'publicationAllowed':False}],'sourceSHA256':sha,'notice':'Procurement quarters, bid deadlines and capital funding years are not physical construction dates. No uncertain road pins or route geometry.'}
 def publish_roads(root=ROOT):
- s=requests.Session();r=s.get(CAPITAL,params={'f':'json','where':"PROJID='011356'",'outFields':'OBJECTID,PROJID,PROJNAME,PROJDESC,PROJPHASE,EXCLUDED','returnGeometry':'false'},timeout=(12,35));r.raise_for_status();payload=r.json();rows=payload.get('features',[])
+ target=root/'feeds/planning-roads-v1.json'
+ s=requests.Session()
+ try:
+  r=s.get(CAPITAL,params={'f':'json','where':"PROJID='011356'",'outFields':'OBJECTID,PROJID,PROJNAME,PROJDESC,PROJPHASE,EXCLUDED','returnGeometry':'false'},timeout=(12,35))
+  r.raise_for_status()
+ except requests.RequestException as exc:
+  if not target.exists():raise
+  old=json.loads(target.read_text())
+  if not any(row['id']=='FL-12031:coj-capital:011356:sidewalk-design' for row in old['projects']):raise
+  write(root/'research-output/prepermit-source-status.json',{'status':'source_unavailable_previous_catalogue_retained','checkedAt':stamp(),'sourceURL':CAPITAL,'error':str(exc)[:200]})
+  print('::warning::City capital source unavailable; last verified catalogue retained without updating its timestamp')
+  return old
+ payload=r.json();rows=payload.get('features',[])
  if payload.get('error') or payload.get('exceededTransferLimit') or len(rows)!=1:raise ValueError('Missing or ambiguous capital identity')
  data=road_snapshot(rows[0]['attributes'],hashlib.sha256(r.content).hexdigest());target=root/'feeds/planning-roads-v1.json'
  if target.exists():
   old=json.loads(target.read_text());incoming={r['id']:r for r in data['projects']}
   data['projects']=[incoming.pop(r['id'],r) for r in old['projects']]+list(incoming.values())
- data['revision']=digest(data['projects']);write(target,data);return data
+ data['revision']=digest(data['projects']);write(target,data);write(root/'research-output/prepermit-source-status.json',{'status':'checked','sourceURL':CAPITAL,'checkedAt':stamp()});return data
 if __name__=='__main__':
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('--publish-roads',action='store_true');p.add_argument('--county');p.add_argument('--limit',type=int,default=20);a=p.parse_args()
  if a.publish_roads:print(json.dumps({'roadProjects':len(publish_roads()['projects'])}))
