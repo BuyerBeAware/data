@@ -1,24 +1,31 @@
 {
-  "generatedAt": "2026-12-10T01:05:38.034378+00:00",
-  "count": 952,
-  "revision": "a8f4027d18b186928586e1adf0ff8e0d05a84b37dc731d50553e12562772d385",
+  "generatedAt": "2026-12-20T20:11:14.973727+00:00",
+  "count": 1343,
+  "revision": "af8b75bf8588312e152efdfdb75c0f183f901bcb5cb4aa0d247851e186563a25",
   "changes": {
-    "added": 0,
-    "updated": 65,
-    "retained": 952,
+    "added": 1,
+    "updated": 64,
+    "retained": 1342,
     "withheld": [],
     "retirements": []
   },
   "legacyMerge": {
-    "added": 13,
-    "updated": 690,
-    "retained": 939,
+    "added": 114,
+    "updated": 697,
+    "retained": 1228,
     "withheld": [],
     "retirements": []
   },
   "clay": {
-    "accepted": 65,
+    "accepted": 66,
     "withheld": [],
-    "scope": "Current/prior two ordinance years plus public bonded road project alignments; not full permit/pending case coverage"
+    "scope": "Current/prior two ordinance years plus public bonded road project alignments; not full permit/pending case coverage",
+    "documentRechecks": [
+      {
+        "recordID": "FL-12019:clay-zoning-ordinances:ZON 25-0038:3154",
+        "status": "source_unavailable_previous_verified_evidence_retained",
+        "error": "HTTPSConnectionPool(host='claycounty.novusagenda.com', port=443): Max retries exceeded with url: /agendapublic/AttachmentViewer.ashx?AttachmentID=36415&ItemID=16472 (Caused by NewConnectionError(\"HTTP"
+      }
+    ]
   }
 }
