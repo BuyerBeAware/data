@@ -1,0 +1,18 @@
+[
+  {
+    "id": "FL-12109-madeira",
+    "county": "FL-12109",
+    "name": "Madeira CDD",
+    "index": "https://www.madeiracdd.org/meetings",
+    "allowed_hosts": ["www.madeiracdd.org", "madeiracdd.org", "campussuite-storage.s3.amazonaws.com"],
+    "watch_terms": ["Ponce Island", "Camacha Park", "Maralinda", "Ponce Commercial", "Ponce Associates"]
+  },
+  {
+    "id": "FL-12109-twin-creeks-north",
+    "county": "FL-12109",
+    "name": "Twin Creeks North CDD",
+    "index": "https://twincreeksnorthcdd.net/documents",
+    "allowed_hosts": ["twincreeksnorthcdd.net", "www.twincreeksnorthcdd.net"],
+    "watch_terms": ["Beachwalk", "County Road 210", "CR 210", "Ford's Garage"]
+  }
+]
