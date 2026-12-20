@@ -52,7 +52,7 @@ def source(row):
   return (p.hostname=='maps.claycountygov.com' and p.path=='/portal/apps/mapviewer/index.html' and '196f11c3d78341e2bb18c3db36c4c552' in q.get('webmap',[])) or (p.hostname=='experience.arcgis.com' and p.path.strip('/')=='experience/95646f1556894445ac181d042999fa41')
  return county==FLAGLER and ((p.hostname=='www.palmcoast.gov' and p.path=='/geographic-information-system') or (p.hostname=='experience.arcgis.com' and p.path.strip('/')=='experience/b5cb5239bec440d3a0791b90205eb7dc') or (p.hostname=='flaglercountyfl-fcmaps.opendata.arcgis.com' and not p.path.strip('/')))
 
-def validate(feed,previous=None,contract=None,now=None):
+def validate(feed,previous=None,contract=None,now=None,source_checker=source,retirement_source_checker=None):
  contract=contract or json.loads(CONFIG.read_text());models=contract['models'];now=now or datetime.now(timezone.utc)
  require(isinstance(feed,dict),'envelope_required');require(type(feed.get('schemaVersion')) is int and feed['schemaVersion']==1,'schema_version');require(feed.get('audience')=='bba-beta','audience')
  require(len(json.dumps(feed,ensure_ascii=False,allow_nan=False).encode())<=8_000_000,'feed_too_large')
@@ -65,7 +65,7 @@ def validate(feed,previous=None,contract=None,now=None):
  for row in rows:
   model(row,models['FutureProject'],models,'project');ident=row['projectId'];require(ident and ident not in incoming,'duplicate_or_empty_project_id');incoming[ident]=row
   require(row.get('reviewOnly') is True and row.get('publicationAllowed') is False,'review_flags:'+ident)
-  require(bool(row['title']) and source(row),'untrusted_source:'+ident)
+  require(bool(row['title']) and source_checker(row),'untrusted_source:'+ident)
   county=county_id(row);require(county in counties,'project_county_not_in_envelope:'+ident)
   a,b,c,d=BOUNDS[county];require(a<=row['latitude']<=b and c<=row['longitude']<=d,'coordinate_out_of_scope:'+ident)
   precision=row.get('locationPrecision')
@@ -82,7 +82,7 @@ def validate(feed,previous=None,contract=None,now=None):
  for item in ledger:
   model(item,models['ProjectDisplayExclusion'],models,'retirement');ident=item['projectId'];require(ident and ident not in retired,'duplicate_or_empty_retirement')
   require(policy.disposition(item['disposition']) or item['disposition']=='completed','invalid_retirement_disposition:'+ident)
-  p=https(item['sourceURL']);require(p and p.hostname in RETIREMENT_HOSTS,'untrusted_retirement_source:'+ident)
+  p=https(item['sourceURL']);require(p and (p.hostname in RETIREMENT_HOSTS or (retirement_source_checker and retirement_source_checker(item))),'untrusted_retirement_source:'+ident)
   require(date(item['checkedAt'])<now+timedelta(days=1),'future_retirement_date:'+ident);retired[ident]=item
  require(not(set(incoming)&set(retired)),'retired_project_reintroduced')
  baseline=contract['freshInstallBaseline']

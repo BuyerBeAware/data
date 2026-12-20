@@ -1,0 +1,54 @@
+[
+  {
+    "projectId": "FL-12109:sjrwmd:94964:23",
+    "title": "Madeira Commercial Parcel 5",
+    "type": "Environmental Resource Permit",
+    "status": "Environmental permit issued; building permit and construction status unverified",
+    "plannedYear": "Not provided",
+    "latitude": 29.934572604406757,
+    "longitude": -81.33073153396828,
+    "details": "Environmental resource permit issued April 8, 2026. Estimated permit-area center intersects parcel 073430-0036.",
+    "schedule": "Physical work dates unverified.",
+    "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=94964&seqNo=23",
+    "countyID": "FL-12109",
+    "reviewOnly": true,
+    "publicationAllowed": false,
+    "locationPrecision": "estimated",
+    "locationEstimateBasis": "Representative center of official state permit polygon checked against municipal parcel GIS; work footprint unverified.",
+    "locationEvidenceURLs": [
+      "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=94964&seqNo=23",
+      "https://services.arcgis.com/s8wtJX9suxFen6TA/arcgis/rest/services/Environmental_Resource_Permit_ERP/FeatureServer/0/query?where=OFFCL_PRMT_ID%3D94964+AND+SEQ_NO%3D23&outFields=OFFCL_PRMT_ID%2CSEQ_NO%2CPRMT_PROJ_NM%2CPRMT_STTS&outSR=4326&returnGeometry=true&f=json",
+      "https://gis.citystaug.com/server/rest/services/Hosted/SJCParcels/FeatureServer/0/query?geometry=-81.33073153396828%2C29.934572604406757&geometryType=esriGeometryPoint&inSR=4326&outFields=pin%2Cprp_addr%2Cuse_desc&returnGeometry=false&f=json"
+    ],
+    "locationSourceRef": "https://services.arcgis.com/s8wtJX9suxFen6TA/arcgis/rest/services/Environmental_Resource_Permit_ERP/FeatureServer/0/query?where=OFFCL_PRMT_ID%3D94964+AND+SEQ_NO%3D23&outFields=OFFCL_PRMT_ID%2CSEQ_NO%2CPRMT_PROJ_NM%2CPRMT_STTS&outSR=4326&returnGeometry=true&f=json",
+    "locationReviewedAt": "2026-12-20T20:09:36.464115+00:00",
+    "locationSourceKind": "Official environmental permit area estimate",
+    "projectHorizon": "unknown"
+  },
+  {
+    "projectId": "FL-12109:sjrwmd:94964:26",
+    "title": "Madeira \u2014 7-Eleven",
+    "type": "Environmental Resource Permit",
+    "status": "Environmental permit issued; building permit and construction status unverified",
+    "plannedYear": "Not provided",
+    "latitude": 29.934280256261783,
+    "longitude": -81.33044203210147,
+    "details": "Environmental resource permit issued October 9, 2026. Permit polygon covers broader site infrastructure; store footprint unverified. Estimated permit-area center intersects parcel 073430-0032.",
+    "schedule": "Physical work dates unverified.",
+    "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=94964&seqNo=26",
+    "countyID": "FL-12109",
+    "reviewOnly": true,
+    "publicationAllowed": false,
+    "locationPrecision": "estimated",
+    "locationEstimateBasis": "Representative center of official state permit polygon checked against municipal parcel GIS; work footprint unverified.",
+    "locationEvidenceURLs": [
+      "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=94964&seqNo=26",
+      "https://services.arcgis.com/s8wtJX9suxFen6TA/arcgis/rest/services/Environmental_Resource_Permit_ERP/FeatureServer/0/query?where=OFFCL_PRMT_ID%3D94964+AND+SEQ_NO%3D26&outFields=OFFCL_PRMT_ID%2CSEQ_NO%2CPRMT_PROJ_NM%2CPRMT_STTS&outSR=4326&returnGeometry=true&f=json",
+      "https://gis.citystaug.com/server/rest/services/Hosted/SJCParcels/FeatureServer/0/query?geometry=-81.33044203210147%2C29.934280256261783&geometryType=esriGeometryPoint&inSR=4326&outFields=pin%2Cprp_addr%2Cuse_desc&returnGeometry=false&f=json"
+    ],
+    "locationSourceRef": "https://services.arcgis.com/s8wtJX9suxFen6TA/arcgis/rest/services/Environmental_Resource_Permit_ERP/FeatureServer/0/query?where=OFFCL_PRMT_ID%3D94964+AND+SEQ_NO%3D26&outFields=OFFCL_PRMT_ID%2CSEQ_NO%2CPRMT_PROJ_NM%2CPRMT_STTS&outSR=4326&returnGeometry=true&f=json",
+    "locationReviewedAt": "2026-12-20T20:09:36.464115+00:00",
+    "locationSourceKind": "Official environmental permit area estimate",
+    "projectHorizon": "unknown"
+  }
+]
