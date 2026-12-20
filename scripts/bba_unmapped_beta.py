@@ -25,6 +25,13 @@ def apply_reviewed(rows, research, root=ROOT, retired=()):
             by_id[key] = pin
         elif any(existing[k] != pin[k] for k in ('latitude', 'longitude')):
             raise ValueError('Address recovery would move protected pin: ' + key)
+    for reconciliation in manifest.get('pinStatusReconciliations', []):
+        key = reconciliation['projectId']
+        existing = by_id.get(key)
+        if existing and existing.get('status') == reconciliation['previousStatus']:
+            approved = next(pin for pin in manifest['pins'] if pin['projectId'] == key)
+            fields = ('status', 'plannedYear', 'schedule', 'projectHorizon', 'relatedApplicationIDs', 'evidenceEvents', 'locationEvidenceURLs')
+            by_id[key] = dict(existing, **{field: approved[field] for field in fields if field in approved})
     represented = {r['permitID'] for r in manifest['alreadyRepresented']
                    if any(key in by_id for key in r['mappedProjectIDs'])}
     mapped = set(by_id) | represented

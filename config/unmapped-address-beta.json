@@ -1162,25 +1162,26 @@
       "projectId": "SJC-BP-12515106",
       "title": "Ford's Garage",
       "type": "Commercial Building Permit",
-      "status": "County permit: Open; construction activity not independently verified",
-      "plannedYear": "Not provided",
+      "status": "Construction activity documented",
+      "plannedYear": "2026 construction activity",
       "latitude": 30.086424830665585,
       "longitude": -81.47066346038305,
       "details": "Restaurant 7438 SF ( FORD'S GARAGE )\nSite: 450 COUNTY ROAD 210 W. Permit 12515106. Permit use: STORES/CUSTOMER SERVICES. County GIS current parcel(s): 0237000210. Permit report lists parcel 0237000167; current county address point intersects a different parcel. The marker identifies the reported site address.",
-      "schedule": "Permit issued 2025-12-19; physical work dates and expected completion not verified.",
+      "schedule": "Approved foundation/footing and slab inspections on August 3, 2026; approved framing inspection December 3, 2026. Completion and opening dates unverified.",
       "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12515106&PopUp=1",
       "countyID": "FL-12109",
       "reviewOnly": true,
       "publicationAllowed": false,
       "locationPrecision": "estimated",
-      "projectHorizon": "unknown",
+      "projectHorizon": "present",
       "locationSourceKind": "Official county GIS address point",
       "locationSourceRef": "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Address_Sites/FeatureServer/0/query?f=json&where=hsnum+IN+%28430%2C434%2C440%2C450%2C484%29&outFields=address%2Csiteid%2Cfulladdress%2Chsnum%2Cunit%2Cunit_type&returnGeometry=true&outSR=4326",
       "locationEstimateBasis": "Exact county permit site address matched to an unambiguous county GIS address point and checked within the county and current intersecting parcel. The marker represents the address, not a surveyed building or work footprint.",
       "locationEvidenceURLs": [
         "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12515106&PopUp=1",
         "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Address_Sites/FeatureServer/0/query?f=json&where=hsnum+IN+%28430%2C434%2C440%2C450%2C484%29&outFields=address%2Csiteid%2Cfulladdress%2Chsnum%2Cunit%2Cunit_type&returnGeometry=true&outSR=4326",
-        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel/FeatureServer/0/query?f=json&geometry=-81.47066346038305%2C30.086424830665585&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=pin%2Cprp_addr&returnGeometry=false"
+        "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel/FeatureServer/0/query?f=json&geometry=-81.47066346038305%2C30.086424830665585&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=pin%2Cprp_addr&returnGeometry=false",
+        "https://webapp.sjcfl.us/WATSWebX/Permit/Inspection.aspx?PermitNo=12515106&PopUp=1"
       ],
       "locationReviewedAt": "2026-12-19T17:36:07.093411+00:00",
       "evidenceEvents": [
@@ -1190,7 +1191,24 @@
           "summary": "County permit issuance; not a construction start or opening date.",
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12515106&PopUp=1",
           "checkedAt": "2026-12-19T17:36:07.093411+00:00"
+        },
+        {
+          "date": "2026-08-03",
+          "kind": "Approved structural inspections",
+          "summary": "Foundation/footing and slab inspections approved.",
+          "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/Inspection.aspx?PermitNo=12515106&PopUp=1",
+          "checkedAt": "2026-12-20T18:59:17.951868+00:00"
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "Approved framing inspection",
+          "summary": "Framing inspection approved.",
+          "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/Inspection.aspx?PermitNo=12515106&PopUp=1",
+          "checkedAt": "2026-12-20T18:59:17.952282+00:00"
         }
+      ],
+      "relatedApplicationIDs": [
+        "COMM2024000111"
       ]
     },
     {
@@ -9486,6 +9504,12 @@
       "status": "County permit: Certificate Completion; physical work not independently verified",
       "checkedAt": "2026-12-19T17:36:07.093411+00:00",
       "locationStatus": "Permit status rechecked; no active site pin added because this permit has a completion or occupancy certificate."
+    }
+  ],
+  "pinStatusReconciliations": [
+    {
+      "projectId": "SJC-BP-12515106",
+      "previousStatus": "County permit: Open; construction activity not independently verified"
     }
   ]
 }
