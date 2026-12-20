@@ -75,7 +75,7 @@ def cases(text, url, city, label):
         rows.append({
             'municipality': city['name'], 'county_id': city['county_id'],
             'case_number': match.group(), 'source_url': url, 'meeting': label,
-            'excerpt': excerpt, 'addresses': list(dict.fromkeys(ADDRESS.findall(excerpt))),
+            'excerpt': excerpt, 'addresses': list(dict.fromkeys(ADDRESS.findall(excerpt[len(match.group()):]))),
             'publication_eligible': False, 'status': 'planning agenda observation; verify decision and permit'
         })
     return rows
