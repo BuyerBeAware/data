@@ -54,7 +54,14 @@ def run(county, out, state):
     # New county scaffolds can collect useful leads, but report missing adapters explicitly.
     # Structured adapters failing must remain a visible failed job.
     if any(x['status']=='failed' for x in extra['sources']):return 1
-    return code if structured else (1 if any(x['status']=='failed' for x in report['coverage']) else 0)
+    if structured:
+        return code
+    # A successful environmental adapter supplies bounded primary evidence even when
+    # a department context page refuses access. Preserve that gap in the artifact.
+    context=set(county.get('official_pages', []))|{'news','public-community','official-or-developer-lead'}
+    unresolved=any(x['status']=='failed' and x['source'] not in context for x in report['coverage'])
+    available=any(x['status'] in {'snapshot_checked','stale_snapshot'} for x in extra['sources'])
+    return 1 if unresolved or not available else 0
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--county',required=True)

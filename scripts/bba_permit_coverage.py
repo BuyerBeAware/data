@@ -1,6 +1,7 @@
 """Compare verified permit research against each available app data channel."""
 import argparse
 import json
+import re
 from pathlib import Path
 
 from bba_permit_crosscheck import COMM, check_permit, comm_timing_candidates
@@ -57,8 +58,8 @@ def audit_address_watches(watches, client):
     findings = []
     for watch in watches:
         project_id, address = watch["projectId"], watch["address"]
-        if not COMM.fullmatch(project_id) or not address_key(address):
-            raise ValueError("Expected an exact COMM case and site address")
+        if not (COMM.fullmatch(project_id) or re.fullmatch(r"PREAPP\d{10}", project_id)) or not address_key(address):
+            raise ValueError("Expected an exact commercial or pre-application case and site address")
         result = dict(projectId=project_id, address=address, permits=[], errors=[])
         try:
             rows, proof = collect(client, {"address": address})
