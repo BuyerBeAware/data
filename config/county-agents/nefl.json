@@ -564,7 +564,9 @@
         "review_only": true
       },
       "project_watches": [
-        "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2026000009&ApplType=MAJMOD"
+        "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2026000009&ApplType=MAJMOD",
+        "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2026000105&ApplType=PREAPP",
+        "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2026000200&ApplType=CLTR"
       ]
     }
   ]
