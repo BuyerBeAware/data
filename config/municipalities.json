@@ -1,0 +1,32 @@
+[
+  {
+    "id": "FL-12109-st-augustine",
+    "county_id": "FL-12109",
+    "name": "St. Augustine",
+    "agenda_url": "https://www.citystaug.com/agendacenter",
+    "permit_url": "https://www.citystaug.com/1082/Permit-Portal",
+    "permit_access": "account_scoped",
+    "lead_terms": [
+      "CGC1523094",
+      "Cabrillo",
+      "West King",
+      "W King"
+    ],
+    "search_domains": [
+      "citystaug.com",
+      "staugustinefl.new.swagit.com"
+    ]
+  },
+  {
+    "id": "FL-12109-st-augustine-beach",
+    "county_id": "FL-12109",
+    "name": "St. Augustine Beach",
+    "agenda_url": "https://www.staugbch.com/agendacenter",
+    "permit_url": "https://www.staugbch.com/288/Building-Zoning",
+    "permit_access": "guest_search",
+    "lead_terms": [],
+    "search_domains": [
+      "staugbch.com"
+    ]
+  }
+]

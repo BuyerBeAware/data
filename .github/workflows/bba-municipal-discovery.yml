@@ -1,0 +1,27 @@
+name: BBA Municipal Discovery
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 9 * * *'
+permissions:
+  contents: read
+jobs:
+  municipal-discovery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s scripts -p test_bba_municipal_discovery.py
+      - run: python scripts/bba_municipal_discovery.py
+      - if: always()
+        run: git diff --exit-code -- projects.json feeds
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: municipal-discovery
+          path: research-output/municipal-discovery/*.json
+          if-no-files-found: error
