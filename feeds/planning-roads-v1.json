@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "completed",
-  "generatedAt": "2026-12-20T20:10:43.028899+00:00",
+  "generatedAt": "2026-12-21T22:19:23.749641+00:00",
   "projects": [
     {
       "id": "FL-12031:coj-capital:011356:sidewalk-design",
@@ -25,9 +25,308 @@
       ],
       "mapURL": null,
       "publicationAllowed": false
+    },
+    {
+      "id": "FL-12031:coj-capital:002742:planning",
+      "title": "Cahoon Rd & Normandy Blvd to Beaver St - Pedestria",
+      "summary": "This is a specific improvement within the Phase 2 scope of work (vehicular, bicycle, and pedestrian safety improvements between Lenox Avenue and Beaver Street). This task will provide a sidewalk connection across the CSX railroad track near the north end of the project limits. Official Jacksonville capital project 002742, currently in planning. No confirmed physical work dates or route geometry.",
+      "status": "Planning",
+      "county": "Duval",
+      "sourceURL": "https://maps.coj.net/capitalprojects/",
+      "checkedAt": "2026-12-21T22:19:23.749599+00:00",
+      "start": null,
+      "completion": null,
+      "aliases": [
+        "Cahoon Rd & Normandy Blvd to Beaver St - Pedestria",
+        "002742"
+      ],
+      "documents": [
+        {
+          "title": "City capital project 002742",
+          "url": "https://maps.coj.net/capitalprojects/"
+        }
+      ],
+      "mapURL": null,
+      "publicationAllowed": false
+    },
+    {
+      "id": "FL-12031:coj-capital:010398:planning",
+      "title": "Lone Star Road Extension Phase 2",
+      "summary": "Project will extend Lone Star Road from the eastern most current terminus (just east of Mill reek Road) to Tredinick Parkway.\n(Phase 2) Design and construction for roadway, drainage, and shared-use path improvements from Mathews Manor Drive to Mill Creek Road, including intersection improvements at Mill Creek Road. Project includes landscaping and lighting enhancements at the Solera Terrace Roundabout. Official Jacksonville capital project 010398, currently in planning. No confirmed physical work dates or route geometry.",
+      "status": "Planning",
+      "county": "Duval",
+      "sourceURL": "https://maps.coj.net/capitalprojects/",
+      "checkedAt": "2026-12-21T22:19:23.749609+00:00",
+      "start": null,
+      "completion": null,
+      "aliases": [
+        "Lone Star Road Extension Phase 2",
+        "010398"
+      ],
+      "documents": [
+        {
+          "title": "City capital project 010398",
+          "url": "https://maps.coj.net/capitalprojects/"
+        }
+      ],
+      "mapURL": null,
+      "publicationAllowed": false
+    },
+    {
+      "id": "FL-12031:coj-capital:010560:planning",
+      "title": "Arlington Road Bridge (Site 2)",
+      "summary": "This project will design a medium-term (5-8 years) repair to these voids to make the road safe for travel and provide a permanent MOT solution to provide better public safety. A full bridge replacement project will follow once funding is available. Official Jacksonville capital project 010560, currently in planning. No confirmed physical work dates or route geometry.",
+      "status": "Planning",
+      "county": "Duval",
+      "sourceURL": "https://maps.coj.net/capitalprojects/",
+      "checkedAt": "2026-12-21T22:19:23.749614+00:00",
+      "start": null,
+      "completion": null,
+      "aliases": [
+        "Arlington Road Bridge (Site 2)",
+        "010560"
+      ],
+      "documents": [
+        {
+          "title": "City capital project 010560",
+          "url": "https://maps.coj.net/capitalprojects/"
+        }
+      ],
+      "mapURL": null,
+      "publicationAllowed": false
+    },
+    {
+      "id": "FL-12031:coj-capital:010894:planning",
+      "title": "Wigmore Street Vehicle Overpass",
+      "summary": "Planning, design, and construction of a vehicular overpass spanning a section of Wigmore Street.  The proposed two-lane vehicular overpass will span all four at-grade railroad crossings so as to alleviate expected vehicular congestion and rail to vehicle conflicts and safety hazards. Official Jacksonville capital project 010894, currently in planning. No confirmed physical work dates or route geometry.",
+      "status": "Planning",
+      "county": "Duval",
+      "sourceURL": "https://maps.coj.net/capitalprojects/",
+      "checkedAt": "2026-12-21T22:19:23.749617+00:00",
+      "start": null,
+      "completion": null,
+      "aliases": [
+        "Wigmore Street Vehicle Overpass",
+        "010894"
+      ],
+      "documents": [
+        {
+          "title": "City capital project 010894",
+          "url": "https://maps.coj.net/capitalprojects/"
+        }
+      ],
+      "mapURL": null,
+      "publicationAllowed": false
+    },
+    {
+      "id": "FL-12031:coj-capital:011204:planning",
+      "title": "Trout River Blvd Sidewalk (New)",
+      "summary": "Design and construction of a new sidewalk on Trout River Blvd. from Old Kings Road to New Kings Road. Official Jacksonville capital project 011204, currently in planning. No confirmed physical work dates or route geometry.",
+      "status": "Planning",
+      "county": "Duval",
+      "sourceURL": "https://maps.coj.net/capitalprojects/",
+      "checkedAt": "2026-12-21T22:19:23.749620+00:00",
+      "start": null,
+      "completion": null,
+      "aliases": [
+        "Trout River Blvd Sidewalk (New)",
+        "011204"
+      ],
+      "documents": [
+        {
+          "title": "City capital project 011204",
+          "url": "https://maps.coj.net/capitalprojects/"
+        }
+      ],
+      "mapURL": null,
+      "publicationAllowed": false
+    },
+    {
+      "id": "FL-12031:coj-capital:011209:planning",
+      "title": "Beverly Nalle Drainage Improvements",
+      "summary": "Design and construction of a new ditch swale, with inlets and new pipe system that will outlet to Holly Oaks Lake. Official Jacksonville capital project 011209, currently in planning. No confirmed physical work dates or route geometry.",
+      "status": "Planning",
+      "county": "Duval",
+      "sourceURL": "https://maps.coj.net/capitalprojects/",
+      "checkedAt": "2026-12-21T22:19:23.749622+00:00",
+      "start": null,
+      "completion": null,
+      "aliases": [
+        "Beverly Nalle Drainage Improvements",
+        "011209"
+      ],
+      "documents": [
+        {
+          "title": "City capital project 011209",
+          "url": "https://maps.coj.net/capitalprojects/"
+        }
+      ],
+      "mapURL": null,
+      "publicationAllowed": false
+    },
+    {
+      "id": "FL-12031:coj-capital:011210:planning",
+      "title": "Ibis Road Drainage Improvements",
+      "summary": "Design and construction to upgrade the existing stormwater system to alleviate street flooding on Ibis Rd. Official Jacksonville capital project 011210, currently in planning. No confirmed physical work dates or route geometry.",
+      "status": "Planning",
+      "county": "Duval",
+      "sourceURL": "https://maps.coj.net/capitalprojects/",
+      "checkedAt": "2026-12-21T22:19:23.749624+00:00",
+      "start": null,
+      "completion": null,
+      "aliases": [
+        "Ibis Road Drainage Improvements",
+        "011210"
+      ],
+      "documents": [
+        {
+          "title": "City capital project 011210",
+          "url": "https://maps.coj.net/capitalprojects/"
+        }
+      ],
+      "mapURL": null,
+      "publicationAllowed": false
+    },
+    {
+      "id": "FL-12031:coj-capital:011212:planning",
+      "title": "Lakemont Drive Embankment Repair",
+      "summary": "Repair of a failing ditch embankment between Lakemont Drive and South Brackridge Boulevard. Official Jacksonville capital project 011212, currently in planning. No confirmed physical work dates or route geometry.",
+      "status": "Planning",
+      "county": "Duval",
+      "sourceURL": "https://maps.coj.net/capitalprojects/",
+      "checkedAt": "2026-12-21T22:19:23.749627+00:00",
+      "start": null,
+      "completion": null,
+      "aliases": [
+        "Lakemont Drive Embankment Repair",
+        "011212"
+      ],
+      "documents": [
+        {
+          "title": "City capital project 011212",
+          "url": "https://maps.coj.net/capitalprojects/"
+        }
+      ],
+      "mapURL": null,
+      "publicationAllowed": false
+    },
+    {
+      "id": "FL-12031:coj-capital:011223:planning",
+      "title": "Starratt Road and Yellow Bluff Road Intersection",
+      "summary": "The project consists of improvements at the intersection of Starratt Road and Yellow Bluff Road, including milling and resurfacing, roadway geometry improvements, traffic signal modifications, lighting, signing and pavement markings, drainage improvements, and construction of a new stormwater pond.\nDesign of intersection improvements consisting of a NB left turn lane with 250 LF of storage and an EB left turn lane with 150 LF of storage. Official Jacksonville capital project 011223, currently in planning. No confirmed physical work dates or route geometry.",
+      "status": "Planning",
+      "county": "Duval",
+      "sourceURL": "https://maps.coj.net/capitalprojects/",
+      "checkedAt": "2026-12-21T22:19:23.749630+00:00",
+      "start": null,
+      "completion": null,
+      "aliases": [
+        "Starratt Road and Yellow Bluff Road Intersection",
+        "011223"
+      ],
+      "documents": [
+        {
+          "title": "City capital project 011223",
+          "url": "https://maps.coj.net/capitalprojects/"
+        }
+      ],
+      "mapURL": null,
+      "publicationAllowed": false
+    },
+    {
+      "id": "FL-12031:coj-capital:011242:planning",
+      "title": "Pecan Park Road Widening \u2013 I-95 to Main Street",
+      "summary": "Roadway improvements to widen Pecan Park Road from two lanes to potentially five lanes between I-95 and Main Street. The project is intended to address increased vehicle and pedestrian/bicycle traffic from new residential and commercial developments within the project limits. Official Jacksonville capital project 011242, currently in planning. No confirmed physical work dates or route geometry.",
+      "status": "Planning",
+      "county": "Duval",
+      "sourceURL": "https://maps.coj.net/capitalprojects/",
+      "checkedAt": "2026-12-21T22:19:23.749632+00:00",
+      "start": null,
+      "completion": null,
+      "aliases": [
+        "Pecan Park Road Widening \u2013 I-95 to Main Street",
+        "011242"
+      ],
+      "documents": [
+        {
+          "title": "City capital project 011242",
+          "url": "https://maps.coj.net/capitalprojects/"
+        }
+      ],
+      "mapURL": null,
+      "publicationAllowed": false
+    },
+    {
+      "id": "FL-12031:coj-capital:011357:planning",
+      "title": "Belvedere Street Sidewalks",
+      "summary": "Design and construction of sidewalk along one side of Belvedere Street from 13th Avenue to Lem Turner Road. Official Jacksonville capital project 011357, currently in planning. No confirmed physical work dates or route geometry.",
+      "status": "Planning",
+      "county": "Duval",
+      "sourceURL": "https://maps.coj.net/capitalprojects/",
+      "checkedAt": "2026-12-21T22:19:23.749634+00:00",
+      "start": null,
+      "completion": null,
+      "aliases": [
+        "Belvedere Street Sidewalks",
+        "011357"
+      ],
+      "documents": [
+        {
+          "title": "City capital project 011357",
+          "url": "https://maps.coj.net/capitalprojects/"
+        }
+      ],
+      "mapURL": null,
+      "publicationAllowed": false
+    },
+    {
+      "id": "FL-12031:coj-capital:011363:planning",
+      "title": "Seabreeze Drive Drainage Improvement",
+      "summary": "Install three check valves in existing storm pipes to prevent high tide from the intracoastal back-flowing up the pipes and flooding the neighborhood. Official Jacksonville capital project 011363, currently in planning. No confirmed physical work dates or route geometry.",
+      "status": "Planning",
+      "county": "Duval",
+      "sourceURL": "https://maps.coj.net/capitalprojects/",
+      "checkedAt": "2026-12-21T22:19:23.749636+00:00",
+      "start": null,
+      "completion": null,
+      "aliases": [
+        "Seabreeze Drive Drainage Improvement",
+        "011363"
+      ],
+      "documents": [
+        {
+          "title": "City capital project 011363",
+          "url": "https://maps.coj.net/capitalprojects/"
+        }
+      ],
+      "mapURL": null,
+      "publicationAllowed": false
+    },
+    {
+      "id": "FL-12031:coj-capital:011365:planning",
+      "title": "Sunbeam Road Underdrain Repair Project",
+      "summary": "This project will remove and replace the existing underdrains, curb and gutter, sidewalk and a half travel lane for a length of roughly 900 feet. Phase 1 of this project covers CARE issue 2014-167361 and the construction contract is $185,395.93. Official Jacksonville capital project 011365, currently in planning. No confirmed physical work dates or route geometry.",
+      "status": "Planning",
+      "county": "Duval",
+      "sourceURL": "https://maps.coj.net/capitalprojects/",
+      "checkedAt": "2026-12-21T22:19:23.749639+00:00",
+      "start": null,
+      "completion": null,
+      "aliases": [
+        "Sunbeam Road Underdrain Repair Project",
+        "011365"
+      ],
+      "documents": [
+        {
+          "title": "City capital project 011365",
+          "url": "https://maps.coj.net/capitalprojects/"
+        }
+      ],
+      "mapURL": null,
+      "publicationAllowed": false
     }
   ],
-  "sourceSHA256": "afea37bd959a58dcb3ef6095fa6a7fb168fbc614e9e4d806d48208c45f975db4",
+  "sourceSHA256": "0ea4f439e5acb258539f38550589247b8b460c372db549fa24c7c1ce4c7e50f4",
   "notice": "Procurement quarters, bid deadlines and capital funding years are not physical construction dates. No uncertain road pins or route geometry.",
-  "revision": "229758e8f5d375743b10190ea46477afb8736c9a9dbcf090fc27fc38b37130c5"
+  "revision": "cac22240ba1bacd6118112e7cca6ab2d9b66540f6adabacad8c977148c2b6b1b"
 }
