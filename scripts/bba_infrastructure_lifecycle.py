@@ -4,7 +4,7 @@ import hashlib
 import json
 import re
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit
 
 import requests
 from bs4 import BeautifulSoup
@@ -31,7 +31,11 @@ SOURCES = [
     (['Flagler'], 'need', 'https://www.fdot.gov/topics/fdot-work-program/district-5-wp-public-hearings'),
     (NORTH, 'bid', 'https://www.fdot.gov/contracts/district-offices/d2/lettings/dist-letting-project-info.shtm'),
     (['Flagler'], 'bid', 'https://www.fdot.gov/contracts/district-offices/d5/lettings/dist-letting-project-info.shtm'),
-    (COUNTIES, 'award', 'https://bidletting.fdot.gov/LettingMain'),
+    (NORTH, 'award', 'https://www.fdot.gov/contracts/district-offices/d2/lettings'),
+    (['Flagler'], 'award', 'https://www.fdot.gov/contracts/district-offices/d5/lettings/dist-letting-project-info.shtm'),
+    (COUNTIES, 'award', 'https://www.fdot.gov/contracts/lettings'),
+    (TPO, 'need', 'https://cdn.northfloridatpo.com/v1/uploads/documents/Technical_Report_4_2050_Needs_Plan-4.pdf'),
+    (TPO, 'long_range', 'https://cdn.northfloridatpo.com/v1/uploads/documents/Technical_Report_5_Cost_Feasible_Plan_Development-2-1.pdf'),
     (COUNTIES, 'construction', 'https://www.fdot.gov/agencyresources/projects.shtm'),
     (COUNTIES, 'engineering', 'https://www.fdot.gov/agencyresources/projects.shtm'),
 ]
@@ -39,7 +43,7 @@ PROCUREMENT = dict(zip(COUNTIES, [
     'https://www.bakercountyfl.org/purchasing.php',
     'https://www.claycountygov.com/government/purchasing/formal-bid-solicitations',
     'https://www.jacksonville.gov/departments/office-of-administrative-services/procurement/jacksonville-area-bidding-opportunities',
-    'https://www.flaglercounty.gov/departments/financial-services/purchasing',
+    'https://www.flaglercounty.gov/Government/Departments/Financial-Services/Office-of-Procurement-and-Contracts-OPC',
     'https://www.nassaucountyfl.com/1442/Procurement',
     'https://www.putnam-fl.com/departments/general-services/procurement/',
     'https://www.sjcfl.us/active-bids/',
@@ -71,6 +75,42 @@ def evidence(text):
     return [{'financialProjectID': key, 'excerpt': value} for key, value in matches.items()]
 
 
+def award_rows(soup):
+    """Only dated official award table rows; intent or preliminary results are insufficient."""
+    rows = []
+    for table in soup.find_all('table'):
+        header = ' '.join(table.get_text(' ', strip=True).split())
+        if 'DATE AWARDED' not in header.upper():
+            continue
+        for row in table.select('tr'):
+            cells = [' '.join(cell.get_text(' ', strip=True).split()) for cell in row.select('td')]
+            if len(cells) < 3 or not re.fullmatch(r'[A-Z][A-Z0-9]{3,8}(?:-R\d+)?', cells[0]):
+                continue
+            if not re.fullmatch(r'\d{1,2}/\d{1,2}/\d{4}', cells[-1]):
+                continue
+            rows.append({'contractID': cells[0], 'contractor': cells[1], 'dateAwarded': cells[-1], 'countyVerification': 'requires exact project join'})
+    return rows
+
+
+def linked_documents(source):
+    if source['stage'] not in {'bid', 'need', 'long_range', 'funding'}:
+        return []
+    hosts = {'fdotwww.blob.core.windows.net', 'cdn.northfloridatpo.com', 'www.r2ctpo.org'}
+    links = []
+    for link in source.get('documentLinks', []):
+        url = link['url']
+        parsed = urlsplit(url)
+        if parsed.scheme != 'https' or parsed.hostname not in hosts or not parsed.path.lower().endswith('.pdf'):
+            continue
+        if source['stage'] == 'bid' and 'advertisement' not in link['title'].lower():
+            continue
+        if source['stage'] != 'bid' and not re.search(r'needs plan|cost feasible|adopted|priority projects|final report', link['title'], re.I):
+            continue
+        if url not in links:
+            links.append(url)
+    return [(source['countiesInSourceScope'], source['stage'], u) for u in links[:2]]
+
+
 def inspect(source):
     counties, stage, url = source
     result = {'countiesInSourceScope': counties, 'stage': stage, 'sourceURL': url, 'checkedAt': stamp(), 'status': 'unavailable', 'projectEvidence': []}
@@ -84,6 +124,8 @@ def inspect(source):
             for tag in soup(['script', 'style', 'nav', 'footer']):
                 tag.decompose()
             text = soup.get_text('\n', strip=True)
+            if stage == 'award':
+                result['datedAwardRows'] = award_rows(soup)
             result['documentLinks'] = [{'title': a.get_text(' ', strip=True), 'url': urljoin(final, a['href'])} for a in soup.select('a[href]') if re.search(r'award|bid|letting|project|plan|\.pdf', a.get_text(' ', strip=True) + a['href'], re.I)][:100]
         if len(text) < 100 or re.search(r'access denied|verify you are human|just a moment', text[:1000], re.I):
             raise ValueError('no usable public source content')
@@ -127,6 +169,12 @@ def publish_capital(root):
 def main():
     # PDF extraction uses a process alarm; run it on the main thread.
     sources = [inspect(source) for source in SOURCES]
+    seen = {source[2] for source in SOURCES}
+    for source in list(sources):
+        for linked in linked_documents(source):
+            if linked[2] not in seen:
+                seen.add(linked[2])
+                sources.append(inspect(linked))
     roads = road_run(root=ROOT, max_details=500, county_scope={'baker', 'clay', 'duval', 'flagler', 'nassau', 'putnam', 'stjohns'})
     coverage = {county: {stage: {'checked': sum(s['status'] == 'checked' for s in sources if county in s['countiesInSourceScope'] and stage == s['stage']), 'unavailable': sum(s['status'] != 'checked' for s in sources if county in s['countiesInSourceScope'] and stage == s['stage'])} for stage in STAGES} for county in COUNTIES}
     try:
