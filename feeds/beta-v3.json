@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "audience": "bba-beta",
-  "generatedAt": "2026-12-21T19:56:10.866362+00:00",
-  "revision": "9a0d148cd248d4d4d6d7498df4d8bc34ad57af0b35089644633b78b0897fcb44",
+  "generatedAt": "2026-12-21T21:42:27.686474+00:00",
+  "revision": "53bbc8c97347b6273427191ee93e8cfb410f632de0e11ef8a501671a08d98a8b",
   "counties": [
     "FL-12109",
     "FL-12035",
@@ -15781,7 +15781,14 @@
       "locationSourceKind": "Estimated representative project area; not a surveyed work footprint",
       "coordinateVerification": "official_project_area_estimate",
       "evidenceConfidence": "official_geometry_estimated_work_location",
-      "projectHorizon": "unknown"
+      "projectHorizon": "unknown",
+      "researchContext": "Timing verification: 2026-12-21 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:flagler-development:2718234d-1877-439f-a987-075bd7c5fe5a:20",
@@ -16006,7 +16013,14 @@
       "locationSourceKind": "Estimated representative project area; not a surveyed work footprint",
       "coordinateVerification": "official_project_area_estimate",
       "evidenceConfidence": "official_geometry_estimated_work_location",
-      "projectHorizon": "unknown"
+      "projectHorizon": "unknown",
+      "researchContext": "Timing verification: 2026-12-21 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:flagler-development:8690f2b9-473a-4b3f-b09b-e24b82b40491:27",
@@ -16390,7 +16404,14 @@
       "locationSourceKind": "Estimated representative project area; not a surveyed work footprint",
       "coordinateVerification": "official_project_area_estimate",
       "evidenceConfidence": "official_geometry_estimated_work_location",
-      "projectHorizon": "unknown"
+      "projectHorizon": "unknown",
+      "researchContext": "Timing verification: 2026-12-21 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:flagler-development:e4ec4d10-1de7-44f7-96c2-7c4193809c29:39",
@@ -16516,7 +16537,14 @@
       "locationSourceKind": "Estimated representative project area; not a surveyed work footprint",
       "coordinateVerification": "official_project_area_estimate",
       "evidenceConfidence": "official_geometry_estimated_work_location",
-      "projectHorizon": "unknown"
+      "projectHorizon": "unknown",
+      "researchContext": "Timing verification: 2026-12-21 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:flagler-development:ad873f84-fe7a-462f-b3dd-9e53fa2f1f29:44",
@@ -17306,7 +17334,14 @@
       "locationSourceKind": "Estimated representative project area; not a surveyed work footprint",
       "coordinateVerification": "official_project_area_estimate",
       "evidenceConfidence": "official_geometry_estimated_work_location",
-      "projectHorizon": "unknown"
+      "projectHorizon": "unknown",
+      "researchContext": "Timing verification: 2026-12-21 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:flagler-development:33c9cd6b-fb1a-4f15-8911-8fc7ac16ffb9:70",
@@ -17857,7 +17892,14 @@
       "locationSourceKind": "Estimated representative project area; not a surveyed work footprint",
       "coordinateVerification": "official_project_area_estimate",
       "evidenceConfidence": "official_geometry_estimated_work_location",
-      "projectHorizon": "unknown"
+      "projectHorizon": "unknown",
+      "researchContext": "Timing verification: 2026-12-21 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:flagler-development:184a8378-ba22-4e2b-87a1-21f7f57482ed:88",
@@ -18082,7 +18124,14 @@
       "locationSourceKind": "Estimated representative project area; not a surveyed work footprint",
       "coordinateVerification": "official_project_area_estimate",
       "evidenceConfidence": "official_geometry_estimated_work_location",
-      "projectHorizon": "unknown"
+      "projectHorizon": "unknown",
+      "researchContext": "Timing verification: 2026-12-21 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:flagler-development:8f1d4d01-ca76-416a-bdca-7096bc602f64:95",
@@ -20157,7 +20206,14 @@
       "locationSourceKind": "Estimated representative project area; not a surveyed work footprint",
       "coordinateVerification": "official_project_area_estimate",
       "evidenceConfidence": "official_geometry_estimated_work_location",
-      "projectHorizon": "unknown"
+      "projectHorizon": "unknown",
+      "researchContext": "Timing verification: 2026-12-21 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:flagler-development:8a3f02ca-e10a-4549-acbe-8cd83a20b255:188",
@@ -22289,10 +22345,10 @@
       "evidenceConfidence": "official_geometry_estimated_work_location",
       "projectHorizon": "unknown",
       "locationSourceRef": "https://maps.claycountygov.com/server/rest/services/EnerGov_CSS_Dev_Map/MapServer/26/query?objectIds=3165&outFields=OBJECTID%2CSOURCE%2CAMMENDED%2CORDINANCE_2&outSR=4326&f=pjson",
-      "researchContext": "Timing verification: 2026-12-15 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "researchContext": "Timing verification: 2026-12-21 — Construction timing still needs verification. Planning events are separate from construction schedules.",
       "timingVerificationSummary": {
         "state": "awaiting_ai_research",
-        "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+        "checkedAt": "2026-12-21T21:41:51.243557+00:00",
         "acceptedWorkClaims": 0,
         "conflicts": []
       }
@@ -22325,10 +22381,10 @@
       "evidenceConfidence": "official_geometry_estimated_work_location",
       "projectHorizon": "unknown",
       "locationSourceRef": "https://maps.claycountygov.com/server/rest/services/EnerGov_CSS_Dev_Map/MapServer/26/query?objectIds=3166&outFields=OBJECTID%2CSOURCE%2CAMMENDED%2CORDINANCE_2&outSR=4326&f=pjson",
-      "researchContext": "Timing verification: 2026-12-15 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "researchContext": "Timing verification: 2026-12-21 — Construction timing still needs verification. Planning events are separate from construction schedules.",
       "timingVerificationSummary": {
         "state": "awaiting_ai_research",
-        "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+        "checkedAt": "2026-12-21T21:41:51.243557+00:00",
         "acceptedWorkClaims": 0,
         "conflicts": []
       }
@@ -22361,10 +22417,10 @@
       "evidenceConfidence": "official_geometry_estimated_work_location",
       "projectHorizon": "unknown",
       "locationSourceRef": "https://maps.claycountygov.com/server/rest/services/EnerGov_CSS_Dev_Map/MapServer/26/query?objectIds=3167&outFields=OBJECTID%2CSOURCE%2CAMMENDED%2CORDINANCE_2&outSR=4326&f=pjson",
-      "researchContext": "Timing verification: 2026-12-15 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "researchContext": "Timing verification: 2026-12-21 — Construction timing still needs verification. Planning events are separate from construction schedules.",
       "timingVerificationSummary": {
         "state": "awaiting_ai_research",
-        "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+        "checkedAt": "2026-12-21T21:41:51.243557+00:00",
         "acceptedWorkClaims": 0,
         "conflicts": []
       }
@@ -22469,10 +22525,10 @@
       "evidenceConfidence": "official_geometry_estimated_work_location",
       "projectHorizon": "unknown",
       "locationSourceRef": "https://maps.claycountygov.com/server/rest/services/EnerGov_CSS_Dev_Map/MapServer/26/query?objectIds=3170&outFields=OBJECTID%2CSOURCE%2CAMMENDED%2CORDINANCE_2&outSR=4326&f=pjson",
-      "researchContext": "Timing verification: 2026-12-15 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "researchContext": "Timing verification: 2026-12-21 — Construction timing still needs verification. Planning events are separate from construction schedules.",
       "timingVerificationSummary": {
         "state": "awaiting_ai_research",
-        "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+        "checkedAt": "2026-12-21T21:41:51.243557+00:00",
         "acceptedWorkClaims": 0,
         "conflicts": []
       }
@@ -22647,10 +22703,10 @@
       "evidenceConfidence": "official_geometry_estimated_work_location",
       "projectHorizon": "unknown",
       "locationSourceRef": "https://services9.arcgis.com/pH6fw9gU2oojPvt8/arcgis/rest/services/Clay_County_Bonding_Projects_GIS_Viewer_WFL1/FeatureServer/3/query?objectIds=2&outFields=FID%2CId%2CProject%2CProjectNo%2CProject_Name&outSR=4326&f=pjson",
-      "researchContext": "Timing verification: 2026-12-15 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "researchContext": "Timing verification: 2026-12-21 — Construction timing still needs verification. Planning events are separate from construction schedules.",
       "timingVerificationSummary": {
         "state": "awaiting_ai_research",
-        "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+        "checkedAt": "2026-12-21T21:41:51.243557+00:00",
         "acceptedWorkClaims": 0,
         "conflicts": []
       }
@@ -22787,10 +22843,10 @@
       "evidenceConfidence": "official_geometry_estimated_work_location",
       "projectHorizon": "unknown",
       "locationSourceRef": "https://services9.arcgis.com/pH6fw9gU2oojPvt8/arcgis/rest/services/Clay_County_Bonding_Projects_GIS_Viewer_WFL1/FeatureServer/3/query?objectIds=6&outFields=FID%2CId%2CProject%2CProjectNo%2CProject_Name&outSR=4326&f=pjson",
-      "researchContext": "Timing verification: 2026-12-15 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "researchContext": "Timing verification: 2026-12-21 — Construction timing still needs verification. Planning events are separate from construction schedules.",
       "timingVerificationSummary": {
         "state": "awaiting_ai_research",
-        "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+        "checkedAt": "2026-12-21T21:41:51.243557+00:00",
         "acceptedWorkClaims": 0,
         "conflicts": []
       }
@@ -22822,10 +22878,10 @@
       "evidenceConfidence": "official_geometry_estimated_work_location",
       "projectHorizon": "unknown",
       "locationSourceRef": "https://services9.arcgis.com/pH6fw9gU2oojPvt8/arcgis/rest/services/Clay_County_Bonding_Projects_GIS_Viewer_WFL1/FeatureServer/3/query?objectIds=8&outFields=FID%2CId%2CProject%2CProjectNo%2CProject_Name&outSR=4326&f=pjson",
-      "researchContext": "Timing verification: 2026-12-15 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "researchContext": "Timing verification: 2026-12-21 — Construction timing still needs verification. Planning events are separate from construction schedules.",
       "timingVerificationSummary": {
         "state": "awaiting_ai_research",
-        "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+        "checkedAt": "2026-12-21T21:41:51.243557+00:00",
         "acceptedWorkClaims": 0,
         "conflicts": []
       }
@@ -26322,12 +26378,12 @@
         "Governors Park South",
         "Laurelton"
       ],
-      "researchContext": "Developer reports construction on the community website checked 2026-12-03. This is a source statement, not an independent site inspection. Plan approval/completion dates are not physical-work dates. North/South district and later expansion boundaries are distinct. County case PLAT0425-00014 links the Governors Park name to a Laurelton phase in its description; phase numbers differ and are not treated as interchangeable.\nTiming verification: 2026-12-15 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "researchContext": "Developer reports construction on the community website checked 2026-12-03. This is a source statement, not an independent site inspection. Plan approval/completion dates are not physical-work dates. North/South district and later expansion boundaries are distinct. County case PLAT0425-00014 links the Governors Park name to a Laurelton phase in its description; phase numbers differ and are not treated as interchangeable.\nTiming verification: 2026-12-21 — Construction timing still needs verification. Planning events are separate from construction schedules.",
       "dateCheckedAt": "2026-12-03T22:50:30.778107+00:00",
       "dateCheckStatus": "Primary developer reports ongoing community development; no exact physical-work dates assigned.",
       "timingVerificationSummary": {
         "state": "awaiting_ai_research",
-        "checkedAt": "2026-12-15T10:51:13.763606+00:00",
+        "checkedAt": "2026-12-21T21:41:51.243557+00:00",
         "acceptedWorkClaims": 0,
         "conflicts": []
       }
@@ -41107,7 +41163,14 @@
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12504924&PopUp=1",
           "checkedAt": "2026-12-14T02:07:34.367179+00:00"
         }
-      ]
+      ],
+      "researchContext": "Timing verification: 2026-12-21 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "65 Surf Drive Pool",
@@ -41855,7 +41918,14 @@
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12503697&PopUp=1",
           "checkedAt": "2026-12-15T07:53:23.202233+00:00"
         }
-      ]
+      ],
+      "researchContext": "Timing verification: 2026-12-21 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "Nocatee Adventure Trail Self Storage",
@@ -41933,7 +42003,14 @@
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12417173&PopUp=1",
           "checkedAt": "2026-12-15T07:53:23.202233+00:00"
         }
-      ]
+      ],
+      "researchContext": "Timing verification: 2026-12-21 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "Free Kids Academy",
@@ -42666,7 +42743,14 @@
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12414488&PopUp=1",
           "checkedAt": "2026-12-17T16:48:43.897137+00:00"
         }
-      ]
+      ],
+      "researchContext": "Timing verification: 2026-12-21 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "The Fresh Market - Bar",
@@ -43134,7 +43218,14 @@
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12417399&PopUp=1",
           "checkedAt": "2026-12-17T16:48:43.897137+00:00"
         }
-      ]
+      ],
+      "researchContext": "Timing verification: 2026-12-21 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "ABC Fine Wine & Spirits",
@@ -43251,7 +43342,14 @@
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12417033&PopUp=1",
           "checkedAt": "2026-12-17T16:48:43.897137+00:00"
         }
-      ]
+      ],
+      "researchContext": "Timing verification: 2026-12-21 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "FIFTH THIRD BANK MURABELLA ATM W/DRIVE THRU CANOPY",
@@ -43290,7 +43388,14 @@
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12417065&PopUp=1",
           "checkedAt": "2026-12-17T16:48:43.897137+00:00"
         }
-      ]
+      ],
+      "researchContext": "Timing verification: 2026-12-21 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "Panther Ideal Holdings Carport",
@@ -43368,7 +43473,14 @@
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12412433&PopUp=1",
           "checkedAt": "2026-12-17T16:48:43.897137+00:00"
         }
-      ]
+      ],
+      "researchContext": "Timing verification: 2026-12-21 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "Condo #104 - Exterior Infills / Stucco Repairs",
@@ -43879,7 +43991,14 @@
         "Agricola",
         "Agricola Property",
         "Bellamy Property Holdings"
-      ]
+      ],
+      "researchContext": "Timing verification: 2026-12-21 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "Borland Groover WGV",
