@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-20T20:10:34.801829+00:00",
-  "revision": "e9177fad9fdcadaec240b38f008b226ee63ab15d0b01f3bcb4d1ad670088b511",
-  "count": 998,
+  "generatedAt": "2026-12-21T19:54:48.412749+00:00",
+  "revision": "d36efbc3ed81c6c8648b3eb6e0d9e640c75ca621c4ff5f3bc433ae5b1686b635",
+  "count": 1006,
   "changes": {
-    "added": 79,
-    "updated": 701,
+    "added": 87,
+    "updated": 688,
     "retained": 998,
     "withheld": [
       {
@@ -35,7 +35,7 @@
         "projectId": "REZ2026000017",
         "disposition": "denied",
         "sourceURL": "https://sjcfl.maps.arcgis.com/apps/instant/basic/index.html?appid=3fb1ca4c55be457bb294678067b8c9e6&find=REZ+2026-017",
-        "checkedAt": "2026-12-20T20:10:48.464958+00:00"
+        "checkedAt": "2026-12-21T19:55:03.618458+00:00"
       },
       {
         "projectId": "NZVAR2022000008",
@@ -4446,7 +4446,7 @@
     ],
     "skipped": [
       {
-        "object_id": 235725,
+        "object_id": 236025,
         "reason": "identical duplicate application row merged"
       }
     ]
