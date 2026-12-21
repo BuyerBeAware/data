@@ -31,6 +31,9 @@ jobs:
           restore-keys: clay-public-plans-v1-
       - name: Correlate case histories with current anonymous public plan records
         run: python scripts/bba_clay_deep_dive.py --detail-limit 200
+      - name: Cross-check watched master development parcels and state permits
+        if: always()
+        run: python scripts/bba_clay_parcel_watch.py
       - name: Preserve app feeds
         if: always()
         run: git diff --exit-code -- projects.json feeds
