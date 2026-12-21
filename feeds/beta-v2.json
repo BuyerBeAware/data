@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "audience": "bba-beta",
-  "generatedAt": "2026-12-20T20:11:45.244511+00:00",
-  "revision": "794b41a1d16df6ca140a4c385c2c3845be1b6dbda795b1d31c254f37ee3b2d94",
+  "generatedAt": "2026-12-21T17:43:24.216037+00:00",
+  "revision": "bb1f0c9f43f68b142f1d022daf2731b1ec5f617e8156d903b5a9cbd229d6b82e",
   "counties": [
     "FL-12109",
     "FL-12035",
@@ -43832,6 +43832,52 @@
         "acceptedWorkClaims": 0,
         "conflicts": []
       }
+    },
+    {
+      "projectId": "FL-12019:community:agricola",
+      "countyID": "FL-12019",
+      "title": "Agricola master-planned community",
+      "type": "Residential Development",
+      "status": "PUD development approved; subdivision plan under review; construction activity unverified",
+      "plannedYear": "Not provided",
+      "latitude": 29.892984781137713,
+      "longitude": -81.68821229719859,
+      "details": "Master-planned residential development west of US 17 near Leno Road, south of First Coast Expressway. Original plan comprises approximately 3,145 acres and 4,000 residential units. County original PUD case PUD0923-00012; amendment PUD 26-0007 and development agreement DEV_AGREE2026000002. Current subdivision plan DEV_PLN0826-00054 is in review. SJRWMD conceptual ERP 245022-1 is pending. No individual home building permit or on-site construction phase established by the reviewed records. County portal lists CDD20260002 (Bellamy CDD) approved and CONAGREE2026000009 approved for an Agricola Phase 1 concurrency modification describing 1,250 single-family residences. This is a concurrency approval, not a building permit or construction observation.",
+      "schedule": "County planning and environmental review underway; building work dates and completion not verified.",
+      "sourceURL": "https://maps.claycountygov.com/portal/apps/mapviewer/index.html?webmap=196f11c3d78341e2bb18c3db36c4c552&center=-81.68821229719859,29.892984781137713&level=13",
+      "reviewOnly": true,
+      "publicationAllowed": false,
+      "locationPrecision": "estimated",
+      "locationEstimateBasis": "Representative interior point of original Agricola parcel 03-07-26-015793-000-00 from exact county parcel GIS, checked within Clay County Census boundary. A master development area estimate, not a surveyed work footprint or field-observed home construction site.",
+      "locationEvidenceURLs": [
+        "https://maps.claycountygov.com/portal/apps/mapviewer/index.html?webmap=196f11c3d78341e2bb18c3db36c4c552&center=-81.68821229719859,29.892984781137713&level=13",
+        "https://maps.claycountygov.com/server/rest/services/EnerGov_CSS_Dev_Map/MapServer/7/query?where=ParcelDisp%3D%2703-07-26-015793-000-00%27&outFields=ParcelDisp%2CTotalAcres&returnGeometry=true&outSR=4326&f=json",
+        "https://claycounty.novusagenda.com/agendapublic/CoverSheet.aspx?ItemID=14263&MeetingID=1943",
+        "https://clayfl.new.swagit.com/events/50232",
+        "https://claycountyfl-energovpub.tylerhost.net/apps/SelfService#/plan/c4d32ff8-99d2-4025-b7b0-760996601b60",
+        "https://claycountyfl-energovpub.tylerhost.net/apps/SelfService#/plan/0a56afb9-f88d-4296-b55b-921c5af1e391",
+        "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=245022&seqNo=1",
+        "https://claycountyfl-energovpub.tylerhost.net/apps/SelfService#/plan/9a4f8cd5-0678-4425-a88c-4ce564eee5be",
+        "https://claycountyfl-energovpub.tylerhost.net/apps/SelfService#/plan/6d6ef9bc-a504-408b-ae01-545a2881b549"
+      ],
+      "locationSourceRef": "https://maps.claycountygov.com/server/rest/services/EnerGov_CSS_Dev_Map/MapServer/7/query?where=ParcelDisp%3D%2703-07-26-015793-000-00%27&outFields=ParcelDisp%2CTotalAcres&returnGeometry=true&outSR=4326&f=json",
+      "locationReviewedAt": "2026-12-21T17:42:51.099351+00:00",
+      "locationSourceKind": "Official county parcel representative area",
+      "projectHorizon": "future",
+      "relatedApplicationIDs": [
+        "PUD0923-00012",
+        "PUD 26-0007",
+        "DEV_AGREE2026000002",
+        "DEV_PLN0826-00054",
+        "245022-1",
+        "CDD20260002",
+        "CONAGREE2026000009"
+      ],
+      "projectAliases": [
+        "Agricola",
+        "Agricola Property",
+        "Bellamy Property Holdings"
+      ]
     }
   ],
   "researchProjects": [
