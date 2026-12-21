@@ -52,8 +52,8 @@
       "countyID": "FL-12019",
       "title": "6B. First Coast Connector from SR 23 to CR 315 - DB",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
-      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
+      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -149,8 +149,8 @@
       "countyID": "FL-12019",
       "title": "6A. First Coast Connector from US 17 to CR 315 - Group 2",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
-      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
+      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -194,8 +194,8 @@
       "countyID": "FL-12019",
       "title": "1. County Road 218 from Pine Tree Ln to Cosmos Ave",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
-      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
+      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2647,8 +2647,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 26-0015",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
-      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
+      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2692,8 +2692,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 26-0017",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
-      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
+      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2737,8 +2737,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 26-0017",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
-      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
+      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2782,8 +2782,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 26-0024",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
-      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
+      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2827,8 +2827,8 @@
       "countyID": "FL-12019",
       "title": "Laurelton (Governors Park)",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-15T10:51:13.763606+00:00",
-      "nextCheckAt": "2026-12-16T10:51:13.763606+00:00",
+      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -6171,16 +6171,270 @@
         "FL-12035:flagler-development:eaf7e96f-e22e-47c9-8713-1cf1d4f011f4:98",
         "eaf7e96f-e22e-47c9-8713-1cf1d4f011f4"
       ]
+    },
+    "FL-12019:community:agricola": {
+      "fingerprint": "8e23df3c4da4075958afa92d6b54f9db6e804b180e37c256d8d9b552157a5114",
+      "countyID": "FL-12019",
+      "title": "Agricola master-planned community",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12019:community:agricola"
+      ]
+    },
+    "FL-12035:flagler-development:ee7f4152-a7cd-4d79-8a40-d10940c180fd:38": {
+      "fingerprint": "a7106af1361f5f4d6778d4a36d1a00f2ae55fb9dceb266697274364afd8b6ce1",
+      "countyID": "FL-12035",
+      "title": "Grand Landings Phase 3C",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:ee7f4152-a7cd-4d79-8a40-d10940c180fd:38",
+        "ee7f4152-a7cd-4d79-8a40-d10940c180fd"
+      ]
+    },
+    "SJC-BP-12503697": {
+      "fingerprint": "ad277d2cac73af35a5e947ffae03c86acdce65dba06bdc920e7deca0191273a2",
+      "countyID": "FL-12109",
+      "title": "St Augustine Surgery Center",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12503697",
+        "12503697"
+      ]
+    },
+    "FL-12035:flagler-development:eee8f9ac-792f-4a4a-9384-946b67d3a21d:43": {
+      "fingerprint": "851c3555298c3595c664071bd6ebf0b3b76f37b34c615964b6447d4a28826349",
+      "countyID": "FL-12035",
+      "title": "Grand Reserve Phase 1A and 1B",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:eee8f9ac-792f-4a4a-9384-946b67d3a21d:43",
+        "eee8f9ac-792f-4a4a-9384-946b67d3a21d"
+      ]
+    },
+    "SJC-BP-12504924": {
+      "fingerprint": "f345bcc4a8ed39c46cf71048d1d93f023e31bbe8e6bdb7230b3bdfdddd93254a",
+      "countyID": "FL-12109",
+      "title": "Oakbridge Marketing Office Renovation",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12504924",
+        "12504924"
+      ]
+    },
+    "FL-12035:flagler-development:f0f4a233-e6b7-4298-87ec-3bb6a18fd0ba:26": {
+      "fingerprint": "1489eb21d6eaf0fdb5e966d814c3ad65c9dc67d7c7afb84241f16d381eb2d745",
+      "countyID": "FL-12035",
+      "title": "Flagler Landing",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:f0f4a233-e6b7-4298-87ec-3bb6a18fd0ba:26",
+        "f0f4a233-e6b7-4298-87ec-3bb6a18fd0ba"
+      ]
+    },
+    "SJC-BP-12412433": {
+      "fingerprint": "1175ff1623124f646dc8db63e6fc7187472a843d77ab81406c825283170a5cf7",
+      "countyID": "FL-12109",
+      "title": "Walmart Durbin Park - Emergency Exit Doors",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12412433",
+        "12412433"
+      ]
+    },
+    "FL-12035:flagler-development:f33535b8-0858-412d-a37f-59c471142330:94": {
+      "fingerprint": "072933ab2ba07e844d8bd36b169331ac940eb9e30bba45125cd8388024e2cf30",
+      "countyID": "FL-12035",
+      "title": "Red Mill Pointe",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:f33535b8-0858-412d-a37f-59c471142330:94",
+        "f33535b8-0858-412d-a37f-59c471142330"
+      ]
+    },
+    "SJC-BP-12414488": {
+      "fingerprint": "ec8e005984ce58fce2adb078a5bc494f886515159aa0dd7c2e0f2e6a560ad127",
+      "countyID": "FL-12109",
+      "title": "David Gray Elect/Plumb/Heat & Air-ENFORCEMENT CASE",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12414488",
+        "12414488"
+      ]
+    },
+    "FL-12035:flagler-development:f3ad34d0-a5cc-4baa-ab3a-94f200eb19c5:87": {
+      "fingerprint": "65807b9d677e8696be39da3facf54c3815b3ddc14b131be7ac817cb5ae0d676c",
+      "countyID": "FL-12035",
+      "title": "Summer Tide",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:f3ad34d0-a5cc-4baa-ab3a-94f200eb19c5:87",
+        "f3ad34d0-a5cc-4baa-ab3a-94f200eb19c5"
+      ]
+    },
+    "SJC-BP-12417033": {
+      "fingerprint": "ab3464887b2a3320658b6a72c86b69b895ef4f51c52bf648cdf503cae69e57db",
+      "countyID": "FL-12109",
+      "title": "Fifth Third Bank Murabella",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12417033",
+        "12417033"
+      ]
+    },
+    "FL-12035:flagler-development:f3caf171-fcaa-471e-8bc4-1abe614a4f61:69": {
+      "fingerprint": "90de813d870acad5cd08db0c14b5bc66afee0c613b0bddaafc6e198691f9f893",
+      "countyID": "FL-12035",
+      "title": "Matanzas Cove",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:f3caf171-fcaa-471e-8bc4-1abe614a4f61:69",
+        "f3caf171-fcaa-471e-8bc4-1abe614a4f61"
+      ]
+    },
+    "SJC-BP-12417065": {
+      "fingerprint": "657ef2b6956ce1c2a2695a6984a2d2df12de8f0c22e49be99804680a055a07e5",
+      "countyID": "FL-12109",
+      "title": "FIFTH THIRD BANK MURABELLA ATM W/DRIVE THRU CANOPY",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12417065",
+        "12417065"
+      ]
+    },
+    "FL-12035:flagler-development:f6908f73-a0d2-4909-aa92-fac883e42941:19": {
+      "fingerprint": "989ba86d87464a20b0835798ff9c9a79f8117b7f107f096ddaa5685bbcd4414b",
+      "countyID": "FL-12035",
+      "title": "Cornerstone at Seminole Woods",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:f6908f73-a0d2-4909-aa92-fac883e42941:19",
+        "f6908f73-a0d2-4909-aa92-fac883e42941"
+      ]
+    },
+    "SJC-BP-12417173": {
+      "fingerprint": "9c39d175b76cc876ab608f7f1939730a226465a8fa2ea8cc1b9580ccba6504e2",
+      "countyID": "FL-12109",
+      "title": "JPMC Palencia Village Bank",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12417173",
+        "12417173"
+      ]
+    },
+    "FL-12035:flagler-development:f958340a-8851-42a3-97f0-db4a08cbf71a:182": {
+      "fingerprint": "c005f2f6f17225e9619a060ba630ca54db4c7528e6d406fb011b7e650173a041",
+      "countyID": "FL-12035",
+      "title": "Seminole Palms Townhomes",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:f958340a-8851-42a3-97f0-db4a08cbf71a:182",
+        "f958340a-8851-42a3-97f0-db4a08cbf71a"
+      ]
+    },
+    "SJC-BP-12417399": {
+      "fingerprint": "de62313d5020c85a1211a6ee727eb65c41027b6a407eb32da694f67f848efa8f",
+      "countyID": "FL-12109",
+      "title": "Panera Bread Drive-Thru Menu Board, Clearance Bar,",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
+      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12417399",
+        "12417399"
+      ]
     }
   },
-  "generatedAt": "2026-12-20T20:11:43.448478+00:00",
+  "generatedAt": "2026-12-21T21:41:51.243557+00:00",
   "lastRun": {
     "aiRequested": false,
     "aiStatus": "not_requested",
     "aiProjectsAttempted": 0,
     "model": "gpt-4.1",
-    "selected": 5,
-    "processed": 5,
+    "selected": 25,
+    "processed": 25,
     "textSourcesChecked": 0,
     "structuredSourceChecks": [
       {
@@ -6190,7 +6444,7 @@
       }
     ],
     "outcomes": {
-      "awaiting_ai_research": 5
+      "awaiting_ai_research": 25
     },
     "mapCoordinatesChanged": 0,
     "policy": "No schedule is invented. Application events are separate from physical work; accepted work claims need exact identity and phase evidence."
