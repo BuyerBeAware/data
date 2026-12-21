@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "audience": "bba-county-research-index-v1",
-  "checkedAt": "2026-12-20T20:15:44.703536+00:00",
-  "sourceRunID": 50674269346,
+  "checkedAt": "2026-12-21T22:16:37.379424+00:00",
+  "sourceRunID": 50911459956,
   "countyDatasets": [
     {
       "countyID": "FL-12003",
@@ -10,10 +10,10 @@
       "deliveryStatus": "updated_partial_research",
       "failure": null,
       "records": 38,
-      "datasetGeneratedAt": "2026-12-20T20:13:18.053433+00:00",
-      "revision": "8cf41fce6d6efdacb60525bf5a117432ccd8bdada4d86c7a50600c88f074c2fd",
-      "sourceRunID": 50674269346,
-      "latestAttemptRunID": 50674269346,
+      "datasetGeneratedAt": "2026-12-21T22:12:30.530963+00:00",
+      "revision": "94ff9acb3a02a45b1ba67b44314ff737bcf3971f31c78394a95540919dc4977b",
+      "sourceRunID": 50911459956,
+      "latestAttemptRunID": 50911459956,
       "latestAttemptIssues": [
         {
           "source": "https://www.bakercountyfl.org/communitydevelopment.php",
@@ -36,10 +36,10 @@
       "deliveryStatus": "updated_partial_research",
       "failure": null,
       "records": 404,
-      "datasetGeneratedAt": "2026-12-20T20:13:21.746303+00:00",
-      "revision": "ac5e2ffaa44ceff6f1552692148bebdc5528016bb11f85f8fb71ba41f840f8f6",
-      "sourceRunID": 50674269346,
-      "latestAttemptRunID": 50674269346,
+      "datasetGeneratedAt": "2026-12-21T22:12:56.441654+00:00",
+      "revision": "1854fe2c8884e01ea9fb9c07dbaec17cdabdd481517be40b796f08602d061bcc",
+      "sourceRunID": 50911459956,
+      "latestAttemptRunID": 50911459956,
       "latestAttemptIssues": [
         {
           "source": "https://www.claycountygov.com/government/planning-and-zoning/planning",
@@ -79,15 +79,89 @@
       "name": "Duval",
       "deliveryStatus": "updated_partial_research",
       "failure": null,
-      "records": 1699,
-      "datasetGeneratedAt": "2026-12-20T20:13:27.283661+00:00",
-      "revision": "151782a3f108056d956b50e76a04a82a9de2b96461b05e65f1774dae51ac2e32",
-      "sourceRunID": 50674269346,
-      "latestAttemptRunID": 50674269346,
-      "latestAttemptIssues": [],
+      "records": 1700,
+      "datasetGeneratedAt": "2026-12-21T22:15:49.416264+00:00",
+      "revision": "1b794aea965104dfcb1b1dbcdc8330ef24a756b00ab76b331661057e586ee88e",
+      "sourceRunID": 50911459956,
+      "latestAttemptRunID": 50911459956,
+      "latestAttemptIssues": [
+        {
+          "source": "news",
+          "status": "failed"
+        },
+        {
+          "source": "news",
+          "status": "failed"
+        },
+        {
+          "source": "news",
+          "status": "failed"
+        },
+        {
+          "source": "news",
+          "status": "failed"
+        },
+        {
+          "source": "news",
+          "status": "failed"
+        },
+        {
+          "source": "news",
+          "status": "failed"
+        },
+        {
+          "source": "news",
+          "status": "failed"
+        },
+        {
+          "source": "news",
+          "status": "failed"
+        }
+      ],
       "coverageComplete": false,
       "mapPublicationAllowed": false,
-      "sourceWarnings": []
+      "sourceWarnings": [
+        {
+          "source": "news",
+          "status": "failed",
+          "sourceUpdatedAt": null
+        },
+        {
+          "source": "news",
+          "status": "failed",
+          "sourceUpdatedAt": null
+        },
+        {
+          "source": "news",
+          "status": "failed",
+          "sourceUpdatedAt": null
+        },
+        {
+          "source": "news",
+          "status": "failed",
+          "sourceUpdatedAt": null
+        },
+        {
+          "source": "news",
+          "status": "failed",
+          "sourceUpdatedAt": null
+        },
+        {
+          "source": "news",
+          "status": "failed",
+          "sourceUpdatedAt": null
+        },
+        {
+          "source": "news",
+          "status": "failed",
+          "sourceUpdatedAt": null
+        },
+        {
+          "source": "news",
+          "status": "failed",
+          "sourceUpdatedAt": null
+        }
+      ]
     },
     {
       "countyID": "FL-12035",
@@ -95,10 +169,10 @@
       "deliveryStatus": "updated_partial_research",
       "failure": null,
       "records": 711,
-      "datasetGeneratedAt": "2026-12-20T20:14:03.149393+00:00",
-      "revision": "5a6977cbadb54e62bfbf58a7c464a59c913f110935f1796ba4e943fc0c7c4ebd",
-      "sourceRunID": 50674269346,
-      "latestAttemptRunID": 50674269346,
+      "datasetGeneratedAt": "2026-12-21T22:13:09.926426+00:00",
+      "revision": "946ecef9553c6a280b988a5e73f533c300eb8086fcb2f17c2bdc83bee6ad16dd",
+      "sourceRunID": 50911459956,
+      "latestAttemptRunID": 50911459956,
       "latestAttemptIssues": [
         {
           "source": "https://www.flaglercounty.gov/County-Services/Geographic-Information-Systems",
@@ -121,10 +195,10 @@
       "deliveryStatus": "updated_partial_research",
       "failure": null,
       "records": 271,
-      "datasetGeneratedAt": "2026-12-20T20:13:47.611320+00:00",
-      "revision": "087f062592110e4c448b30ff79bafb5e488e11b496267504468c9ad6e4c7c3d2",
-      "sourceRunID": 50674269346,
-      "latestAttemptRunID": 50674269346,
+      "datasetGeneratedAt": "2026-12-21T22:13:28.420430+00:00",
+      "revision": "808cd8acc61282fe778948368a0801b6a9265e7b909997fc7599cd5fd9812770",
+      "sourceRunID": 50911459956,
+      "latestAttemptRunID": 50911459956,
       "latestAttemptIssues": [],
       "coverageComplete": false,
       "mapPublicationAllowed": false,
@@ -136,10 +210,10 @@
       "deliveryStatus": "updated_partial_research",
       "failure": null,
       "records": 129,
-      "datasetGeneratedAt": "2026-12-20T20:14:06.544980+00:00",
-      "revision": "d253f4e2463e340433b1ff5fc883c64be79c99db451fc0884c36920acffff564",
-      "sourceRunID": 50674269346,
-      "latestAttemptRunID": 50674269346,
+      "datasetGeneratedAt": "2026-12-21T22:13:41.481401+00:00",
+      "revision": "c84ddf21b176b5f6a4fa7fa70ae414299abbfb444f7667992b630b5be7661c3c",
+      "sourceRunID": 50911459956,
+      "latestAttemptRunID": 50911459956,
       "latestAttemptIssues": [],
       "coverageComplete": false,
       "mapPublicationAllowed": false,
@@ -150,11 +224,11 @@
       "name": "St. Johns",
       "deliveryStatus": "updated_partial_research",
       "failure": null,
-      "records": 2007,
-      "datasetGeneratedAt": "2026-12-20T20:15:03.175777+00:00",
-      "revision": "a0672654441c18efab5babf57fa8bb3d0a5368e9ffee15fb2ff11edd85a3dfc3",
-      "sourceRunID": 50674269346,
-      "latestAttemptRunID": 50674269346,
+      "records": 1984,
+      "datasetGeneratedAt": "2026-12-21T22:14:29.127845+00:00",
+      "revision": "2b4913ec8856c2916847c28b383c2f511c4d2197af570ce87824c2d589d8180c",
+      "sourceRunID": 50911459956,
+      "latestAttemptRunID": 50911459956,
       "latestAttemptIssues": [],
       "coverageComplete": false,
       "mapPublicationAllowed": false,
