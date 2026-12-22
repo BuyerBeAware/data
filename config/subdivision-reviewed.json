@@ -1,4 +1,44 @@
 [
-  {"plat":"2025000009","plan":"2024000003","title":"Iron Branch Acres (Honey Branch Farms)","legalName":"IRON BRANCH ACRES","platName":"Iron Branch Acres (FKA Honey Branch Farms)","planName":"Honey Branch Farms","lots":54,"parcel":"017141 0030","address":"346 RICHLAND MANOR RD","clearance":"R2026-002205","permit":"12608023","permitParcel":"017141 0370","permitAddress":"265 FLOWERING OAK DR"},
-  {"plat":"2024000047","plan":"2023000009","title":"TrailMark — Whisper Creek Phase 13","legalName":"WHISPER CREEK PHASE 13","platName":"Whisper Creek Phase 13","planName":"Trailmark Phase 13","lots":197,"parcel":"029016 0710","address":"281 EVENING STAR TRCE","asBuilt":"2025000059"}
+  {
+    "plat": "2025000009",
+    "plan": "2024000003",
+    "title": "Iron Branch Acres (Honey Branch Farms)",
+    "legalName": "IRON BRANCH ACRES",
+    "platName": "Iron Branch Acres (FKA Honey Branch Farms)",
+    "planName": "Honey Branch Farms",
+    "lots": 54,
+    "parcel": "017141 0030",
+    "address": "346 RICHLAND MANOR RD",
+    "clearance": "R2026-002205",
+    "permit": "12608023",
+    "permitParcel": "017141 0370",
+    "permitAddress": "265 FLOWERING OAK DR"
+  },
+  {
+    "plat": "2024000047",
+    "plan": "2023000009",
+    "title": "TrailMark \u2014 Whisper Creek Phase 13",
+    "legalName": "WHISPER CREEK PHASE 13",
+    "platName": "Whisper Creek Phase 13",
+    "planName": "Trailmark Phase 13",
+    "lots": 197,
+    "parcel": "029016 0710",
+    "address": "281 EVENING STAR TRCE",
+    "asBuilt": "2025000059"
+  },
+  {
+    "plat": "2024000002",
+    "plan": "2022000034",
+    "title": "Hidden Creek Phase 1 \u2014 SilverLeaf Parcel 44",
+    "legalName": "SILVERLEAF PARCEL 44",
+    "platName": "Hidden Creek Ph. 1 (Silverleaf Parcel 44)",
+    "planName": "Hidden Creek Ph. 1 (Silverleaf Parcel 44)",
+    "lots": 70,
+    "parcel": "009984 0620",
+    "address": "156 ARBOR CREEK DR",
+    "clearance": "R2026-004317",
+    "permit": "12613377",
+    "permitParcel": "009984 0620",
+    "permitAddress": "156 ARBOR CREEK DR"
+  }
 ]
