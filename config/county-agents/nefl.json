@@ -29,7 +29,10 @@
         "site:fdot.gov rail freight passenger transit airport port work program",
         "site:sjrwmd.com environmental resource permit",
         "site:floridadep.gov permit",
-        "site:federalregister.gov transportation approval"
+        "site:federalregister.gov transportation approval",
+        "subdivision construction plans preliminary final plat recorded plat development phase residential lots",
+        "as-built acceptance subdivision bond release building permits inspections developer marketed community",
+        "site plan land clearing stormwater permit subdivision parcel recorded phase legal marketing name"
       ],
       "coverage_gaps": [
         "Structured county permit/planning adapter not integrated; public pages and indexed leads only",
@@ -124,7 +127,10 @@
         "site:fdot.gov rail freight passenger transit airport port work program",
         "site:sjrwmd.com environmental resource permit",
         "site:floridadep.gov permit",
-        "site:federalregister.gov transportation approval"
+        "site:federalregister.gov transportation approval",
+        "subdivision construction plans preliminary final plat recorded plat development phase residential lots",
+        "as-built acceptance subdivision bond release building permits inspections developer marketed community",
+        "site plan land clearing stormwater permit subdivision parcel recorded phase legal marketing name"
       ],
       "news_domains": [
         "claytodayonline.com",
@@ -225,7 +231,10 @@
         "site:floridadep.gov permit",
         "site:federalregister.gov transportation approval",
         "Jacksonville Surf Park Aventuur eTown 2025-0776 permit construction schedule",
-        "Jacksonville SR 9B I-95 private retail shopping center site plan tenant permit"
+        "Jacksonville SR 9B I-95 private retail shopping center site plan tenant permit",
+        "subdivision construction plans preliminary final plat recorded plat development phase residential lots",
+        "as-built acceptance subdivision bond release building permits inspections developer marketed community",
+        "site plan land clearing stormwater permit subdivision parcel recorded phase legal marketing name"
       ],
       "coverage_gaps": [
         "Official capital point layer integrated for research; zoning/building and municipal permit systems need adapters",
@@ -379,7 +388,10 @@
         "site:nflroads.com highway widening bridge project limits",
         "site:fdot.gov rail freight passenger transit airport port work program",
         "site:sjrwmd.com environmental resource permit",
-        "site:federalregister.gov transportation approval"
+        "site:federalregister.gov transportation approval",
+        "subdivision construction plans preliminary final plat recorded plat development phase residential lots",
+        "as-built acceptance subdivision bond release building permits inspections developer marketed community",
+        "site plan land clearing stormwater permit subdivision parcel recorded phase legal marketing name"
       ],
       "agent_set": {
         "template": "st-johns-v1",
@@ -422,7 +434,10 @@
         "site:fdot.gov rail freight passenger transit airport port work program",
         "site:sjrwmd.com environmental resource permit",
         "site:floridadep.gov permit",
-        "site:federalregister.gov transportation approval"
+        "site:federalregister.gov transportation approval",
+        "subdivision construction plans preliminary final plat recorded plat development phase residential lots",
+        "as-built acceptance subdivision bond release building permits inspections developer marketed community",
+        "site plan land clearing stormwater permit subdivision parcel recorded phase legal marketing name"
       ],
       "coverage_gaps": [
         "Structured county permit/planning adapter not integrated; public pages and indexed leads only",
@@ -470,7 +485,10 @@
         "site:fdot.gov rail freight passenger transit airport port work program",
         "site:sjrwmd.com environmental resource permit",
         "site:floridadep.gov permit",
-        "site:federalregister.gov transportation approval"
+        "site:federalregister.gov transportation approval",
+        "subdivision construction plans preliminary final plat recorded plat development phase residential lots",
+        "as-built acceptance subdivision bond release building permits inspections developer marketed community",
+        "site plan land clearing stormwater permit subdivision parcel recorded phase legal marketing name"
       ],
       "coverage_gaps": [
         "Structured county permit/planning adapter not integrated; public pages and indexed leads only",
@@ -506,7 +524,11 @@
           "MAJMOD",
           "PUD",
           "REZ",
-          "COMM"
+          "COMM",
+          "SUBCON",
+          "PLAT",
+          "ASBULT",
+          "PRD"
         ],
         "history_start": 1998
       },
@@ -549,7 +571,10 @@
         "site:fdot.gov rail freight passenger transit airport port work program",
         "site:sjrwmd.com environmental resource permit",
         "site:federalregister.gov transportation approval",
-        "Durbin Park Phase 2 Gatlin SR 9B I-95 retail master development plan tenant construction"
+        "Durbin Park Phase 2 Gatlin SR 9B I-95 retail master development plan tenant construction",
+        "subdivision construction plans preliminary final plat recorded plat development phase residential lots",
+        "as-built acceptance subdivision bond release building permits inspections developer marketed community",
+        "site plan land clearing stormwater permit subdivision parcel recorded phase legal marketing name"
       ],
       "agent_set": {
         "template": "st-johns-v1",
