@@ -1,0 +1,61 @@
+name: BBA Subdivision Lifecycle
+on:
+  schedule:
+    - cron: '15 13 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: county-discovery-refs/heads/main
+  cancel-in-progress: false
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s scripts -p 'test_*.py'
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            research-state/subdivision-lifecycle.json
+            research-state/subdivision-residential.json
+          key: subdivision-lifecycle-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: subdivision-lifecycle-
+      - name: Discover and reverify reviewed subdivisions
+        run: python scripts/bba_subdivision_lifecycle.py --publish
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: |
+            research-state/subdivision-lifecycle.json
+            research-state/subdivision-residential.json
+          key: subdivision-lifecycle-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Preserve production and legacy feed
+        run: git diff --exit-code -- projects.json feeds/beta.json config/st-johns-permit-watches.json
+      - name: Publish validated Beta feeds and immutable history
+        run: |
+          git config user.name 'BBA Feed Automation'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- feeds/beta-v2.json feeds/beta-v3.json feeds/history-v2 feeds/history-v3
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish verified subdivision lifecycle projects'
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: subdivision-lifecycle-review
+          path: research-output/subdivision-lifecycle.review.json
+          if-no-files-found: error
