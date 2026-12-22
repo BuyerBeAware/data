@@ -1,0 +1,35 @@
+name: BBA Private Project Tips
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '10 14 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: private-project-tips
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Research privately; keep results out of public feeds and artifacts
+        env:
+          BBA_TIP_REVIEW_URL: ${{ secrets.BBA_TIP_REVIEW_URL }}
+          BBA_TIP_REVIEW_TOKEN: ${{ secrets.BBA_TIP_REVIEW_TOKEN }}
+        run: |
+          if [ -z "$BBA_TIP_REVIEW_URL" ] || [ -z "$BBA_TIP_REVIEW_TOKEN" ]; then
+            echo 'Private intake is not configured; no customer submissions were processed.'
+            exit 0
+          fi
+          python scripts/bba_private_tips.py
+      - name: Verify no private inputs entered repository files
+        if: always()
+        run: git diff --exit-code
