@@ -1,6 +1,6 @@
 # BBA private tip intake
 
-This directory contains service source only. Never commit customer submissions, photos, SQLite databases, tokens or review outputs. Use a paid Render web service with HTTPS, set root directory to `services/private-tip-intake`, start command `gunicorn --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 60 private_tip_service:create_app_from_env()`, and a persistent encrypted disk at `/var/data`.
+This directory contains service source only. Never commit customer submissions, photos, SQLite databases, tokens or review outputs. Use a paid Render web service with HTTPS, set root directory to `services/private-tip-intake`, start command `gunicorn --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 60 'private_tip_service:create_app_from_env()'`, and a persistent encrypted disk at `/var/data`.
 
 Set `BBA_TIP_DB_PATH=/var/data/tips.sqlite` and a randomly generated, unique reviewer token in Render's secret manager. Verify the service can write to the mounted disk and `/health` returns healthy. The app POST URL will be the service HTTPS URL followed by `/tips`. Set `BBA_TIP_REVIEW_URL` and `BBA_TIP_REVIEW_TOKEN` in GitHub Actions secrets. No reviewer credential belongs in an iOS build. The scheduled private-tip workflow returns only aggregate counts. It never uploads tips or photos to GitHub.
 
