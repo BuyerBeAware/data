@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "audience": "bba-beta",
-  "generatedAt": "2026-12-22T02:42:40.682241+00:00",
-  "revision": "0cbf06ca4c93d8b1b3afcd89b49b76199eb67a063739c55b76ab515c5e5f800d",
+  "generatedAt": "2026-12-22T12:22:08.037434+00:00",
+  "revision": "da34a243d86d03f1baaa6ffc857a75300a2a670ad566b6f318666908df82ec15",
   "counties": [
     "FL-12109",
     "FL-12035",
@@ -44389,6 +44389,46 @@
         "Whisper Creek Phase 13",
         "Trailmark Phase 13"
       ]
+    },
+    {
+      "projectId": "PLAT2024000002",
+      "title": "Hidden Creek Phase 1 — SilverLeaf Parcel 44",
+      "type": "Development Application",
+      "status": "Construction activity documented",
+      "plannedYear": "Not provided",
+      "details": "70 single-family homes in the recorded subdivision. County construction plans approved; plat recorded. Estimated representative parcel at 156 ARBOR CREEK DR. County permit 12613377 at 156 ARBOR CREEK DR has approved structural work inspections. Most recent checked structural inspection: 2026-12-11.",
+      "schedule": "Work dates not verified",
+      "sourceURL": "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2024000002&ApplType=PLAT",
+      "latitude": 30.035343994599184,
+      "longitude": -81.54566002478077,
+      "countyID": "FL-12109",
+      "reviewOnly": true,
+      "publicationAllowed": false,
+      "locationPrecision": "estimated",
+      "locationEstimateBasis": "Representative point inside official recorded subdivision parcel 009984 0620; estimated project area, not a building footprint.",
+      "locationEvidenceURLs": [
+        "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2024000002&ApplType=PLAT",
+        "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2022000034&ApplType=SUBCON",
+        "https://www.sjcpa.gov/mappingownership/",
+        "https://webapp.sjcfl.us/WATSWebX/Clrsht/ClrshtStatus.aspx?Clrsht=R2026-004317",
+        "https://webapp.sjcfl.us/WATSWebX/Permit/Inspection.aspx?PermitNo=12613377&PopUp=0"
+      ],
+      "locationReviewedAt": "2026-12-22T12:21:54.425241+00:00",
+      "locationSourceKind": "Estimated representative project area; not a surveyed work footprint",
+      "coordinateVerification": "official_project_area_estimate",
+      "evidenceConfidence": "official_geometry_estimated_work_location",
+      "projectHorizon": "unknown",
+      "applicationType": "PLAT",
+      "relatedApplicationIDs": [
+        "SUBCON2022000034",
+        "SJC-BP-12613377"
+      ],
+      "locationSourceRef": "009984 0620",
+      "projectAliases": [
+        "Hidden Creek Ph. 1 (Silverleaf Parcel 44)",
+        "Hidden Creek Ph. 1 (Silverleaf Parcel 44)"
+      ],
+      "constructionStatus": "Construction activity documented"
     }
   ],
   "researchProjects": [
