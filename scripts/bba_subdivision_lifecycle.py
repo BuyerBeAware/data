@@ -170,8 +170,14 @@ def residential_scan(s, root, limit=15):
             if attrs['PIN']!=formatted or address_key(attrs['PRP_ADDR'])!=address_key(address):
                 raise ValueError('permit parcel address mismatch')
             inspection_url=INSPECTION+urlencode({'PermitNo':permit,'PopUp':0})
-            inspections=work_observations(str(page(s,inspection_url)),permit)
-            checks.append({'permit':permit,'clearance':clearance,'subdivisionCase':linked,'parcel':attrs,'sourceURLs':[url,inspection_url], 'approvedWorkInspections':inspections,'status':'construction activity documented' if inspections else 'no approved structural inspection observed','publicationAllowed':False})
+            inspections=[]
+            inspection_error=None
+            try:
+                inspections=work_observations(str(page(s,inspection_url)),permit)
+            except (ValueError, OSError) as exc:
+                inspection_error=str(exc)[:180]
+            status='construction activity documented' if inspections else ('inspection records unavailable' if inspection_error else 'no approved structural inspection observed')
+            checks.append({'permit':permit,'clearance':clearance,'subdivisionCase':linked,'parcel':attrs,'sourceURLs':[url,inspection_url], 'approvedWorkInspections':inspections,'inspectionError':inspection_error,'status':status,'publicationAllowed':False})
             state[permit]=datetime.now(timezone.utc).isoformat()
         except Exception as exc:
             checks.append({'permit':permit,'status':'review_required','error':str(exc)[:180],'publicationAllowed':False})
@@ -198,7 +204,7 @@ def discover(s, county, root, limit=20):
         try:
             item = case(s,row['record_type'],row['record_number']);item.pop('text')
             item['projectData']=project_data_review(s,row)
-            item['mapCoverage']='present' if item['id'] in map_ids else 'review_missing_exact_identity'
+            item['mapCoverage']='present' if item['id'] in map_ids else ('parent_link_present_review_phase' if item['parent'] in map_ids else 'review_missing_exact_identity')
             item['publicationAllowed']=False
             item['followup']=['Check exact parent and sibling case references','Resolve current parcels and recorded plat aliases','Find residential clearance / permit and approved inspection']
             details.append(item)
