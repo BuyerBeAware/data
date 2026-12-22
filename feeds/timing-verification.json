@@ -354,8 +354,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD -0923-00012",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-16T06:35:28.145679+00:00",
-      "nextCheckAt": "2026-12-17T06:35:28.145679+00:00",
+      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
+      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -400,8 +400,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 24-0002",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-16T06:35:28.145679+00:00",
-      "nextCheckAt": "2026-12-17T06:35:28.145679+00:00",
+      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
+      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -446,8 +446,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 24-0003",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-16T06:35:28.145679+00:00",
-      "nextCheckAt": "2026-12-17T06:35:28.145679+00:00",
+      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
+      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -492,8 +492,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 25-0001",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-16T06:35:28.145679+00:00",
-      "nextCheckAt": "2026-12-17T06:35:28.145679+00:00",
+      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
+      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -538,8 +538,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 25-0002",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-16T06:35:28.145679+00:00",
-      "nextCheckAt": "2026-12-17T06:35:28.145679+00:00",
+      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
+      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -584,8 +584,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 25-0006",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-16T06:35:28.145679+00:00",
-      "nextCheckAt": "2026-12-17T06:35:28.145679+00:00",
+      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
+      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -630,8 +630,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 25-0008",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-16T06:35:28.145679+00:00",
-      "nextCheckAt": "2026-12-17T06:35:28.145679+00:00",
+      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
+      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -676,8 +676,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 25-009",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-16T06:35:28.145679+00:00",
-      "nextCheckAt": "2026-12-17T06:35:28.145679+00:00",
+      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
+      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -721,8 +721,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 26-0001",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-16T06:35:28.145679+00:00",
-      "nextCheckAt": "2026-12-17T06:35:28.145679+00:00",
+      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
+      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -6425,9 +6425,250 @@
         "SJC-BP-12417399",
         "12417399"
       ]
+    },
+    "FL-12035:flagler-development:fc35f34b-9f4d-4e4f-a857-76f2eb4dabc9:17": {
+      "fingerprint": "8067f84e6e7048e5cc073a817bdb2a853cead9395b40c767f27e7bafbae51738",
+      "countyID": "FL-12035",
+      "title": "Colbert Landings Phase 2",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
+      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:fc35f34b-9f4d-4e4f-a857-76f2eb4dabc9:17",
+        "fc35f34b-9f4d-4e4f-a857-76f2eb4dabc9"
+      ]
+    },
+    "SUBCON2026000012": {
+      "fingerprint": "5636ee18af68fdc6d4a3718e9ed1d83cd5691bb6ee6631ecc11d0c957358784a",
+      "countyID": "FL-12109",
+      "title": "Stone Farms Residential",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
+      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SUBCON2026000012",
+        "SUBCON 2026-12",
+        "SUBCON 2026-012"
+      ]
+    },
+    "FL-12035:flagler-development:fd2dd66c-8a30-471b-b0f7-f6751473d292:36": {
+      "fingerprint": "69c43590d333a1d72716c72a4fbd42cdb70209bfca9361f2a17454fd4c8b5541",
+      "countyID": "FL-12035",
+      "title": "Grand Landings Phase 3A",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
+      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:fd2dd66c-8a30-471b-b0f7-f6751473d292:36",
+        "fd2dd66c-8a30-471b-b0f7-f6751473d292"
+      ]
+    },
+    "SJC-BP-12500040": {
+      "fingerprint": "903532dbe85e8f20cc63c876c3150c388d50305cc177af5a1c7cc22307184a21",
+      "countyID": "FL-12109",
+      "title": "Condo Unit #105 - Exterior infills / stucco repair",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
+      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12500040",
+        "12500040"
+      ]
+    },
+    "FL-12035:flagler-development:fd843515-292b-4515-b5f0-015cdc45c64c:143": {
+      "fingerprint": "346f7fbd64a7f33bd10c7cce0763f3e2b6ef490db8f3133e0774e1c120cd290a",
+      "countyID": "FL-12035",
+      "title": "Veranda Bay Phase 2A",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
+      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:fd843515-292b-4515-b5f0-015cdc45c64c:143",
+        "fd843515-292b-4515-b5f0-015cdc45c64c"
+      ]
+    },
+    "SJC-BP-12500047": {
+      "fingerprint": "31ddd1d2cbd87e9e143f168c50cf1573ad7494170712e047a93b1d34ec4beacf",
+      "countyID": "FL-12109",
+      "title": "Condo #104 - Exterior Infills / Stucco Repairs",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
+      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12500047",
+        "12500047"
+      ]
+    },
+    "FL-12035:flagler-development:fefde208-c9f1-46fe-ba60-3cefdcff58d4:114": {
+      "fingerprint": "5cfd380b3019f547652e3689b0043d150e7a817a622e38707b7b5c16016b4b0a",
+      "countyID": "FL-12035",
+      "title": "Scenic Cove",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
+      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:fefde208-c9f1-46fe-ba60-3cefdcff58d4:114",
+        "fefde208-c9f1-46fe-ba60-3cefdcff58d4"
+      ]
+    },
+    "SJC-BP-12500144": {
+      "fingerprint": "592433d6c2a5dfab4a9a041476992acd537d8effb99f606ce581c2aa4fd8affe",
+      "countyID": "FL-12109",
+      "title": "TrueNet Communications",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
+      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12500144",
+        "12500144"
+      ]
+    },
+    "FL-12035:flagler-development:ff9d9a95-042a-4f58-b870-430edac7ada6:78": {
+      "fingerprint": "6d63e5f143bee5344edfb1da990d0cb48076d00dbe0e6aa751602395a10b96d3",
+      "countyID": "FL-12035",
+      "title": "Palm Coast Town Center Exchange",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
+      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:flagler-development:ff9d9a95-042a-4f58-b870-430edac7ada6:78",
+        "ff9d9a95-042a-4f58-b870-430edac7ada6"
+      ]
+    },
+    "SJC-BP-12500162": {
+      "fingerprint": "062e0b66aa1f1b78008cc1bc9e00979d35db8f2386ba13f0cec47de25825180a",
+      "countyID": "FL-12109",
+      "title": "RecNation St Johns Canopy 1",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
+      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12500162",
+        "12500162"
+      ]
+    },
+    "FL-12035:palm-coast-capital:00e71763-aeb9-476f-a7e6-051318f155c5:494": {
+      "fingerprint": "0798763cfd35d789d92f42f62666422ce9f7034430a42772b70306c418af5a00",
+      "countyID": "FL-12035",
+      "title": "B-1, B-2, B-3 Pop-offs",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
+      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:00e71763-aeb9-476f-a7e6-051318f155c5:494",
+        "00e71763-aeb9-476f-a7e6-051318f155c5"
+      ]
+    },
+    "SJC-BP-12500163": {
+      "fingerprint": "921a4baef2b42a6fc82809aef65ea70a95f29f0d22f4965c3cddc6d154d4edd6",
+      "countyID": "FL-12109",
+      "title": "RecNation St Johns Canopy 2",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
+      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12500163",
+        "12500163"
+      ]
+    },
+    "FL-12035:palm-coast-capital:02a32c66-6d09-47aa-ad67-e18f5ec9c6c5:467": {
+      "fingerprint": "2a0958a414a96a6bcffadd98ff20454a1d0a20789a0e797704fbc9d3ca94e941",
+      "countyID": "FL-12035",
+      "title": "Royal Palms Pkwy.",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
+      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:02a32c66-6d09-47aa-ad67-e18f5ec9c6c5:467",
+        "02a32c66-6d09-47aa-ad67-e18f5ec9c6c5"
+      ]
+    },
+    "SJC-BP-12500165": {
+      "fingerprint": "21b2e06267fcaf03202ba4c994adf38a6a9d21137718322410830dd706bc81d8",
+      "countyID": "FL-12109",
+      "title": "RecNation St Johns Canopy 3",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
+      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12500165",
+        "12500165"
+      ]
+    },
+    "FL-12035:palm-coast-capital:07e833ac-4863-4809-8bdb-c4f426bb2c28:521": {
+      "fingerprint": "71976f7ae7490881577dac9d0107e2a3886ca7d701d7cb7d82f3163d861969a3",
+      "countyID": "FL-12035",
+      "title": "St. Joe Waterway Trailhead Phase 1",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
+      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:07e833ac-4863-4809-8bdb-c4f426bb2c28:521",
+        "07e833ac-4863-4809-8bdb-c4f426bb2c28"
+      ]
+    },
+    "SJC-BP-12500166": {
+      "fingerprint": "8b75506f615423d43a158495bc94b11b31fc0d95ea30c09bbe7925f1026b5fff",
+      "countyID": "FL-12109",
+      "title": "RecNation St Johns Canopy 4",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
+      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12500166",
+        "12500166"
+      ]
     }
   },
-  "generatedAt": "2026-12-21T21:41:51.243557+00:00",
+  "generatedAt": "2026-12-22T19:55:52.795875+00:00",
   "lastRun": {
     "aiRequested": false,
     "aiStatus": "not_requested",
