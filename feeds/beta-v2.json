@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "audience": "bba-beta",
-  "generatedAt": "2026-12-21T21:41:54.878945+00:00",
-  "revision": "f30b14e44d08c7efc3f7f991857510773836304cd4c3273cd26d777d946e5688",
+  "generatedAt": "2026-12-22T02:42:40.682241+00:00",
+  "revision": "0cbf06ca4c93d8b1b3afcd89b49b76199eb67a063739c55b76ab515c5e5f800d",
   "counties": [
     "FL-12109",
     "FL-12035",
@@ -44310,6 +44310,84 @@
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12610343&PopUp=1",
           "checkedAt": "2026-12-21T19:54:54.569860+00:00"
         }
+      ]
+    },
+    {
+      "projectId": "PLAT2025000009",
+      "title": "Iron Branch Acres (Honey Branch Farms)",
+      "type": "Development Application",
+      "status": "Construction activity documented",
+      "plannedYear": "Not provided",
+      "details": "54 single-family homes in the recorded subdivision. County construction plans approved; plat recorded. Estimated representative parcel at 346 RICHLAND MANOR RD. County permit 12608023 at 265 FLOWERING OAK DR has approved structural work inspections. Most recent checked structural inspection: 2026-11-30.",
+      "schedule": "Work dates not verified",
+      "sourceURL": "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2025000009&ApplType=PLAT",
+      "latitude": 29.909373653187213,
+      "longitude": -81.53008457597956,
+      "countyID": "FL-12109",
+      "reviewOnly": true,
+      "publicationAllowed": false,
+      "locationPrecision": "estimated",
+      "locationEstimateBasis": "Representative point inside official recorded subdivision parcel 017141 0030; estimated project area, not a building footprint.",
+      "locationEvidenceURLs": [
+        "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2025000009&ApplType=PLAT",
+        "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2024000003&ApplType=SUBCON",
+        "https://www.sjcpa.gov/mappingownership/",
+        "https://webapp.sjcfl.us/WATSWebX/Clrsht/ClrshtStatus.aspx?Clrsht=R2026-002205",
+        "https://webapp.sjcfl.us/WATSWebX/Permit/Inspection.aspx?PermitNo=12608023&PopUp=0"
+      ],
+      "locationReviewedAt": "2026-12-22T02:42:26.329492+00:00",
+      "locationSourceKind": "Estimated representative project area; not a surveyed work footprint",
+      "coordinateVerification": "official_project_area_estimate",
+      "evidenceConfidence": "official_geometry_estimated_work_location",
+      "projectHorizon": "unknown",
+      "applicationType": "PLAT",
+      "relatedApplicationIDs": [
+        "SUBCON2024000003",
+        "SJC-BP-12608023"
+      ],
+      "locationSourceRef": "017141 0030",
+      "projectAliases": [
+        "Iron Branch Acres (FKA Honey Branch Farms)",
+        "Honey Branch Farms"
+      ],
+      "constructionStatus": "Construction activity documented"
+    },
+    {
+      "projectId": "PLAT2024000047",
+      "title": "TrailMark — Whisper Creek Phase 13",
+      "type": "Development Application",
+      "status": "Subdivision infrastructure as-built approved; individual home work unverified",
+      "plannedYear": "Not provided",
+      "details": "197 single-family homes in the recorded subdivision. County construction plans approved; plat recorded. Estimated representative parcel at 281 EVENING STAR TRCE. County approved as-built infrastructure; this is a subdivision phase, not an individual completed home.",
+      "schedule": "Work dates not verified",
+      "sourceURL": "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2024000047&ApplType=PLAT",
+      "latitude": 29.917729849459825,
+      "longitude": -81.51187724709544,
+      "countyID": "FL-12109",
+      "reviewOnly": true,
+      "publicationAllowed": false,
+      "locationPrecision": "estimated",
+      "locationEstimateBasis": "Representative point inside official recorded subdivision parcel 029016 0710; estimated project area, not a building footprint.",
+      "locationEvidenceURLs": [
+        "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2024000047&ApplType=PLAT",
+        "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2023000009&ApplType=SUBCON",
+        "https://www.sjcpa.gov/mappingownership/",
+        "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2025000059&ApplType=ASBULT"
+      ],
+      "locationReviewedAt": "2026-12-22T02:42:26.329492+00:00",
+      "locationSourceKind": "Estimated representative project area; not a surveyed work footprint",
+      "coordinateVerification": "official_project_area_estimate",
+      "evidenceConfidence": "official_geometry_estimated_work_location",
+      "projectHorizon": "unknown",
+      "applicationType": "PLAT",
+      "relatedApplicationIDs": [
+        "SUBCON2023000009",
+        "ASBULT2025000059"
+      ],
+      "locationSourceRef": "029016 0710",
+      "projectAliases": [
+        "Whisper Creek Phase 13",
+        "Trailmark Phase 13"
       ]
     }
   ],
