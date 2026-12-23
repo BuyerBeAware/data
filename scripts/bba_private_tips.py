@@ -3,6 +3,8 @@ import json,os,re,sys
 from pathlib import Path
 from urllib.parse import urlsplit
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 # Install alongside the existing BBA scripts; tests may supply their path explicitly.
 import bba_county_discovery as discovery
@@ -49,7 +51,13 @@ def run(base,token,config,limit=3,api=None):
     base=service_url(base)
     if len(token)<32:raise ValueError('Private reviewer token missing')
     headers={'Authorization':'Bearer '+token}
-    api=api or requests.Session()
+    if api is None:
+        api = requests.Session()
+        # Queue reads and review updates by tip ID are idempotent. Retry temporary
+        # transport and service failures without retrying invalid credentials.
+        retry = Retry(total=3, backoff_factor=1, status_forcelist=(429, 502, 503, 504),
+                      allowed_methods=frozenset({"GET", "POST"}))
+        api.mount("https://", HTTPAdapter(max_retries=retry))
     response=api.get(base+'/tips',headers=headers,timeout=45,allow_redirects=False);response.raise_for_status()
     if response.status_code!=200 or len(response.content)>120_000_000:raise ValueError('Unexpected private queue response')
     items=response.json()['items'][:limit]
