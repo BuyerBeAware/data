@@ -770,8 +770,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 26-0002",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-16T21:46:35.036064+00:00",
-      "nextCheckAt": "2026-12-17T21:46:35.036064+00:00",
+      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
+      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -815,8 +815,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 26-0003",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-16T21:46:35.036064+00:00",
-      "nextCheckAt": "2026-12-17T21:46:35.036064+00:00",
+      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
+      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -861,8 +861,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 26-0006",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-16T21:46:35.036064+00:00",
-      "nextCheckAt": "2026-12-17T21:46:35.036064+00:00",
+      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
+      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -907,8 +907,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 26-0007",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-16T21:46:35.036064+00:00",
-      "nextCheckAt": "2026-12-17T21:46:35.036064+00:00",
+      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
+      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -951,8 +951,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 26-0008",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-16T21:46:35.036064+00:00",
-      "nextCheckAt": "2026-12-17T21:46:35.036064+00:00",
+      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
+      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -996,8 +996,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 26-0009",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-16T21:46:35.036064+00:00",
-      "nextCheckAt": "2026-12-17T21:46:35.036064+00:00",
+      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
+      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1042,8 +1042,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 26-0010",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-16T21:46:35.036064+00:00",
-      "nextCheckAt": "2026-12-17T21:46:35.036064+00:00",
+      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
+      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1087,8 +1087,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 26-004",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-16T21:46:35.036064+00:00",
-      "nextCheckAt": "2026-12-17T21:46:35.036064+00:00",
+      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
+      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1132,8 +1132,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 1023-00024",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-16T21:46:35.036064+00:00",
-      "nextCheckAt": "2026-12-17T21:46:35.036064+00:00",
+      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
+      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -6666,9 +6666,249 @@
         "SJC-BP-12500166",
         "12500166"
       ]
+    },
+    "FL-12035:palm-coast-capital:0962c00a-2714-430a-8183-25a1d03537c3:272": {
+      "fingerprint": "f41d153176cfea5aa50f173c32e7f0fb2d82384e3b3e0668c3bd2b19577072ec",
+      "countyID": "FL-12035",
+      "title": "ITSC Fields 3 & 4 Ph 2",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
+      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:0962c00a-2714-430a-8183-25a1d03537c3:272",
+        "0962c00a-2714-430a-8183-25a1d03537c3"
+      ]
+    },
+    "SJC-BP-12500167": {
+      "fingerprint": "9d05a33296ce21631feffa5a5baa26a80b1ee9230e64da237b626ee200481734",
+      "countyID": "FL-12109",
+      "title": "RecNation St Johns Canopy 5",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
+      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12500167",
+        "12500167"
+      ]
+    },
+    "FL-12035:palm-coast-capital:0f0d5774-79c1-49dc-b1e0-f18003502f09:284": {
+      "fingerprint": "197eb5cc27af3966c4abbece6b0509503bb3860da7a2083707b3e64bf9adaf16",
+      "countyID": "FL-12035",
+      "title": "Palm Harbor Maintenance Facility Master Plan",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
+      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:0f0d5774-79c1-49dc-b1e0-f18003502f09:284",
+        "0f0d5774-79c1-49dc-b1e0-f18003502f09"
+      ]
+    },
+    "SJC-BP-12500200": {
+      "fingerprint": "147275d8516318a6b52c65d102c7e1f7e77b971bbc0d2f5a59970aa3d2e7d21d",
+      "countyID": "FL-12109",
+      "title": "Rosati's Pizza",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
+      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12500200",
+        "12500200"
+      ]
+    },
+    "FL-12035:palm-coast-capital:0f6f4f9d-fe9b-4824-9ac6-b4cbd8a775bb:292": {
+      "fingerprint": "9bf19072fecae2ea791a6f45e20da810764d0f73b303c3b2fed2dcf23aa7526c",
+      "countyID": "FL-12035",
+      "title": "WWTP 1 - New Genset & Above Ground Tank",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
+      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:0f6f4f9d-fe9b-4824-9ac6-b4cbd8a775bb:292",
+        "0f6f4f9d-fe9b-4824-9ac6-b4cbd8a775bb"
+      ]
+    },
+    "SJC-BP-12500225": {
+      "fingerprint": "7ecfa5eaaf2b7c0d091731d8abd502e655ee97ae0cd37e4f5e1b4e03b0f1a143",
+      "countyID": "FL-12109",
+      "title": "SEASIDE OF VILANO CONDO BLDG 1 (UNITS 1-9)",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
+      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12500225",
+        "12500225"
+      ]
+    },
+    "FL-12035:palm-coast-capital:116708bd-ab61-41fd-a4c7-1d47df2712bb:425": {
+      "fingerprint": "247ee945aa74146a49bde82121787e7cf98df95fcb6041d125e19f830f153406",
+      "countyID": "FL-12035",
+      "title": "WTP 1 - WTP 2- WWTP 1- Fuel Storage Tanks",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
+      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:116708bd-ab61-41fd-a4c7-1d47df2712bb:425",
+        "116708bd-ab61-41fd-a4c7-1d47df2712bb"
+      ]
+    },
+    "SJC-BP-12500226": {
+      "fingerprint": "176532b475b53df50636164ba964b14d337b111f37c308ea3358f84559bbb942",
+      "countyID": "FL-12109",
+      "title": "SEASIDE OF VILANO CONDO BLDG 2 UNITS 10-13",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
+      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12500226",
+        "12500226"
+      ]
+    },
+    "FL-12035:palm-coast-capital:138ac6a6-8832-4f7d-a522-1c7a1e4a5be8:405": {
+      "fingerprint": "d3b6afb35e9921f4b304ac38f8019aebc86b5e86b682cbc90417c4a042c27fd5",
+      "countyID": "FL-12035",
+      "title": "WWTP 1 - Biosolids Treatment Disposal",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
+      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:138ac6a6-8832-4f7d-a522-1c7a1e4a5be8:405",
+        "138ac6a6-8832-4f7d-a522-1c7a1e4a5be8"
+      ]
+    },
+    "SJC-BP-12500227": {
+      "fingerprint": "f6d515259c4671fa08d91c767a6093457ff2837afa4547c4b0b9ce29645124bb",
+      "countyID": "FL-12109",
+      "title": "SEASIDE OF VILANO CONDO BLDG 3 (UNITS 14-21)",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
+      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12500227",
+        "12500227"
+      ]
+    },
+    "FL-12035:palm-coast-capital:166ac4f0-16f8-4456-9678-5a03a0b5c73e:257": {
+      "fingerprint": "33cf0ab7ae95b42729c02f6d868801ab62cad168d9d6935cba2cdff302044f15",
+      "countyID": "FL-12035",
+      "title": "Pipe Lining",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
+      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:166ac4f0-16f8-4456-9678-5a03a0b5c73e:257",
+        "166ac4f0-16f8-4456-9678-5a03a0b5c73e"
+      ]
+    },
+    "SJC-BP-12500228": {
+      "fingerprint": "720310758008c49b9d46db86c787d64e6b46dc0147774c9249478c91fc77bfdc",
+      "countyID": "FL-12109",
+      "title": "SEASIDE OF VILANO CONDO BLDG 4 (UNITS 22-26)",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
+      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12500228",
+        "12500228"
+      ]
+    },
+    "FL-12035:palm-coast-capital:16b7b2bb-d175-4882-96a9-3e5d2e9f1acb:170": {
+      "fingerprint": "84e71fd4a93389f7b901368cf43f2ef49a5620931cb01c98b7b3cace54051679",
+      "countyID": "FL-12035",
+      "title": "Long Creek Nature Preserve - Master Plan Update",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
+      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:16b7b2bb-d175-4882-96a9-3e5d2e9f1acb:170",
+        "16b7b2bb-d175-4882-96a9-3e5d2e9f1acb"
+      ]
+    },
+    "SJC-BP-12500341": {
+      "fingerprint": "c9e8d7cc555f5805c475c3e15e8c3bb59e0d571f1290171bd7d2953e8c0ca516",
+      "countyID": "FL-12109",
+      "title": "The Fresh Market - Bar",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
+      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12500341",
+        "12500341"
+      ]
+    },
+    "FL-12035:palm-coast-capital:192b326b-85ae-491f-aef9-4542e3aa3a61:178": {
+      "fingerprint": "5a8b0ada328e5d0cd3722fdea0f16f32e0ea4576e7ded9703c4e67d6b263b514",
+      "countyID": "FL-12035",
+      "title": "Continuous Street Lighting (Ravenwood Dr.)",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
+      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:192b326b-85ae-491f-aef9-4542e3aa3a61:178",
+        "192b326b-85ae-491f-aef9-4542e3aa3a61"
+      ]
+    },
+    "SJC-BP-12500420": {
+      "fingerprint": "b82871a3ec7b011ad10da35ac42178ecf29719f57b2fdff01a68ffacadfcec93",
+      "countyID": "FL-12109",
+      "title": "Hidden Creek Entry Monument",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
+      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12500420",
+        "12500420"
+      ]
     }
   },
-  "generatedAt": "2026-12-22T19:55:52.795875+00:00",
+  "generatedAt": "2026-12-23T19:37:15.722398+00:00",
   "lastRun": {
     "aiRequested": false,
     "aiStatus": "not_requested",
@@ -6681,7 +6921,7 @@
       {
         "sourceURL": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&returnGeometry=false&f=json",
         "status": "checked",
-        "sourceSHA256": "af5dbc2eb0c7c24e084481521f4ee318c19b241020bbb12b15e9eeb3838d25c1"
+        "sourceSHA256": "eabae20e28014b0b9365f4d78ad5949c9be1bbf4d336a9ccd606a1e16d34204b"
       }
     ],
     "outcomes": {
