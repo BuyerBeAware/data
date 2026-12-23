@@ -40,5 +40,16 @@
     "permit": "12613377",
     "permitParcel": "009984 0620",
     "permitAddress": "156 ARBOR CREEK DR"
+  },
+  {
+    "plat": "2025000019",
+    "plan": "2024000012",
+    "title": "Maplewood (Bella Terra)",
+    "legalName": "MAPLEWOOD",
+    "platName": "Maplewood (Bella Terra)",
+    "planName": "Bella Terra",
+    "lots": 155,
+    "parcel": "181791 0430",
+    "address": "121 MOONBEAM RD"
   }
 ]
