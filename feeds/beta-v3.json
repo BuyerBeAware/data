@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "audience": "bba-beta",
-  "generatedAt": "2026-12-22T19:56:27.654946+00:00",
-  "revision": "67513778387d1368b2910a52d024ef1d88d688ec2890cc42f77f0e34a6dfa13f",
+  "generatedAt": "2026-12-23T00:28:55.245726+00:00",
+  "revision": "c31a570bdfbbc27c83b8ad32fc45bddb03e1a11b1334ea7d78956ef293eaf8b5",
   "counties": [
     "FL-12109",
     "FL-12035",
@@ -45064,6 +45064,42 @@
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12608531&PopUp=1",
           "checkedAt": "2026-12-22T17:39:42.944693+00:00"
         }
+      ]
+    },
+    {
+      "projectId": "PLAT2025000019",
+      "title": "Maplewood (Bella Terra)",
+      "type": "Development Application",
+      "status": "Recorded subdivision plat; physical home construction not verified",
+      "plannedYear": "Not provided",
+      "details": "155 single-family homes in the recorded subdivision. County construction plans approved; plat recorded. Estimated representative parcel at 121 MOONBEAM RD.",
+      "schedule": "Work dates not verified",
+      "sourceURL": "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2025000019&ApplType=PLAT",
+      "latitude": 29.806644647449172,
+      "longitude": -81.32504807932435,
+      "countyID": "FL-12109",
+      "reviewOnly": true,
+      "publicationAllowed": false,
+      "locationPrecision": "estimated",
+      "locationEstimateBasis": "Representative point inside official recorded subdivision parcel 181791 0430; estimated project area, not a building footprint.",
+      "locationEvidenceURLs": [
+        "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2025000019&ApplType=PLAT",
+        "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2024000012&ApplType=SUBCON",
+        "https://www.sjcpa.gov/mappingownership/"
+      ],
+      "locationReviewedAt": "2026-12-23T00:28:38.870379+00:00",
+      "locationSourceKind": "Estimated representative project area; not a surveyed work footprint",
+      "coordinateVerification": "official_project_area_estimate",
+      "evidenceConfidence": "official_geometry_estimated_work_location",
+      "projectHorizon": "unknown",
+      "applicationType": "PLAT",
+      "relatedApplicationIDs": [
+        "SUBCON2024000012"
+      ],
+      "locationSourceRef": "181791 0430",
+      "projectAliases": [
+        "Maplewood (Bella Terra)",
+        "Bella Terra"
       ]
     },
     {
