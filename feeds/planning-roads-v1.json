@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "completed",
-  "generatedAt": "2026-12-24T20:00:36.640897+00:00",
+  "generatedAt": "2026-12-24T20:51:45.746835+00:00",
   "projects": [
     {
       "id": "FL-12031:coj-capital:011356:sidewalk-design",
@@ -10,7 +10,7 @@
       "status": "Planning",
       "county": "Duval",
       "sourceURL": "https://maps.coj.net/capitalprojects/",
-      "checkedAt": "2026-12-23T20:54:01.531992+00:00",
+      "checkedAt": "2026-12-24T20:51:45.746850+00:00",
       "start": null,
       "completion": null,
       "aliases": [
@@ -326,7 +326,7 @@
       "publicationAllowed": false
     }
   ],
-  "sourceSHA256": "0ea4f439e5acb258539f38550589247b8b460c372db549fa24c7c1ce4c7e50f4",
+  "sourceSHA256": "afea37bd959a58dcb3ef6095fa6a7fb168fbc614e9e4d806d48208c45f975db4",
   "notice": "Procurement quarters, bid deadlines and capital funding years are not physical construction dates. No uncertain road pins or route geometry.",
-  "revision": "3ba9a4d9a482783a62f33179bc214fd38aa9ee942e4969437942b2f13d90ee99"
+  "revision": "3e48284950a560b57f5b7baf673913bac20b877b619a6c554ea7ed57de703756"
 }
