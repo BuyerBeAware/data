@@ -1,0 +1,37 @@
+name: BBA Production Project Publication
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_run:
+    workflows: ['BBA Build 38 Beta Synchronization', 'BBA Subdivision Lifecycle']
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: county-discovery-refs/heads/main
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Apply production evidence rules
+        run: python3 scripts/bba_publish_production.py --write
+      - name: Publish reviewed projects
+        run: |
+          git diff --check
+          if git diff --quiet -- projects.json; then exit 0; fi
+          test "$(git diff --name-only)" = projects.json
+          git config user.name 'BBA Feed Automation'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- projects.json
+          git commit -m 'Publish evidence-reviewed production projects'
+          git push origin HEAD:main
