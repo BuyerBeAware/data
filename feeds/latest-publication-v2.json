@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T17:31:37.200169+00:00",
+  "generatedAt": "2026-12-24T17:25:54.337353+00:00",
   "count": 1372,
-  "revision": "a0fc2ab358a6695524e66ef2edaa7793f4415bc014a81c0a99e85c7dd2560eb7",
+  "revision": "22d87e7a6edd2393e4712aff12de1178a9e36c7cd2096ba6c4be54bb0b39f6bc",
   "changes": {
     "added": 0,
     "updated": 65,
@@ -10,9 +10,9 @@
     "retirements": []
   },
   "legacyMerge": {
-    "added": 1,
+    "added": 0,
     "updated": 687,
-    "retained": 1371,
+    "retained": 1372,
     "withheld": [],
     "retirements": []
   },
