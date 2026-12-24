@@ -1,0 +1,79 @@
+{
+  "name": "GATE fuel and car wash",
+  "operatorPatterns": [
+    "\\bgate\\s*(?:petroleum|express\\s*car\\s*wash|c[ -]?store|gas station|fuel|convenience|#\\s*\\d)",
+    "\\bbfc property holdings\\b"
+  ],
+  "sitePatterns": [
+    "\\bmiddlebourne\\b",
+    "\\badventure landing\\b",
+    "\\beverrange\\b",
+    "\\bseven pines\\b",
+    "\\bsky warrior\\b"
+  ],
+  "trackedSites": [
+    {
+      "name": "Middlebourne",
+      "county": "St. Johns",
+      "address": "Veterans Parkway and Longleaf Pine Parkway",
+      "status": "Land-use approval documented; building permit and construction start unverified",
+      "source": "https://stjohnsclerk.com/minrec/OrdinanceBooks/2023/ORD2023-6.pdf"
+    },
+    {
+      "name": "Former Adventure Landing",
+      "county": "St. Johns",
+      "address": "2780 SR 16, former parent property",
+      "status": "Operator confirmed planned car wash; exact subparcel and building permit require independent review",
+      "source": "https://jaxtoday.org/2026/07/27/gate-car-wash-adventure-landing/"
+    },
+    {
+      "name": "Seven Pines",
+      "county": "Duval",
+      "address": "Northwest Gate Parkway and Stillwood Pines Boulevard",
+      "status": "Reported land purchase and plans; confirm site-specific permits",
+      "source": "https://www.jaxdailyrecord.com/news/2026/nov/30/jacksonville-based-gate-expanding-into-seven-pines/"
+    },
+    {
+      "name": "EverRange",
+      "county": "Duval",
+      "address": "Philips Highway, EverRange",
+      "status": "Reported utility-service review; confirm parcel and construction permits",
+      "source": "https://www.jaxdailyrecord.com/news/2026/dec/23/gate-exploring-development-of-everrange-c-store/"
+    },
+    {
+      "name": "Cecil Commerce Center",
+      "county": "Duval",
+      "address": "5877 Sky Warrior Way and 13655 New Boy Road",
+      "status": "Reported 2024 site-work permit; current build and opening status require recheck",
+      "source": "https://www.jaxdailyrecord.com/news/2024/nov/26/gate-lands-permit-for-site-work-at-cecil-commerce-center/"
+    },
+    {
+      "name": "Miner Road",
+      "county": "Nassau",
+      "address": "85887 Miner Road, Yulee",
+      "status": "Operating location per operator; exclude from new-project pipeline",
+      "source": "https://gateexpresscarwash.com/locations/yulee-miner-road/"
+    },
+    {
+      "name": "Lem Turner GATE C-Store #1241",
+      "county": "Duval",
+      "address": "Lem Turner Road, exact site address pending",
+      "status": "County research indexes water-management permit 238826/2 as issued; building permit and opening status still require confirmation",
+      "source": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=238826&seqNo=2"
+    },
+    {
+      "name": "GATE #1201 rebuild",
+      "county": "St. Johns",
+      "address": "619 A1A North, Ponte Vedra Beach",
+      "status": "County architectural review and subsequent as-built filing found; check acceptance and opening separately",
+      "source": "https://www.sjcfl.us/wp-content/uploads/2024/01/ARC-2022-05-Gate-C-Store.pdf"
+    },
+    {
+      "name": "Shoppes of Ponte Vedra",
+      "county": "St. Johns",
+      "address": "280-1 A1A North, Ponte Vedra Beach",
+      "status": "Operator lists car wash #7020 as open; exclude that car wash from new-project pipeline",
+      "source": "https://gateexpresscarwash.com/locations/ponte-vedra-beach-a1a/"
+    }
+  ]
+}

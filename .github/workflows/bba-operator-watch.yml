@@ -1,0 +1,19 @@
+name: BBA Commercial Operator Watch
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 18 * * *'
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/bba_operator_watch.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gate-project-watch
+          path: research-output/gate-project-watch.json
+          if-no-files-found: error
