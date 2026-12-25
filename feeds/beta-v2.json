@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "audience": "bba-beta",
-  "generatedAt": "2026-12-25T17:21:09.773362+00:00",
-  "revision": "8aa638a2da96ae6dd7b1aaddb150ec0bb221c7f482b4ebcf9e4614effafceb97",
+  "generatedAt": "2026-12-25T19:20:53.098002+00:00",
+  "revision": "4ce038b5d798bef33e2b94b5ccc9bdf96ac66c6f265772335b87438fff94efeb",
   "counties": [
     "FL-12109",
     "FL-12035",
@@ -12249,7 +12249,14 @@
       "projectHorizon": "unknown",
       "locationSourceRef": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?objectIds=166&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&outSR=4326&f=pjson",
       "agencyProjectPhase": "Complete",
-      "agencyPhaseStatus": "Not provided"
+      "agencyPhaseStatus": "Not provided",
+      "researchContext": "Timing verification: 2026-12-25 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-capital:9cc38011-0c67-43b7-95dd-e9b82a772863:167",
@@ -13300,7 +13307,14 @@
       "agencyPhaseStatus": "Under Construction",
       "timingEvidenceConflicts": [
         "Complete phase conflicts with ongoing phase status"
-      ]
+      ],
+      "researchContext": "Timing verification: 2026-12-25 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-capital:90d49147-a7ec-435a-88c0-33c3de714a7b:327",
@@ -13896,7 +13910,14 @@
       "projectHorizon": "unknown",
       "locationSourceRef": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?objectIds=409&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&outSR=4326&f=pjson",
       "agencyProjectPhase": "PreDesign",
-      "agencyPhaseStatus": "Other"
+      "agencyPhaseStatus": "Other",
+      "researchContext": "Timing verification: 2026-12-25 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-capital:4c321653-e8a0-40b8-af54-4171bd6fd8be:410",
@@ -14224,7 +14245,14 @@
       "projectHorizon": "unknown",
       "locationSourceRef": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?objectIds=430&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&outSR=4326&f=pjson",
       "agencyProjectPhase": "Design",
-      "agencyPhaseStatus": "In Progress"
+      "agencyPhaseStatus": "In Progress",
+      "researchContext": "Timing verification: 2026-12-25 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-capital:3cdee392-88c8-4faa-a445-0508a5eb8bdf:437",
@@ -14253,7 +14281,14 @@
       "projectHorizon": "unknown",
       "locationSourceRef": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?objectIds=437&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&outSR=4326&f=pjson",
       "agencyProjectPhase": "Design",
-      "agencyPhaseStatus": "In Progress"
+      "agencyPhaseStatus": "In Progress",
+      "researchContext": "Timing verification: 2026-12-25 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-capital:abf84a4c-5112-438a-af28-cc28056219c5:445",
@@ -14627,7 +14662,14 @@
       "projectHorizon": "unknown",
       "locationSourceRef": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?objectIds=471&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&outSR=4326&f=pjson",
       "agencyProjectPhase": "Complete",
-      "agencyPhaseStatus": "Complete"
+      "agencyPhaseStatus": "Complete",
+      "researchContext": "Timing verification: 2026-12-25 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-capital:d0a701f2-b639-4a7c-984f-e7febb1230e3:472",
@@ -15140,7 +15182,14 @@
       "projectHorizon": "unknown",
       "locationSourceRef": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?objectIds=500&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&outSR=4326&f=pjson",
       "agencyProjectPhase": "Procurement",
-      "agencyPhaseStatus": "In Design"
+      "agencyPhaseStatus": "In Design",
+      "researchContext": "Timing verification: 2026-12-25 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-capital:27441ce9-2ad6-4025-be44-3fcd5aaee4ad:501",
@@ -15332,7 +15381,14 @@
       "timingEvidenceConflicts": [
         "Ongoing construction status conflicts with actual end date",
         "Ongoing construction has an expired planned work window; current activity needs corroboration"
-      ]
+      ],
+      "researchContext": "Timing verification: 2026-12-25 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-capital:0215860f-22d4-4439-9db0-754496660ce0:516",
@@ -21140,10 +21196,10 @@
       "evidenceConfidence": "official_geometry_estimated_work_location",
       "projectHorizon": "unknown",
       "locationSourceRef": "https://maps.claycountygov.com/server/rest/services/EnerGov_CSS_Dev_Map/MapServer/26/query?objectIds=3123&outFields=OBJECTID%2CSOURCE%2CAMMENDED%2CORDINANCE_2&outSR=4326&f=pjson",
-      "researchContext": "Timing verification: 2026-12-18 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "researchContext": "Timing verification: 2026-12-25 — Construction timing still needs verification. Planning events are separate from construction schedules.",
       "timingVerificationSummary": {
         "state": "awaiting_ai_research",
-        "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+        "checkedAt": "2026-12-25T19:20:50.577175+00:00",
         "acceptedWorkClaims": 0,
         "conflicts": []
       }
@@ -21248,10 +21304,10 @@
       "evidenceConfidence": "official_geometry_estimated_work_location",
       "projectHorizon": "unknown",
       "locationSourceRef": "https://maps.claycountygov.com/server/rest/services/EnerGov_CSS_Dev_Map/MapServer/26/query?objectIds=3128&outFields=OBJECTID%2CSOURCE%2CAMMENDED%2CORDINANCE_2&outSR=4326&f=pjson",
-      "researchContext": "Timing verification: 2026-12-18 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "researchContext": "Timing verification: 2026-12-25 — Construction timing still needs verification. Planning events are separate from construction schedules.",
       "timingVerificationSummary": {
         "state": "awaiting_ai_research",
-        "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+        "checkedAt": "2026-12-25T19:20:50.577175+00:00",
         "acceptedWorkClaims": 0,
         "conflicts": []
       }
@@ -21284,10 +21340,10 @@
       "evidenceConfidence": "official_geometry_estimated_work_location",
       "projectHorizon": "unknown",
       "locationSourceRef": "https://maps.claycountygov.com/server/rest/services/EnerGov_CSS_Dev_Map/MapServer/26/query?objectIds=3129&outFields=OBJECTID%2CSOURCE%2CAMMENDED%2CORDINANCE_2&outSR=4326&f=pjson",
-      "researchContext": "Timing verification: 2026-12-18 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "researchContext": "Timing verification: 2026-12-25 — Construction timing still needs verification. Planning events are separate from construction schedules.",
       "timingVerificationSummary": {
         "state": "awaiting_ai_research",
-        "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+        "checkedAt": "2026-12-25T19:20:50.577175+00:00",
         "acceptedWorkClaims": 0,
         "conflicts": []
       }
@@ -21320,10 +21376,10 @@
       "evidenceConfidence": "official_geometry_estimated_work_location",
       "projectHorizon": "unknown",
       "locationSourceRef": "https://maps.claycountygov.com/server/rest/services/EnerGov_CSS_Dev_Map/MapServer/26/query?objectIds=3130&outFields=OBJECTID%2CSOURCE%2CAMMENDED%2CORDINANCE_2&outSR=4326&f=pjson",
-      "researchContext": "Timing verification: 2026-12-18 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "researchContext": "Timing verification: 2026-12-25 — Construction timing still needs verification. Planning events are separate from construction schedules.",
       "timingVerificationSummary": {
         "state": "awaiting_ai_research",
-        "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+        "checkedAt": "2026-12-25T19:20:50.577175+00:00",
         "acceptedWorkClaims": 0,
         "conflicts": []
       }
@@ -21356,10 +21412,10 @@
       "evidenceConfidence": "official_geometry_estimated_work_location",
       "projectHorizon": "unknown",
       "locationSourceRef": "https://maps.claycountygov.com/server/rest/services/EnerGov_CSS_Dev_Map/MapServer/26/query?objectIds=3131&outFields=OBJECTID%2CSOURCE%2CAMMENDED%2CORDINANCE_2&outSR=4326&f=pjson",
-      "researchContext": "Timing verification: 2026-12-18 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "researchContext": "Timing verification: 2026-12-25 — Construction timing still needs verification. Planning events are separate from construction schedules.",
       "timingVerificationSummary": {
         "state": "awaiting_ai_research",
-        "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+        "checkedAt": "2026-12-25T19:20:50.577175+00:00",
         "acceptedWorkClaims": 0,
         "conflicts": []
       }
@@ -21392,10 +21448,10 @@
       "evidenceConfidence": "official_geometry_estimated_work_location",
       "projectHorizon": "unknown",
       "locationSourceRef": "https://maps.claycountygov.com/server/rest/services/EnerGov_CSS_Dev_Map/MapServer/26/query?objectIds=3132&outFields=OBJECTID%2CSOURCE%2CAMMENDED%2CORDINANCE_2&outSR=4326&f=pjson",
-      "researchContext": "Timing verification: 2026-12-18 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "researchContext": "Timing verification: 2026-12-25 — Construction timing still needs verification. Planning events are separate from construction schedules.",
       "timingVerificationSummary": {
         "state": "awaiting_ai_research",
-        "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+        "checkedAt": "2026-12-25T19:20:50.577175+00:00",
         "acceptedWorkClaims": 0,
         "conflicts": []
       }
@@ -21428,10 +21484,10 @@
       "evidenceConfidence": "official_geometry_estimated_work_location",
       "projectHorizon": "unknown",
       "locationSourceRef": "https://maps.claycountygov.com/server/rest/services/EnerGov_CSS_Dev_Map/MapServer/26/query?objectIds=3133&outFields=OBJECTID%2CSOURCE%2CAMMENDED%2CORDINANCE_2&outSR=4326&f=pjson",
-      "researchContext": "Timing verification: 2026-12-18 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "researchContext": "Timing verification: 2026-12-25 — Construction timing still needs verification. Planning events are separate from construction schedules.",
       "timingVerificationSummary": {
         "state": "awaiting_ai_research",
-        "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+        "checkedAt": "2026-12-25T19:20:50.577175+00:00",
         "acceptedWorkClaims": 0,
         "conflicts": []
       }
@@ -21536,10 +21592,10 @@
       "evidenceConfidence": "official_geometry_estimated_work_location",
       "projectHorizon": "unknown",
       "locationSourceRef": "https://maps.claycountygov.com/server/rest/services/EnerGov_CSS_Dev_Map/MapServer/26/query?objectIds=3136&outFields=OBJECTID%2CSOURCE%2CAMMENDED%2CORDINANCE_2&outSR=4326&f=pjson",
-      "researchContext": "Timing verification: 2026-12-18 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "researchContext": "Timing verification: 2026-12-25 — Construction timing still needs verification. Planning events are separate from construction schedules.",
       "timingVerificationSummary": {
         "state": "awaiting_ai_research",
-        "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+        "checkedAt": "2026-12-25T19:20:50.577175+00:00",
         "acceptedWorkClaims": 0,
         "conflicts": []
       }
@@ -21752,10 +21808,10 @@
       "evidenceConfidence": "official_geometry_estimated_work_location",
       "projectHorizon": "unknown",
       "locationSourceRef": "https://maps.claycountygov.com/server/rest/services/EnerGov_CSS_Dev_Map/MapServer/26/query?objectIds=3142&outFields=OBJECTID%2CSOURCE%2CAMMENDED%2CORDINANCE_2&outSR=4326&f=pjson",
-      "researchContext": "Timing verification: 2026-12-18 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "researchContext": "Timing verification: 2026-12-25 — Construction timing still needs verification. Planning events are separate from construction schedules.",
       "timingVerificationSummary": {
         "state": "awaiting_ai_research",
-        "checkedAt": "2026-12-18T18:08:59.888618+00:00",
+        "checkedAt": "2026-12-25T19:20:50.577175+00:00",
         "acceptedWorkClaims": 0,
         "conflicts": []
       }
@@ -42543,7 +42599,14 @@
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12501693&PopUp=1",
           "checkedAt": "2026-12-16T20:00:54.254081+00:00"
         }
-      ]
+      ],
+      "researchContext": "Timing verification: 2026-12-25 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "Dr. Peinado & Dr. Thousand WGV Office",
@@ -42628,7 +42691,14 @@
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12501889&PopUp=1",
           "checkedAt": "2026-12-16T20:00:54.254081+00:00"
         }
-      ]
+      ],
+      "researchContext": "Timing verification: 2026-12-25 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "Coastal Wine & Tapas",
@@ -42667,7 +42737,14 @@
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12501945&PopUp=1",
           "checkedAt": "2026-12-16T20:00:54.254081+00:00"
         }
-      ]
+      ],
+      "researchContext": "Timing verification: 2026-12-25 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "Southeast Orthopedic Specialist Canopies",
@@ -42706,7 +42783,14 @@
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12501425&PopUp=1",
           "checkedAt": "2026-12-16T20:00:54.254081+00:00"
         }
-      ]
+      ],
+      "researchContext": "Timing verification: 2026-12-25 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "4 Rivers Race Track Storage",
@@ -42745,7 +42829,14 @@
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12501615&PopUp=1",
           "checkedAt": "2026-12-16T20:00:54.254081+00:00"
         }
-      ]
+      ],
+      "researchContext": "Timing verification: 2026-12-25 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "Smile Stylist Conference &Training Room",
@@ -42823,7 +42914,14 @@
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12502160&PopUp=1",
           "checkedAt": "2026-12-16T20:00:54.254081+00:00"
         }
-      ]
+      ],
+      "researchContext": "Timing verification: 2026-12-25 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "LEGENDS AT ST JOHNS CONDS BLDG 13",
@@ -43528,7 +43626,14 @@
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12501272&PopUp=1",
           "checkedAt": "2026-12-17T16:48:43.897137+00:00"
         }
-      ]
+      ],
+      "researchContext": "Timing verification: 2026-12-25 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "Stein Office Complex Shell",
@@ -43705,7 +43810,14 @@
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12500940&PopUp=1",
           "checkedAt": "2026-12-17T16:48:43.897137+00:00"
         }
-      ]
+      ],
+      "researchContext": "Timing verification: 2026-12-25 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "Walmart Durbin Park - Emergency Exit Doors",

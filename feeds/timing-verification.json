@@ -1522,8 +1522,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0009",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
-      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
+      "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+      "nextCheckAt": "2026-12-26T19:20:50.577175+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1567,8 +1567,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0013",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
-      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
+      "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+      "nextCheckAt": "2026-12-26T19:20:50.577175+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1612,8 +1612,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0013",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
-      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
+      "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+      "nextCheckAt": "2026-12-26T19:20:50.577175+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1657,8 +1657,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0016",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
-      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
+      "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+      "nextCheckAt": "2026-12-26T19:20:50.577175+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1702,8 +1702,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0027",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
-      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
+      "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+      "nextCheckAt": "2026-12-26T19:20:50.577175+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1747,8 +1747,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0031",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
-      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
+      "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+      "nextCheckAt": "2026-12-26T19:20:50.577175+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1792,8 +1792,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0032",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
-      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
+      "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+      "nextCheckAt": "2026-12-26T19:20:50.577175+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1837,8 +1837,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0033",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
-      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
+      "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+      "nextCheckAt": "2026-12-26T19:20:50.577175+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1882,8 +1882,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0036",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-18T18:08:59.888618+00:00",
-      "nextCheckAt": "2026-12-19T18:08:59.888618+00:00",
+      "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+      "nextCheckAt": "2026-12-26T19:20:50.577175+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -7146,9 +7146,249 @@
         "SJC-BP-12500911",
         "12500911"
       ]
+    },
+    "FL-12035:palm-coast-capital:2e8f9762-efa4-4c5e-8fed-0b545cb9e00f:471": {
+      "fingerprint": "3e20be4925a7cc58fb77c062906e139f194608a375fe92ed5f0c5d29cb61afc1",
+      "countyID": "FL-12035",
+      "title": "2024 Street Resurfacing",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+      "nextCheckAt": "2026-12-26T19:20:50.577175+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:2e8f9762-efa4-4c5e-8fed-0b545cb9e00f:471",
+        "2e8f9762-efa4-4c5e-8fed-0b545cb9e00f"
+      ]
+    },
+    "SJC-BP-12500940": {
+      "fingerprint": "e529aa31537894ef97b83a2426b5234f5071a023c5eef879f93b988d638d6cf3",
+      "countyID": "FL-12109",
+      "title": "Panther Ideal Holdings Carport",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+      "nextCheckAt": "2026-12-26T19:20:50.577175+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12500940",
+        "12500940"
+      ]
+    },
+    "FL-12035:palm-coast-capital:2fc3e058-14dd-4f7f-8ce0-b9c277b7c4b7:515": {
+      "fingerprint": "d5b88601626310a8532c1692f070ce424021359ee12d6cd56dee9a7deee78151",
+      "countyID": "FL-12035",
+      "title": "Indian Trails Sports Complex Field Lighting",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+      "nextCheckAt": "2026-12-26T19:20:50.577175+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:2fc3e058-14dd-4f7f-8ce0-b9c277b7c4b7:515",
+        "2fc3e058-14dd-4f7f-8ce0-b9c277b7c4b7"
+      ]
+    },
+    "SJC-BP-12501272": {
+      "fingerprint": "a1bf4f53a115884c919b5652bea4d7a271ef58a33960c162b2549711c9ad10c1",
+      "countyID": "FL-12109",
+      "title": "ABC Fine Wine & Spirits",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+      "nextCheckAt": "2026-12-26T19:20:50.577175+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12501272",
+        "12501272"
+      ]
+    },
+    "FL-12035:palm-coast-capital:2fd0cda3-1da1-4723-ab16-d398d452b99c:500": {
+      "fingerprint": "0e35110d84faac3a1bf21db986c6f3c2fc0c02aba53354e5abe52f639d62e18d",
+      "countyID": "FL-12035",
+      "title": "WWTF #1 Expansion & Rehabilitation from 6.83 to 10.83 MGD",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+      "nextCheckAt": "2026-12-26T19:20:50.577175+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:2fd0cda3-1da1-4723-ab16-d398d452b99c:500",
+        "2fd0cda3-1da1-4723-ab16-d398d452b99c"
+      ]
+    },
+    "SJC-BP-12501425": {
+      "fingerprint": "5d90310e0da74ed1e9f4eb3c2c025b05d09d8f6d1051f9d1077cd538188690b7",
+      "countyID": "FL-12109",
+      "title": "Southeast Orthopedic Specialist Canopies",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+      "nextCheckAt": "2026-12-26T19:20:50.577175+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12501425",
+        "12501425"
+      ]
+    },
+    "FL-12035:palm-coast-capital:3619ede5-9d5c-41a5-b78e-52b2430888a9:409": {
+      "fingerprint": "89ef7a9fe4914f1ec4dda08ec509faf559fb08d019b8b078ac87a4ba3a6fb43e",
+      "countyID": "FL-12035",
+      "title": "WWTP 2 - Aquifer Storage and Recharge Study",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+      "nextCheckAt": "2026-12-26T19:20:50.577175+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:3619ede5-9d5c-41a5-b78e-52b2430888a9:409",
+        "3619ede5-9d5c-41a5-b78e-52b2430888a9"
+      ]
+    },
+    "SJC-BP-12501615": {
+      "fingerprint": "971cb8118dab45e5310ef08d1e513a20c3bb7cbe8e161f7d576a7d57c745201a",
+      "countyID": "FL-12109",
+      "title": "4 Rivers Race Track Storage",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+      "nextCheckAt": "2026-12-26T19:20:50.577175+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12501615",
+        "12501615"
+      ]
+    },
+    "FL-12035:palm-coast-capital:39894d8d-cb37-4ef0-bc52-768bac12db9b:430": {
+      "fingerprint": "7c587581c4e20f1fc83d7ea79e83347b5cc7f918a86dd5893b7b61d1dc3249cd",
+      "countyID": "FL-12035",
+      "title": "**Saltwater Canal Dredging",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+      "nextCheckAt": "2026-12-26T19:20:50.577175+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:39894d8d-cb37-4ef0-bc52-768bac12db9b:430",
+        "39894d8d-cb37-4ef0-bc52-768bac12db9b"
+      ]
+    },
+    "SJC-BP-12501693": {
+      "fingerprint": "37e75dc2b3aba5fb9a9d2241147b2fb242b45b476ab3c1d8fae98159795e256e",
+      "countyID": "FL-12109",
+      "title": "Dr Dent",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+      "nextCheckAt": "2026-12-26T19:20:50.577175+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12501693",
+        "12501693"
+      ]
+    },
+    "FL-12035:palm-coast-capital:3b270432-c071-45c2-8e36-53e1428d2112:326": {
+      "fingerprint": "64f19676b4f50a8b2dab0b4fbe0844dde72be0c91e942a6b4e906efa631668d3",
+      "countyID": "FL-12035",
+      "title": "Strain Wire Replacements",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+      "nextCheckAt": "2026-12-26T19:20:50.577175+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:3b270432-c071-45c2-8e36-53e1428d2112:326",
+        "3b270432-c071-45c2-8e36-53e1428d2112"
+      ]
+    },
+    "SJC-BP-12501889": {
+      "fingerprint": "ea55322edea1a55debb7d82ee802031f2ac6024e87b7ec3ea2d78461b5281d3f",
+      "countyID": "FL-12109",
+      "title": "Tibbetts Lumber Interior Renovations",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+      "nextCheckAt": "2026-12-26T19:20:50.577175+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12501889",
+        "12501889"
+      ]
+    },
+    "FL-12035:palm-coast-capital:3cdee392-88c8-4faa-a445-0508a5eb8bdf:437": {
+      "fingerprint": "9beab160a0f5dd517632791970dc49d4bfdb0a69491f62a1923a199c855efe28",
+      "countyID": "FL-12035",
+      "title": "Old King's Widening Phase 2",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+      "nextCheckAt": "2026-12-26T19:20:50.577175+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:3cdee392-88c8-4faa-a445-0508a5eb8bdf:437",
+        "3cdee392-88c8-4faa-a445-0508a5eb8bdf"
+      ]
+    },
+    "SJC-BP-12501945": {
+      "fingerprint": "0c06ad197f10083b2d9d8e67ad4a641678b924e210796650f5c0d3b59b5e269d",
+      "countyID": "FL-12109",
+      "title": "Coastal Wine & Tapas",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+      "nextCheckAt": "2026-12-26T19:20:50.577175+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12501945",
+        "12501945"
+      ]
+    },
+    "FL-12035:palm-coast-capital:3f34df88-491f-42c4-a859-ce8014cfc4d2:166": {
+      "fingerprint": "75d098d4140a8578a9081889128e55caf034689386b783155c022684f02181fd",
+      "countyID": "FL-12035",
+      "title": "FPL Path Pipe Replacement",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+      "nextCheckAt": "2026-12-26T19:20:50.577175+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:3f34df88-491f-42c4-a859-ce8014cfc4d2:166",
+        "3f34df88-491f-42c4-a859-ce8014cfc4d2"
+      ]
+    },
+    "SJC-BP-12502160": {
+      "fingerprint": "aa19e5499261713ce8f13684fdb053c3c669723dfce900bd8516f58163164e3a",
+      "countyID": "FL-12109",
+      "title": "Genungs Fish Camp",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-25T19:20:50.577175+00:00",
+      "nextCheckAt": "2026-12-26T19:20:50.577175+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12502160",
+        "12502160"
+      ]
     }
   },
-  "generatedAt": "2026-12-24T19:32:44.065633+00:00",
+  "generatedAt": "2026-12-25T19:20:50.577175+00:00",
   "lastRun": {
     "aiRequested": false,
     "aiStatus": "not_requested",
