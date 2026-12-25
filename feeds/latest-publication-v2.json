@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T17:25:54.337353+00:00",
+  "generatedAt": "2026-12-25T17:21:09.773362+00:00",
   "count": 1372,
-  "revision": "22d87e7a6edd2393e4712aff12de1178a9e36c7cd2096ba6c4be54bb0b39f6bc",
+  "revision": "8aa638a2da96ae6dd7b1aaddb150ec0bb221c7f482b4ebcf9e4614effafceb97",
   "changes": {
     "added": 0,
     "updated": 65,
@@ -11,9 +11,14 @@
   },
   "legacyMerge": {
     "added": 0,
-    "updated": 687,
+    "updated": 686,
     "retained": 1372,
-    "withheld": [],
+    "withheld": [
+      {
+        "id": "SJC-BP-12605418",
+        "reason": "Existing coordinate changed; location review required"
+      }
+    ],
     "retirements": []
   },
   "clay": {
