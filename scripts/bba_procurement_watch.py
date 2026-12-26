@@ -27,6 +27,22 @@ EVIDENCE = {
 }
 
 
+def board_documents(url, soup):
+    """Use the clerk's dated minutes links in newest-first index order."""
+    base = urlsplit(url)
+    if base.hostname != "stjohnsclerk.com" or base.path != "/board-records/agendas/":
+        return []
+    links = {}
+    for anchor in soup.select("a[href]"):
+        target = urljoin(url, anchor["href"])
+        document = urlsplit(target)
+        if document.scheme == "https" and document.hostname == base.hostname and re.fullmatch(
+            r"/wp-content/uploads/20[0-9]{2}/[0-9]{2}/[0-9]{6}mrbcc\.pdf", document.path, re.I
+        ):
+            links.setdefault(target, None)
+    return list(links)[:3]
+
+
 def scan(url, html, firms):
     soup = BeautifulSoup(html, "html.parser")
     for element in soup.select("script, style, nav, header, footer"):
@@ -51,6 +67,7 @@ def scan(url, html, firms):
         if types:
             links[target, title] = {"title": title, "url": target, "document_types": types}
 
+    board_links = board_documents(url, soup)
     dated_awards = award_rows(soup)
     visible_text = " ".join(soup.stripped_strings)
     mentions = firm_mentions(visible_text, firms)
@@ -63,12 +80,13 @@ def scan(url, html, firms):
         board_cues = []
     return {
         "source": url,
-        "status": "leads_found" if rows or links or mentions or dated_awards or board_cues else "no_extractable_leads",
+        "status": "leads_found" if rows or links or mentions or dated_awards or board_cues or board_links else "no_extractable_leads",
         "solicitation_rows": rows,
         "dated_award_rows": dated_awards,
         "evidence_links": list(links.values()),
         "firm_mentions_for_review": mentions,
         "board_items_for_review": board_cues,
+        "board_document_urls": board_links,
         "document_type_cues": document_terms,
     }
 
@@ -154,6 +172,8 @@ def collect(url, firms):
     try:
         raw, resolved = download(url)
         result = scan_pdf(resolved, raw, firms) if raw.startswith(b"%PDF") else scan(resolved, raw, firms)
+        if links := result.get("board_document_urls"):
+            result["board_document_reviews"] = [collect(link, firms) for link in links]
         if url == PUTNAM:
             result["bardin_27_03"] = putnam_bardin(firms)
         return result
