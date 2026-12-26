@@ -1,0 +1,62 @@
+{
+  "PLAT2026000017": {
+    "outcome": "published",
+    "productionProjectID": "PLAT2026000017",
+    "source": "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2026000017&ApplType=PLAT"
+  },
+  "PLAT2026000006": {
+    "outcome": "published",
+    "productionProjectID": "PLAT2026000006",
+    "source": "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2026000006&ApplType=PLAT"
+  },
+  "COMM2026000089": {
+    "outcome": "published",
+    "productionProjectID": "COMM2026000089",
+    "source": "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2026000089&ApplType=COMM"
+  },
+  "FL-12107:sjrwmd:255670:1": {
+    "outcome": "published under current agency ID",
+    "productionProjectID": "FL-12107:sjrwmd:175235:43",
+    "source": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=175235&seqNo=43"
+  },
+  "FL-12089:sjrwmd:256010:1": {
+    "outcome": "published under current agency ID",
+    "productionProjectID": "FL-12089:sjrwmd:19722:56",
+    "source": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=19722&seqNo=56"
+  },
+  "FL-12089:sjrwmd:256323:1": {
+    "outcome": "published under current agency ID",
+    "productionProjectID": "FL-12089:sjrwmd:114401:15",
+    "source": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=114401&seqNo=15"
+  },
+  "FL-12031:operator:gate-seven-pines": {
+    "outcome": "published as proposed, estimated location",
+    "source": "https://www.jaxdailyrecord.com/news/2026/nov/30/jacksonville-based-gate-expanding-into-seven-pines/",
+    "countyGIS": "https://maps.coj.net/coj/rest/services/CityBiz/Parcels/MapServer/0/query?f=json&where=RE_NOSPACE%3D%271677410110%27&outFields=RE_NOSPACE%2CLNAMEOWNER%2CACRES%2CLONGNAME&returnGeometry=true&outSR=4326"
+  },
+  "FL-12031:operator:gate-everrange": {
+    "outcome": "published as proposed, estimated location",
+    "source": "https://www.jaxdailyrecord.com/news/2026/dec/23/gate-exploring-development-of-everrange-c-store/",
+    "countyGIS": "https://maps.coj.net/coj/rest/services/CityBiz/Parcels/MapServer/0/query?f=json&where=RE_NOSPACE%3D%271679011770%27&outFields=RE_NOSPACE%2CLNAMEOWNER%2CACRES%2CLONGNAME&returnGeometry=true&outSR=4326"
+  },
+  "COMM2025000042": {
+    "outcome": "closed application, no active pin",
+    "reason": "County marked the application administratively closed on November 3, 2026, and records that the project was withdrawn.",
+    "source": "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplType=COMM&ApplNum=2025000042"
+  },
+  "RWCONST2024000018": {
+    "outcome": "closed application, no active pin",
+    "reason": "County closed the turn-lane application for inactivity on November 2, 2026.",
+    "source": "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplType=RW+CONST&ApplNum=2024000018"
+  },
+  "MODCP2026000010": {
+    "outcome": "closed application, no active pin",
+    "reason": "County marked the modification application administratively closed on November 2, 2026. The parent trail case is separate.",
+    "source": "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplType=MODCP&ApplNum=2026000010"
+  },
+  "FL-12107:fdot-plan:403855-4": {
+    "outcome": "existing pin updated without moving",
+    "source": "https://apps.putnam-fl.com/imagetmp/613179.pdf",
+    "signInSheet": "https://apps.putnam-fl.com/imagetmp/613282.pdf"
+  }
+}
