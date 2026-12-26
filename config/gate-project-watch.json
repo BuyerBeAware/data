@@ -17,14 +17,17 @@
       "county": "St. Johns",
       "address": "Veterans Parkway and Longleaf Pine Parkway",
       "status": "Land-use approval documented; building permit and construction start unverified",
-      "source": "https://stjohnsclerk.com/minrec/OrdinanceBooks/2023/ORD2023-6.pdf"
+      "source": "https://stjohnsclerk.com/minrec/OrdinanceBooks/2023/ORD2023-6.pdf",
+      "productionProjectID": "MAJMOD2022000006"
     },
     {
       "name": "Former Adventure Landing",
       "county": "St. Johns",
       "address": "2780 SR 16, former parent property",
-      "status": "Operator confirmed planned car wash; exact subparcel and building permit require independent review",
-      "source": "https://jaxtoday.org/2026/07/27/gate-car-wash-adventure-landing/"
+      "status": "Proposed car wash reported by operator; exact GPC Acquisitions parcel verified. Construction and building permit remain unverified.",
+      "source": "https://jaxtoday.org/2026/07/27/gate-car-wash-adventure-landing/",
+      "productionProjectID": "FL-12109:operator:gate-adventure-landing",
+      "parcel": "087350-0070"
     },
     {
       "name": "Seven Pines",
@@ -58,8 +61,9 @@
       "name": "Lem Turner GATE C-Store #1241",
       "county": "Duval",
       "address": "Lem Turner Road, exact site address pending",
-      "status": "County research indexes water-management permit 238826/2 as issued; building permit and opening status still require confirmation",
-      "source": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=238826&seqNo=2"
+      "status": "District permit issued and exact GIS polygon verified. Building permit and opening status remain unverified.",
+      "source": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=238826&seqNo=2",
+      "productionProjectID": "FL-12031:sjrwmd:238826:2"
     },
     {
       "name": "GATE #1201 rebuild",
