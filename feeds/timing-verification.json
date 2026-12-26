@@ -1897,8 +1897,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 24-0037",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-19T17:39:53.552997+00:00",
-      "nextCheckAt": "2026-12-20T17:39:53.552997+00:00",
+      "checkedAt": "2026-12-26T18:07:21.466661+00:00",
+      "nextCheckAt": "2026-12-27T18:07:21.466661+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1942,8 +1942,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 25-0001",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-19T17:39:53.552997+00:00",
-      "nextCheckAt": "2026-12-20T17:39:53.552997+00:00",
+      "checkedAt": "2026-12-26T18:07:21.466661+00:00",
+      "nextCheckAt": "2026-12-27T18:07:21.466661+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -1987,8 +1987,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 25-0005",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-19T17:39:53.552997+00:00",
-      "nextCheckAt": "2026-12-20T17:39:53.552997+00:00",
+      "checkedAt": "2026-12-26T18:07:21.466661+00:00",
+      "nextCheckAt": "2026-12-27T18:07:21.466661+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2032,8 +2032,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 25-0012",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-19T17:39:53.552997+00:00",
-      "nextCheckAt": "2026-12-20T17:39:53.552997+00:00",
+      "checkedAt": "2026-12-26T18:07:21.466661+00:00",
+      "nextCheckAt": "2026-12-27T18:07:21.466661+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2077,8 +2077,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 25-0014",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-19T17:39:53.552997+00:00",
-      "nextCheckAt": "2026-12-20T17:39:53.552997+00:00",
+      "checkedAt": "2026-12-26T18:07:21.466661+00:00",
+      "nextCheckAt": "2026-12-27T18:07:21.466661+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2122,8 +2122,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 25-0014",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-19T17:39:53.552997+00:00",
-      "nextCheckAt": "2026-12-20T17:39:53.552997+00:00",
+      "checkedAt": "2026-12-26T18:07:21.466661+00:00",
+      "nextCheckAt": "2026-12-27T18:07:21.466661+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2167,8 +2167,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 25-0016",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-19T17:39:53.552997+00:00",
-      "nextCheckAt": "2026-12-20T17:39:53.552997+00:00",
+      "checkedAt": "2026-12-26T18:07:21.466661+00:00",
+      "nextCheckAt": "2026-12-27T18:07:21.466661+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2212,8 +2212,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 25-0018",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-19T17:39:53.552997+00:00",
-      "nextCheckAt": "2026-12-20T17:39:53.552997+00:00",
+      "checkedAt": "2026-12-26T18:07:21.466661+00:00",
+      "nextCheckAt": "2026-12-27T18:07:21.466661+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2257,8 +2257,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 25-0019",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-19T17:39:53.552997+00:00",
-      "nextCheckAt": "2026-12-20T17:39:53.552997+00:00",
+      "checkedAt": "2026-12-26T18:07:21.466661+00:00",
+      "nextCheckAt": "2026-12-27T18:07:21.466661+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -7386,9 +7386,249 @@
         "SJC-BP-12502160",
         "12502160"
       ]
+    },
+    "FL-12035:palm-coast-capital:42aaea7d-4e34-40c3-bb6e-36fb068e3d12:151": {
+      "fingerprint": "583abe8a9130d1e77b93caeccf9ca1c746590d198c6cd3b28b3ff56d61e2df31",
+      "countyID": "FL-12035",
+      "title": "Long Creek Nature Preserve Boardwalk & Overlooks",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-26T18:07:21.466661+00:00",
+      "nextCheckAt": "2026-12-27T18:07:21.466661+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:42aaea7d-4e34-40c3-bb6e-36fb068e3d12:151",
+        "42aaea7d-4e34-40c3-bb6e-36fb068e3d12"
+      ]
+    },
+    "SJC-BP-12502286": {
+      "fingerprint": "730604285ec027afe4883bf4ff71f333e38bda35a336475090e0ed6fbbcb3eb2",
+      "countyID": "FL-12109",
+      "title": "Smile Stylist Conference &Training Room",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-26T18:07:21.466661+00:00",
+      "nextCheckAt": "2026-12-27T18:07:21.466661+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12502286",
+        "12502286"
+      ]
+    },
+    "FL-12035:palm-coast-capital:49304a98-65b1-4160-a53a-e7de23b95d9b:359": {
+      "fingerprint": "0a84ae618d76339a5c870e4b6a8c72f34718e7ae95b144e07f9d4199d241e4fb",
+      "countyID": "FL-12035",
+      "title": "Colo 2 A & B",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-26T18:07:21.466661+00:00",
+      "nextCheckAt": "2026-12-27T18:07:21.466661+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:49304a98-65b1-4160-a53a-e7de23b95d9b:359",
+        "49304a98-65b1-4160-a53a-e7de23b95d9b"
+      ]
+    },
+    "SJC-BP-12502431": {
+      "fingerprint": "ac317ec75ebeeb677fbb741071ae69d0e1026f2a256223f4162484c209616ba2",
+      "countyID": "FL-12109",
+      "title": "LEGENDS AT ST JOHNS CONDS BLDG 13",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-26T18:07:21.466661+00:00",
+      "nextCheckAt": "2026-12-27T18:07:21.466661+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12502431",
+        "12502431"
+      ]
+    },
+    "FL-12035:palm-coast-capital:4bb98fea-8416-4f69-89a5-6917b12ca632:387": {
+      "fingerprint": "c2753c34cca87eef5b90f3cad04a8d7e14a18bd1da500fae22eb99e99cd11e73",
+      "countyID": "FL-12035",
+      "title": "East‐West Connectors ‐ Feasibility Study",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-26T18:07:21.466661+00:00",
+      "nextCheckAt": "2026-12-27T18:07:21.466661+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:4bb98fea-8416-4f69-89a5-6917b12ca632:387",
+        "4bb98fea-8416-4f69-89a5-6917b12ca632"
+      ]
+    },
+    "SJC-BP-12502628": {
+      "fingerprint": "5087a58611f45065c65c5b14082cdaed0b47903293c53a9f094e5553cdd33f68",
+      "countyID": "FL-12109",
+      "title": "SR 207 MRI/Southeast Orthopedic",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-26T18:07:21.466661+00:00",
+      "nextCheckAt": "2026-12-27T18:07:21.466661+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12502628",
+        "12502628"
+      ]
+    },
+    "FL-12035:palm-coast-capital:4c321653-e8a0-40b8-af54-4171bd6fd8be:410": {
+      "fingerprint": "2cd8054bce653fe8102f785ae2cd1d998d794163d5009f42d390faf330d1a3af",
+      "countyID": "FL-12035",
+      "title": "WTP 1 - Sustainability Study",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-26T18:07:21.466661+00:00",
+      "nextCheckAt": "2026-12-27T18:07:21.466661+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:4c321653-e8a0-40b8-af54-4171bd6fd8be:410",
+        "4c321653-e8a0-40b8-af54-4171bd6fd8be"
+      ]
+    },
+    "SJC-BP-12502747": {
+      "fingerprint": "ade635849b3f25bc116883ae8d9d71c859b2e73a77b39de6bd162e17df7b5416",
+      "countyID": "FL-12109",
+      "title": "FCC",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-26T18:07:21.466661+00:00",
+      "nextCheckAt": "2026-12-27T18:07:21.466661+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12502747",
+        "12502747"
+      ]
+    },
+    "FL-12035:palm-coast-capital:528caa84-800f-46c3-a2d9-b3fc527fda51:51": {
+      "fingerprint": "0715de6b6d466ab5b7ce6f9661d1eefb2205e700be9afe6353698ece89a9d234",
+      "countyID": "FL-12035",
+      "title": "Old Kings Widening Phase 1",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-26T18:07:21.466661+00:00",
+      "nextCheckAt": "2026-12-27T18:07:21.466661+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:528caa84-800f-46c3-a2d9-b3fc527fda51:51",
+        "528caa84-800f-46c3-a2d9-b3fc527fda51"
+      ]
+    },
+    "SJC-BP-12503012": {
+      "fingerprint": "5a9cfe3151e23a44619efae39374e5e41cd520742c524d66801c436520618f10",
+      "countyID": "FL-12109",
+      "title": "Murabella Apartments Clubhouse",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-26T18:07:21.466661+00:00",
+      "nextCheckAt": "2026-12-27T18:07:21.466661+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12503012",
+        "12503012"
+      ]
+    },
+    "FL-12035:palm-coast-capital:56c746e2-1f11-4885-9889-7f6ffaa7757a:6": {
+      "fingerprint": "8469b9e6c678bcd704d030f7bc903e2dd1888682454efbe7701980796dd64115",
+      "countyID": "FL-12035",
+      "title": "7 Oaks Trail - Trenchless Pipe Rehabilitation",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-26T18:07:21.466661+00:00",
+      "nextCheckAt": "2026-12-27T18:07:21.466661+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:56c746e2-1f11-4885-9889-7f6ffaa7757a:6",
+        "56c746e2-1f11-4885-9889-7f6ffaa7757a"
+      ]
+    },
+    "SJC-BP-12503191": {
+      "fingerprint": "083ca7bdf2b989050a86b7353620960c3838d5e2b187581a94bba34c01ae2381",
+      "countyID": "FL-12109",
+      "title": "Preferred Physical Therapy",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-26T18:07:21.466661+00:00",
+      "nextCheckAt": "2026-12-27T18:07:21.466661+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12503191",
+        "12503191"
+      ]
+    },
+    "FL-12035:palm-coast-capital:56fdbb63-50db-41d9-bee3-cd5006608a49:259": {
+      "fingerprint": "d32889ecc4e07b66e61f4c164c2cc22693c4337458e7bf1337c183b7b3a760b3",
+      "countyID": "FL-12035",
+      "title": "Trenchless Pipe Rehabilitation",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-26T18:07:21.466661+00:00",
+      "nextCheckAt": "2026-12-27T18:07:21.466661+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:56fdbb63-50db-41d9-bee3-cd5006608a49:259",
+        "56fdbb63-50db-41d9-bee3-cd5006608a49"
+      ]
+    },
+    "SJC-BP-12503293": {
+      "fingerprint": "5afd907a8cf66580eb391f3cdc0a996f02dd1930bc33f4ae8a8047ba54cfd1e3",
+      "countyID": "FL-12109",
+      "title": "Nocatee Adventure Trail Self Storage",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-26T18:07:21.466661+00:00",
+      "nextCheckAt": "2026-12-27T18:07:21.466661+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12503293",
+        "12503293"
+      ]
+    },
+    "FL-12035:palm-coast-capital:59683cde-83ad-4be4-8000-483739466ecd:225": {
+      "fingerprint": "4273897aac97da77f29f5d21b36f8be7f70091bd2bc0cdb8a1e341899acabe75",
+      "countyID": "FL-12035",
+      "title": "Florida Park Dr. - Canal Ends",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-26T18:07:21.466661+00:00",
+      "nextCheckAt": "2026-12-27T18:07:21.466661+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:59683cde-83ad-4be4-8000-483739466ecd:225",
+        "59683cde-83ad-4be4-8000-483739466ecd"
+      ]
+    },
+    "SJC-BP-12503345": {
+      "fingerprint": "486a87680d41a7e2dc581e6d29892ffb0d9c109594fe3111b6b2eeff35f1e5d3",
+      "countyID": "FL-12109",
+      "title": "Goin' Postal St Johns",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-26T18:07:21.466661+00:00",
+      "nextCheckAt": "2026-12-27T18:07:21.466661+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12503345",
+        "12503345"
+      ]
     }
   },
-  "generatedAt": "2026-12-25T19:20:50.577175+00:00",
+  "generatedAt": "2026-12-26T18:07:21.466661+00:00",
   "lastRun": {
     "aiRequested": false,
     "aiStatus": "not_requested",
