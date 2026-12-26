@@ -33,11 +33,13 @@ def run(county, out, state):
     county=with_watchlist(county)
     code=discovery.run(county,out,state)
     report=json.loads((out/(county['id']+'.review.json')).read_text())
-    extra=datasets.supplement(county,out)
+    extra=datasets.supplement(county,out,state/(county['id']+'.sources'))
     # Persist an explicitly review-only, county-isolated contract before enrichment.
     datasets.write(out/(county['id']+'.county-feed-v1.json'),datasets.dataset(county,report,extra))
     report['records'].extend(extra['records'])
     report['coverage'].extend(extra['sources'])
+    outages=[source for source in report['coverage'] if source['status']=='source_outage']
+    if outages: report['status']='partial_coverage'
     datasets.write(out/(county['id']+'.review.json'),report)
     scope=scope_for(county)
     if scope:
@@ -50,7 +52,7 @@ def run(county, out, state):
         'intakeStatus':'structured_adapter' if structured else 'needs_structured_adapter',
         'collectorExitCode':code,'coverageStatus':report['status'],
         'recordCount':len(report['records']),'leadCount':len(report['leads']),
-        'supplementalSources':extra['sources'],'countyDataset':'county-feed-v1',
+        'supplementalSources':extra['sources'],'sourceOutages':outages,'countyDataset':'county-feed-v1',
         'knownGaps':report['known_gaps'],'followupTasks':followups(county,report),
         'dailyEvidenceChecks':evidence_report['reviewedThisRun'],'primarySourceWatches':len(evidence_report['sourceWatches']),
         'linkedFilingEvidence':feedback(out/(county['id']+'.filings.json'),county['id']),
@@ -65,7 +67,7 @@ def run(county, out, state):
     # a department context page refuses access. Preserve that gap in the artifact.
     context=set(county.get('official_pages', []))|{'news','public-community','official-or-developer-lead'}
     unresolved=any(x['status']=='failed' and x['source'] not in context for x in report['coverage'])
-    available=any(x['status'] in {'snapshot_checked','stale_snapshot'} for x in extra['sources'])
+    available=any(x['status'] in {'snapshot_checked','stale_snapshot','source_outage'} for x in extra['sources'])
     return 1 if unresolved or not available else 0
 
 if __name__=='__main__':

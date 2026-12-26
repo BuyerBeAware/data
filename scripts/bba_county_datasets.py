@@ -7,6 +7,7 @@ import bba_county_discovery as discovery
 from bba_display_policy import disposition
 from bba_nefl_expansion import permit_url
 import bba_nassau
+from bba_source_health import collect_source
 ROOT=Path(__file__).resolve().parents[1]
 ERP='https://services.arcgis.com/s8wtJX9suxFen6TA/arcgis/rest/services/Environmental_Resource_Permit_ERP/FeatureServer/0'
 ZONING='https://jaxzoningapplication.coj.net/'
@@ -125,11 +126,11 @@ def collect_erp(s,county,checked,now):
  rows,held=normalize_erp(list(found.values()),county,checked,updated,now)
  return rows,held,{'source':'sjrwmd-erp','status':'stale_snapshot' if age>30 else 'snapshot_checked','sourceURL':ERP,'checkedAt':checked,'sourceUpdatedAt':updated,'sourceAgeDays':round(age,1),'sourceSHA256':digest(list(found.values())),'records':len(rows),'withheld':len(held),'where':where,'coverageComplete':False,'scope':'Recent received/edited environmental permits in SJRWMD source only; not building permits, physical work or complete western Baker coverage'}
 
-def supplement(county,out):
+def supplement(county,out,state_dir=None):
  checked=stamp();s=discovery.session();rows=[];held=[];sources=[]
  for name,collector in [('sjrwmd-erp',lambda:collect_erp(s,county['id'],checked,datetime.now(timezone.utc)))]+([('jacksonville-active-zoning',lambda:collect_zoning(s,checked))] if county['id']=='FL-12031' else [])+([('nassau-planning',lambda:bba_nassau.collect(s,checked,datetime.now(timezone.utc)))] if county['id']=='FL-12089' else []):
   try:
-   records,excluded,source=collector();rows.extend(records);held.extend(excluded);sources.append(source)
+   records,excluded,source=collect_source(name,collector,checked,state_dir);rows.extend(records);held.extend(excluded);sources.append(source)
   except Exception as e:sources.append({'source':name,'status':'failed','checkedAt':checked,'error':str(e)[:400],'coverageComplete':False})
  result={'schemaVersion':1,'countyID':county['id'],'generatedAt':checked,'records':rows,'withheld':held,'sources':sources,'publicationAllowed':False,'coverageComplete':False}
  write(out/(county['id']+'.supplement.json'),result);return result
@@ -139,15 +140,15 @@ def dataset(county,report,extra):
  rows=[];withheld=list(extra['withheld']);seen=set()
  for row in report['records']+extra['records']:
   if row['county_id']!=county['id']:raise ValueError('Record crosses dataset county')
-  if not row.get('in_current_snapshot',True):continue
+  if not row.get('in_current_snapshot',True) and row.get('retainedFromOutage') is not True:continue
   if disposition(row.get('status')) or any(disposition(row.get(k)) for k in ['applicationStatus','applicationDisposition']):
    withheld.append({'id':row['id'],'reason':'Terminal application'});continue
   if row['id'] in seen:raise ValueError('Duplicate dataset identity')
   seen.add(row['id'])
   # No raw agency contact tables, applicant identity, geometry, or guessed map locations.
-  keys=['id','county_id','state','title','description','status','source_urls','checked_at','record_number','record_type','authority','applicationNumber','address','applicationEvents','documents','ordinances','sourceUpdatedAt','sourceStatusCurrent','activeListObserved','permitStage']
+  keys=['id','county_id','state','title','description','status','source_urls','checked_at','record_number','record_type','authority','applicationNumber','address','applicationEvents','documents','ordinances','sourceUpdatedAt','sourceStatusCurrent','activeListObserved','retainedFromOutage','permitStage']
   clean={k:row[k] for k in keys if k in row};clean.update(coordinates=None,physicalWorkStatus='unknown',physicalWorkDates=None,publication_eligible=False);rows.append(clean)
- sources=[{k:c[k] for k in ['source','status','records','error','reason'] if k in c} for c in report['coverage']]+extra['sources']
+ sources=[{k:c[k] for k in ['source','status','records','error','reason','checkedAt','lastSuccessfulCheck','outageSince','attempts','retainedRecords','escalate'] if k in c} for c in report['coverage']]+extra['sources']
  result={'schemaVersion':1,'audience':'bba-county-research-v1','countyID':county['id'],'countyName':county['name'],'generatedAt':extra['generatedAt'],'coverageComplete':False,'mapPublicationAllowed':False,'records':sorted(rows,key=lambda r:r['id']),'sources':sources,'knownGaps':county['coverage_gaps'],'withheld':withheld,'notice':'Research inputs only. No new verified pins, construction dates or complete county coverage asserted. Stale snapshots require current source confirmation.'}
  result['revision']=digest(result);return result
 

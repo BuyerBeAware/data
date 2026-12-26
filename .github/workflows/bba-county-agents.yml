@@ -1,6 +1,12 @@
 name: BBA County Agents and Pin QC
 on:
   workflow_dispatch:
+    inputs:
+      county:
+        description: County to rerun
+        type: choice
+        options: [all, FL-12003, FL-12019, FL-12031, FL-12035, FL-12089, FL-12107, FL-12109]
+        default: all
   schedule:
     - cron: '35 14 * * *'
   pull_request:
@@ -33,7 +39,7 @@ jobs:
       fail-fast: false
       max-parallel: 3
       matrix:
-        county: [FL-12003, FL-12019, FL-12031, FL-12035, FL-12089, FL-12107, FL-12109]
+        county: ${{ fromJSON((inputs.county != '' && inputs.county != 'all') && format('["{0}"]', inputs.county) || '["FL-12003","FL-12019","FL-12031","FL-12035","FL-12089","FL-12107","FL-12109"]') }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -74,10 +80,17 @@ jobs:
                   d=json.loads(p.read_text())
                   f.write(f"### {d['countyID']}\n{d['intakeStatus']} — {d['recordCount']} records, {d['leadCount']} indexed leads. Review only.\n")
                   for gap in d['knownGaps']: f.write(f'- {gap}\n')
+                  for outage in d.get('sourceOutages', []):
+                      source=outage['source']
+                      last=outage['lastSuccessfulCheck'] or 'no verified snapshot yet'
+                      message=f"{source} unavailable after {outage['attempts']} attempts. Last successful check: {last}. Retained review records: {outage['retainedRecords']}."
+                      f.write(f"- **Source outage** — {message} Published pins stay in place.\n")
+                      level='warning' if outage['escalate'] else 'notice'
+                      print(f"::{level} title=County source outage::{message}")
           PY
   transportation:
     needs: tests
-    if: github.event_name != 'pull_request'
+    if: github.event_name != 'pull_request' && (inputs.county == '' || inputs.county == 'all')
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
