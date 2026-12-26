@@ -9,6 +9,7 @@ from urllib.parse import urljoin, urlsplit
 
 import requests
 from bs4 import BeautifulSoup
+from pypdf.errors import PyPdfError
 
 from bba_infrastructure_lifecycle import SOURCES, award_rows, download
 from bba_long_range_sources import pdf_text
@@ -291,7 +292,7 @@ def collect(url, firms):
         if url == PUTNAM:
             result["bardin_27_03"] = putnam_bardin(firms)
         return result
-    except (requests.RequestException, ValueError, TimeoutError, KeyError) as error:
+    except (requests.RequestException, ValueError, TimeoutError, KeyError, PyPdfError) as error:
         return {"source": url, "status": "source_unavailable", "error": type(error).__name__}
 
 
