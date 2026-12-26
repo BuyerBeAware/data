@@ -1,0 +1,36 @@
+name: BBA County Procurement Watch
+on:
+  schedule:
+    - cron: '35 15 * * *'
+  workflow_dispatch:
+    inputs:
+      firm:
+        description: Public firm name to search
+        default: LJA Engineering
+permissions:
+  contents: read
+jobs:
+  procurement:
+    strategy:
+      fail-fast: false
+      matrix:
+        county: [Baker, Clay, Duval, Flagler, Nassau, Putnam, St. Johns]
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Scan public procurement sources
+        env:
+          COUNTY: ${{ matrix.county }}
+          FIRM: ${{ inputs.firm || 'LJA Engineering' }}
+        run: python scripts/bba_procurement_watch.py --county "$COUNTY" --firm "$FIRM" --output review/procurement.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: procurement-${{ matrix.county }}
+          path: review/procurement.json
+          if-no-files-found: error
