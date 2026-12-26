@@ -1,0 +1,33 @@
+{
+  "baseline": 1947,
+  "existingPreserved": 1678,
+  "baselineRepresented": 1938,
+  "added": {
+    "FL-12109": 19,
+    "FL-12031": 6,
+    "FL-12003": 36,
+    "FL-12089": 147,
+    "FL-12107": 65
+  },
+  "newProjectIDs": [
+    "FL-12031:sjrwmd:147212:37",
+    "FL-12031:sjrwmd:183922:15",
+    "FL-12031:sjrwmd:183922:16",
+    "FL-12031:sjrwmd:183922:26",
+    "FL-12031:sjrwmd:238826:2",
+    "FL-12109:operator:gate-adventure-landing"
+  ],
+  "held": {
+    "PLAT2026000017": "Original Beta point could not be matched to a current county case parcel.",
+    "RWCONST2024000018": "Original Beta point could not be matched to a current county case parcel.",
+    "MODCP2026000010": "Original Beta point could not be matched to a current county case parcel.",
+    "COMM2025000042": "Original Beta point could not be matched to a current county case parcel.",
+    "COMM2026000089": "Original Beta point could not be matched to a current county case parcel.",
+    "PLAT2026000006": "Original Beta point could not be matched to a current county case parcel.",
+    "FL-12107:sjrwmd:255670:1": "The prior marker could not be matched to the current agency permit polygon.",
+    "FL-12089:sjrwmd:256010:1": "The prior marker could not be matched to the current agency permit polygon.",
+    "FL-12089:sjrwmd:256323:1": "The prior marker could not be matched to the current agency permit polygon."
+  },
+  "explicitRetirements": 83,
+  "completedDuvalExcludedFromBeta": 110
+}
