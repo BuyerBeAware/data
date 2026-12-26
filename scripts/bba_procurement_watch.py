@@ -14,7 +14,7 @@ from bba_infrastructure_lifecycle import SOURCES, award_rows, download
 
 ROOT = Path(__file__).resolve().parents[1]
 EVIDENCE = {
-    "committee_record": r"JPAC (?:agenda|package|minutes)",
+    "committee_record": r"\bJPAC (?:agenda|package|minutes)\b",
     "meeting_attendance": r"sign.in|attendance sheet|attendee list",
     "responses": r"bid tabulation|bid opening|proposal register",
     "recommended_selection": r"intent to award|intended award|rank order|recommendation of award|request to award",
