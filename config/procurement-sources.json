@@ -2,10 +2,12 @@
   "Baker": [
     "https://www.bakercountyfl.org/purchasing.php",
     "https://www.bakercountyfl.org/board/",
-    "https://www.bakercountyfl.org/board/agenda/CountyCommission_3172026_1.pdf"
+    "https://www.bakercountyfl.org/board/agenda/CountyCommission_3172026_1.pdf",
+    "https://bakercountypress.com/category/legals/"
   ],
   "Clay": [
     "https://www.claycountygov.com/government/purchasing/formal-bid-solicitations",
+    "https://clay.primegov.com/public/portal?fromiframe=true",
     "https://procurement.opengov.com/portal/claycounty",
     "https://clayfl.new.swagit.com/videos",
     "https://clayfl.new.swagit.com/events/50960",
