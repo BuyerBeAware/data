@@ -8,6 +8,7 @@ from pathlib import Path
 import bba_county_discovery as discovery
 import bba_daily_evidence as evidence
 import bba_county_datasets as datasets
+from bba_geographic_coverage import PRODUCTION, scope_for, scope_report
 from bba_filing_links import followup_task, feedback
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -38,6 +39,10 @@ def run(county, out, state):
     report['records'].extend(extra['records'])
     report['coverage'].extend(extra['sources'])
     datasets.write(out/(county['id']+'.review.json'),report)
+    scope=scope_for(county)
+    if scope:
+        datasets.write(out/(county['id']+'.geographic-coverage.review.json'),
+                       scope_report(county,scope,report,json.loads(PRODUCTION.read_text())))
     evidence_report=evidence.review(county,report,out,state/(county['id']+'.evidence-state.json'))
     structured=bool(county.get('register') or county.get('gis'))
     result={'countyID':county['id'],'generatedAt':datetime.now(timezone.utc).isoformat(),

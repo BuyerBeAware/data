@@ -255,7 +255,10 @@ def deduplicate(rows):
 
 
 def search_queries(county):
-    queries = [(q, 'news') for q in county['queries']]
+    from bba_geographic_coverage import scope_for, search_tasks
+
+    queries = search_tasks(county, scope_for(county))
+    queries.extend((q, 'news') for q in county['queries'])
     for domain in county['news_domains']:
         queries.append((f'site:{domain} "{county["name"]}" development construction', 'news'))
     for site in ('reddit.com', 'facebook.com/groups', 'nextdoor.com'):

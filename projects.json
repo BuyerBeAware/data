@@ -60528,5 +60528,36 @@
     "reviewOnly": false,
     "locationPrecision": "estimated",
     "locationReviewedAt": "2026-12-26T01:55:44.435352+00:00"
+  },
+  {
+    "projectId": "FL-12031:jacksonville:2025-0449-E:normandy-cove",
+    "countyID": "FL-12031",
+    "title": "Normandy Cove Apartments",
+    "type": "Residential Development",
+    "status": "Construction activity documented",
+    "plannedYear": "2026 construction activity",
+    "address": "7375 Sheldon Drive, Jacksonville",
+    "latitude": 30.29086902445583,
+    "longitude": -81.76828471955388,
+    "details": "Housing Trust Group’s 144-unit affordable apartment community includes five apartment buildings and a clubhouse. Jacksonville enacted the Normandy Cove PUD under Ordinance 2025-0449-E. Local reporting identifies March 16, 2026 city-issued building permits at 7375 Sheldon Drive.",
+    "schedule": "Groundbreaking and construction were publicly reported in 2026. Completion and opening dates are unverified.",
+    "sourceURL": "https://jaxcityc.legistar.com/LegislationDetail.aspx?GUID=2B192558-A992-4D1B-A756-33BD0FFB23A9&ID=7443434",
+    "dateSourceURL": "https://www.normandycovehtgm.com/",
+    "locationSourceKind": "City of Jacksonville address locator",
+    "locationSourceRef": "https://maps.coj.net/coj/rest/services/Geocode/COMPOSITE_AddrPtFirst/GeocodeServer/findAddressCandidates?SingleLine=7375+Sheldon+Drive&outSR=4326&maxLocations=1&f=json",
+    "locationPrecision": "estimated",
+    "locationEstimateBasis": "City locator matched the permitted street address. The point marks the address area; individual building footprints are unverified.",
+    "locationEvidenceURLs": [
+      "https://jaxcityc.legistar.com/LegislationDetail.aspx?GUID=2B192558-A992-4D1B-A756-33BD0FFB23A9&ID=7443434",
+      "https://maps.coj.net/coj/rest/services/Geocode/COMPOSITE_AddrPtFirst/GeocodeServer/findAddressCandidates?SingleLine=7375+Sheldon+Drive&outSR=4326&maxLocations=1&f=json",
+      "https://www.jaxdailyrecord.com/news/2026/mar/18/development-today-normandy-cove-apartments-approved-for-the-westside/"
+    ],
+    "dateCheckedAt": "2026-12-26T00:00:00Z",
+    "locationReviewedAt": "2026-12-26T00:00:00Z",
+    "relatedApplicationIDs": [
+      "2025-0449-E"
+    ],
+    "reviewOnly": false,
+    "publicationAllowed": true
   }
 ]
