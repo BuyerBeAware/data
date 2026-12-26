@@ -23,7 +23,7 @@ EVIDENCE = {
     "recommended_selection": r"intent to award|intended award|rank order|recommendation of award|request to award|award recommendation",
     "award": r"notice of award|award notice|awarded to|approval of award",
     "contract": r"executed contract|notice to proceed",
-    "solicitation": r"invitation to bid|request for (?:qualifications|proposals)|\b(?:RFQ|RFP|ITB)\b",
+    "solicitation": r"advertisement for bid|invitation to bid|\bbid no\.|request for (?:qualifications|proposals)|\b(?:RFQ|RFP|ITB)\b",
 }
 
 
@@ -72,10 +72,15 @@ def scan(url, html, firms):
     visible_text = " ".join(soup.stripped_strings)
     mentions = firm_mentions(visible_text, firms)
     document_terms = evidence_types(visible_text)
-    if urlsplit(url).path.startswith(("/events/", "/agendapublic/")):
+    parsed_url = urlsplit(url)
+    if parsed_url.path.startswith(("/events/", "/agendapublic/")) or (
+        parsed_url.hostname == "clay.primegov.com" and parsed_url.path == "/Portal/Meeting"
+    ):
         # An item on a meeting agenda is evidence for review. It can be tabled,
         # rejected or amended, so text cues alone never verify an award.
-        board_cues = review_lines(soup.stripped_strings)
+        board_cues = review_lines(
+            element.get_text(" ", strip=True) for element in soup.select("p, li, h2, h3, td")
+        )
     else:
         board_cues = []
     return {
@@ -197,8 +202,86 @@ def flagler_board_index():
             "status": "leads_found" if events else "no_extractable_leads", "board_document_index": events}
 
 
+CLAY_PORTAL = "https://clay.primegov.com/public/portal?fromiframe=true"
+CLAY_ARCHIVE = "https://clay.primegov.com/api/v2/PublicPortal/ListArchivedMeetings"
+
+
+def clay_board_archive(firms):
+    now = datetime.now(timezone.utc)
+    meetings = []
+    for year in ([now.year, now.year - 1] if now.month == 1 else [now.year]):
+        response = requests.get(CLAY_ARCHIVE, params={"year": year}, timeout=(8, 20))
+        response.raise_for_status()
+        rows = response.json()
+        if not isinstance(rows, list):
+            raise ValueError("unexpected Clay archive response")
+        meetings.extend(
+            row for row in rows if isinstance(row, dict)
+            and str(row.get("title", "")).startswith("Board of County Commissioners")
+            and row.get("documentList")
+        )
+
+    meetings.sort(key=lambda row: row.get("dateTime") or "", reverse=True)
+    reviews = []
+    for meeting in meetings[:4]:
+        documents = []
+        for document in meeting["documentList"]:
+            template_id = document.get("templateId")
+            if not isinstance(template_id, int) or document.get("publishStatus") != 1:
+                continue
+            kind = document.get("templateName")
+            output_type = document.get("compileOutputType")
+            if kind in {"HTML Packet", "HTML Agenda"} and output_type == 3:
+                path = f"/Portal/Meeting?meetingTemplateId={template_id}"
+            elif kind == "Minutes" and output_type == 1:
+                path = f"/Public/CompiledDocument?meetingTemplateId={template_id}&compileOutputType=1"
+            else:
+                continue
+            documents.append({"kind": kind, **collect(urljoin(CLAY_PORTAL, path), firms)})
+        if documents:
+            reviews.append({"title": meeting["title"], "date": meeting.get("dateTime"),
+                            "documents": documents})
+    return {"source": CLAY_PORTAL, "status": "leads_found" if reviews else "no_extractable_leads",
+            "board_document_reviews": reviews}
+
+
+BAKER_LEGALS = "https://bakercountypress.com/category/legals/"
+
+
+def baker_notice_index(firms):
+    raw, resolved = download(BAKER_LEGALS)
+    soup = BeautifulSoup(raw, "html.parser")
+    urls = {}
+    for anchor in soup.select("a[href]"):
+        url = urlsplit(urljoin(resolved, anchor["href"]))
+        if url.scheme == "https" and url.hostname == "bakercountypress.com" and re.fullmatch(
+            r"/20[0-9]{2}/[0-9]{2}/[0-9-]+-public-notices/", url.path
+        ):
+            urls.setdefault(url._replace(query="", fragment="").geturl(), None)
+    issues = []
+    for url in list(urls)[:3]:
+        try:
+            body, source = download(url)
+            article = BeautifulSoup(body, "html.parser").select_one("article .entry-content, .entry-content")
+            if article is None:
+                issues.append({"source": source, "status": "no_extractable_leads"})
+                continue
+            text = " ".join(article.stripped_strings)
+            items = review_lines(p.get_text(" ", strip=True) for p in article.select("p, h2, h3"))
+            issues.append({"source": source, "status": "leads_found" if items else "no_extractable_leads",
+                           "notice_items_for_review": items, "firm_mentions_for_review": firm_mentions(text, firms)})
+        except (requests.RequestException, ValueError) as error:
+            issues.append({"source": url, "status": "source_unavailable", "error": type(error).__name__})
+    return {"source": resolved, "status": "leads_found" if urls else "no_extractable_leads",
+            "notice_issues_for_review": issues}
+
+
 def collect(url, firms):
     try:
+        if url == BAKER_LEGALS:
+            return baker_notice_index(firms)
+        if url == CLAY_PORTAL:
+            return clay_board_archive(firms)
         if url == FLAGLER_PORTAL:
             return flagler_board_index()
         raw, resolved = download(url)
