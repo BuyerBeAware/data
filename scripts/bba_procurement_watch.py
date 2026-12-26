@@ -168,8 +168,39 @@ def putnam_bardin(firms):
         return {"status": "document_list_unavailable", "error": type(error).__name__}
 
 
+FLAGLER_PORTAL = "https://flaglercofl.portal.civicclerk.com/"
+FLAGLER_EVENTS = "https://flaglercofl.api.civicclerk.com/v1/Events"
+
+
+def flagler_board_index():
+    response = requests.get(FLAGLER_EVENTS, params={
+        "$orderby": "eventDate desc",
+        "$filter": "categoryName eq 'Board of County Commissioners' and isPublished eq 'Published'",
+        "$top": 6,
+    }, timeout=(8, 20))
+    response.raise_for_status()
+    events = []
+    for event in response.json()["value"]:
+        documents = [
+            {"title": item["name"], "kind": item["type"]}
+            for item in event.get("publishedFiles", []) or []
+            if item.get("name") and item.get("type") in {"Agenda", "Agenda Packet", "Minutes"}
+        ]
+        if documents:
+            events.append({
+                "title": event["eventName"],
+                "date": event["eventDate"],
+                "url": urljoin(FLAGLER_PORTAL, f"event/{event['id']}"),
+                "published_documents": documents,
+            })
+    return {"source": FLAGLER_PORTAL, "resolved_api": response.url,
+            "status": "leads_found" if events else "no_extractable_leads", "board_document_index": events}
+
+
 def collect(url, firms):
     try:
+        if url == FLAGLER_PORTAL:
+            return flagler_board_index()
         raw, resolved = download(url)
         result = scan_pdf(resolved, raw, firms) if raw.startswith(b"%PDF") else scan(resolved, raw, firms)
         if links := result.get("board_document_urls"):
@@ -177,7 +208,7 @@ def collect(url, firms):
         if url == PUTNAM:
             result["bardin_27_03"] = putnam_bardin(firms)
         return result
-    except (requests.RequestException, ValueError, TimeoutError) as error:
+    except (requests.RequestException, ValueError, TimeoutError, KeyError) as error:
         return {"source": url, "status": "source_unavailable", "error": type(error).__name__}
 
 
