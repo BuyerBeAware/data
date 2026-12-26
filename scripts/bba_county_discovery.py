@@ -17,6 +17,8 @@ from bs4 import BeautifulSoup
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
+from bba_source_health import collect_source
+
 ROOT = Path(__file__).resolve().parents[1]
 STAMP = datetime.now(timezone.utc).isoformat()
 
@@ -383,8 +385,12 @@ def run(county, out, state_dir, history_years=1):
         if not budget():
             coverage.append({'source':cfg['id'],'status':'failed','error':'Run budget exhausted'});continue
         try:
-            batch=gis_records(s,county,cfg);rows.extend(batch)
-            coverage.append({'source':cfg['id'],'status':'complete_snapshot','records':len(batch)})
+            def read_gis():
+                batch=gis_records(s,county,cfg)
+                return batch, [], {'source':cfg['id'],'status':'complete_snapshot','records':len(batch)}
+            batch,_,source=collect_source(cfg['id'],read_gis,STAMP,state_dir/(county['id']+'.sources'))
+            rows.extend(batch)
+            coverage.append(source)
         except Exception as e:
             coverage.append({'source':cfg['id'],'status':'failed','error':str(e)[:400]})
     for url in county['official_pages']:
@@ -411,8 +417,9 @@ def run(county, out, state_dir, history_years=1):
     rows=deduplicate(rows)
     archive=state.setdefault('record_archive',{})
     for row in rows:
-        row['in_current_snapshot']=True
-        archive[row['id']]=dict(row)
+        if row.get('in_current_snapshot', True):
+            row['in_current_snapshot']=True
+            archive[row['id']]=dict(row)
     current_ids={r['id'] for r in rows}
     for key,old in archive.items():
         if key not in current_ids:
@@ -434,7 +441,7 @@ def run(county, out, state_dir, history_years=1):
     leads=list(unique.values());correlate(rows,leads)
     out.mkdir(parents=True,exist_ok=True)
     report={'schema_version':1,'county_id':county['id'],'checked_at':STAMP,
-        'status':'partial_coverage' if county['coverage_gaps'] or any(c['status']=='failed' for c in coverage) else 'complete_configured_sources',
+        'status':'partial_coverage' if county['coverage_gaps'] or any(c['status'] in {'failed','source_outage'} for c in coverage) else 'complete_configured_sources',
         'records':rows,'leads':leads,'coverage':coverage,'known_gaps':county['coverage_gaps'],
         'publication_policy':'Review only. Verify exact project geometry, jurisdiction, phase, status and dates before adding pins. News/community cannot establish these alone.',
         'search_tasks':[{'query':q,'source_class':c} for q,c in search_queries(county)]}
@@ -446,7 +453,7 @@ def run(county, out, state_dir, history_years=1):
     state_file.write_text(json.dumps(state,indent=2)+'\n')
     print(json.dumps({'county':county['id'],'records':len(rows),'leads':len(leads),'failed_sources':sum(c['status']=='failed' for c in coverage)}))
     # Fail visibly on broken core intake, but still upload all review evidence.
-    core=[c for c in coverage if c['status'] in ('complete_listing','complete_snapshot','failed') and not str(c['source']).startswith(('http','news','public-','official-'))]
+    core=[c for c in coverage if c['status'] in ('complete_listing','complete_snapshot','source_outage','failed') and not str(c['source']).startswith(('http','news','public-','official-'))]
     return 1 if not core or any(c['status']=='failed' for c in core) else 0
 
 
