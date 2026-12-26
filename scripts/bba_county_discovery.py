@@ -430,8 +430,12 @@ def run(county, out, state_dir, history_years=1):
     candidates=[]
     if county['gis']:
         try:
-            candidates=location_candidates(s,county,rows)
-            coverage.append({'source':'county-boundary','status':'checked','location_candidates':len(candidates)})
+            def check_boundary():
+                nonlocal candidates
+                candidates=location_candidates(s,county,rows)
+                return [], [], {'source':'county-boundary','status':'checked','location_candidates':len(candidates)}
+            _,_,source=collect_source('county-boundary',check_boundary,STAMP,state_dir/(county['id']+'.sources'))
+            coverage.append(source)
         except Exception as e:
             coverage.append({'source':'county-boundary','status':'failed','error':str(e)[:400]})
     # Preserve each search query while deduplicating by exact URL, without conflating phases.
