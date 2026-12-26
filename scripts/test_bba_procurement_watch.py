@@ -24,3 +24,13 @@ class ProcurementWatchTests(unittest.TestCase):
     def test_empty_portal_is_not_a_clean_zero(self):
         self.assertEqual(scan("https://county.example", "<div id='app'></div>", [])["status"],
                          "no_extractable_leads")
+
+    def test_board_agenda_only_returns_review_cues(self):
+        result = scan("https://county.example/events/123", """
+            <p>Approval of award for engineering design services on County Road 1</p>
+            <p>Firm A submitted a response</p>
+        """, ["Firm A"])
+        self.assertEqual(result["status"], "leads_found")
+        self.assertEqual(result["board_items_for_review"][0]["document_type_cues"], ["award"])
+        self.assertEqual(result["firm_mentions_for_review"], ["Firm A"])
+        self.assertFalse(result["dated_award_rows"])

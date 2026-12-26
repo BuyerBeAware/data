@@ -1,10 +1,15 @@
 {
   "Baker": [
-    "https://www.bakercountyfl.org/purchasing.php"
+    "https://www.bakercountyfl.org/purchasing.php",
+    "https://www.bakercountyfl.org/board/",
+    "https://www.bakercountyfl.org/board/agenda/CountyCommission_3172026_1.pdf"
   ],
   "Clay": [
     "https://www.claycountygov.com/government/purchasing/formal-bid-solicitations",
-    "https://procurement.opengov.com/portal/claycounty"
+    "https://procurement.opengov.com/portal/claycounty",
+    "https://clayfl.new.swagit.com/videos",
+    "https://clayfl.new.swagit.com/events/50960",
+    "https://claycounty.novusagenda.com/agendapublic/MeetingView.aspx?MeetingID=2164&doctype=Agenda"
   ],
   "Duval": [
     "https://www.jacksonville.gov/departments/administrative-services/procurement/jacksonville-area-bidding-opportunities",
@@ -12,7 +17,10 @@
   ],
   "Flagler": [
     "https://www.flaglercounty.gov/Government/Departments/Financial-Services/Office-of-Procurement-and-Contracts-OPC",
-    "https://procurement.opengov.com/portal/flaglercounty"
+    "https://procurement.opengov.com/portal/flaglercounty",
+    "https://www.flaglercounty.gov/Government/Board-of-County-Commissioners/Meetings-Agendas-Summaries/BOCC-Agendas",
+    "https://flaglercofl.portal.civicclerk.com/",
+    "https://flaglerclerk.gov/records/board-records/"
   ],
   "Nassau": [
     "https://www.nassaucountyfl.com/301/RFP-RFQ-and-Bid-Lists-Document",
@@ -23,6 +31,9 @@
   ],
   "St. Johns": [
     "https://www.sjcfl.us/active-bids/",
-    "https://www.demandstar.com/app/agencies/florida/st-johns-county-purchasing-department/procurement-opportunities/5a5c8611-ac18-4c9a-9614-284ee7adaf43/"
+    "https://www.demandstar.com/app/agencies/florida/st-johns-county-purchasing-department/procurement-opportunities/5a5c8611-ac18-4c9a-9614-284ee7adaf43/",
+    "https://stjohnsclerk.com/board-records/agendas/",
+    "https://stjohnsclerk.com/board-records/resolutions-index/",
+    "https://stjohnsclerk.com/minrec/Resolutions/2025/RES2025-309.pdf"
   ]
 }
