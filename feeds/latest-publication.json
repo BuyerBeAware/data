@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-25T17:20:11.876828+00:00",
-  "revision": "f20d64aa10bdc52433a25f7c48fa6f47e0995a00e9cebf1d28252ad348d3347a",
+  "generatedAt": "2026-12-26T16:40:53.391872+00:00",
+  "revision": "c23ae0d3ace0810d73ed969af9d9ec864b46ac62e9353a09d3f57e0be17d670b",
   "count": 1022,
   "changes": {
-    "added": 81,
-    "updated": 686,
-    "retained": 1021,
+    "added": 80,
+    "updated": 687,
+    "retained": 1022,
     "withheld": [
       {
         "id": "ZVAR2026000038",
@@ -37,7 +37,7 @@
         "projectId": "SUPMAJ2026000013",
         "disposition": "denied",
         "sourceURL": "https://sjcfl.maps.arcgis.com/apps/instant/basic/index.html?appid=3fb1ca4c55be457bb294678067b8c9e6&find=SUPMAJ+2026-013",
-        "checkedAt": "2026-12-25T17:20:34.039500+00:00"
+        "checkedAt": "2026-12-26T16:41:12.582124+00:00"
       },
       {
         "projectId": "ENCERT2026000015",
@@ -49,7 +49,7 @@
         "projectId": "REZ2026000017",
         "disposition": "denied",
         "sourceURL": "https://sjcfl.maps.arcgis.com/apps/instant/basic/index.html?appid=3fb1ca4c55be457bb294678067b8c9e6&find=REZ+2026-017",
-        "checkedAt": "2026-12-25T17:20:34.039610+00:00"
+        "checkedAt": "2026-12-26T16:41:12.582239+00:00"
       },
       {
         "projectId": "NZVAR2022000008",
@@ -4369,7 +4369,7 @@
     ],
     "skipped": [
       {
-        "object_id": 237785,
+        "object_id": 238078,
         "reason": "identical duplicate application row merged"
       }
     ]
