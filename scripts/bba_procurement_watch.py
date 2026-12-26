@@ -11,17 +11,36 @@ import requests
 from bs4 import BeautifulSoup
 
 from bba_infrastructure_lifecycle import SOURCES, award_rows, download
+from bba_long_range_sources import pdf_text
 
 ROOT = Path(__file__).resolve().parents[1]
 EVIDENCE = {
+    "board_record": r"\b(?:regular meeting|meeting agenda|meeting minutes|agenda packet|ordinance and resolution index)\b",
+    "consultant_selection": r"\b(?:selection results|final selections?|shortlist(?:ed|ing)?)\b",
     "committee_record": r"\bJPAC (?:agenda|package|minutes)\b",
     "meeting_attendance": r"sign.in|attendance sheet|attendee list",
     "responses": r"bid tabulation|bid opening|proposal register",
-    "recommended_selection": r"intent to award|intended award|rank order|recommendation of award|request to award",
-    "award": r"notice of award|award notice|awarded to",
+    "recommended_selection": r"intent to award|intended award|rank order|recommendation of award|request to award|award recommendation",
+    "award": r"notice of award|award notice|awarded to|approval of award",
     "contract": r"executed contract|notice to proceed",
     "solicitation": r"invitation to bid|request for (?:qualifications|proposals)|\b(?:RFQ|RFP|ITB)\b",
 }
+
+
+def board_documents(url, soup):
+    """Use the clerk's dated minutes links in newest-first index order."""
+    base = urlsplit(url)
+    if base.hostname != "stjohnsclerk.com" or base.path != "/board-records/agendas/":
+        return []
+    links = {}
+    for anchor in soup.select("a[href]"):
+        target = urljoin(url, anchor["href"])
+        document = urlsplit(target)
+        if document.scheme == "https" and document.hostname == base.hostname and re.fullmatch(
+            r"/wp-content/uploads/20[0-9]{2}/[0-9]{2}/[0-9]{6}mrbcc\.pdf", document.path, re.I
+        ):
+            links.setdefault(target, None)
+    return list(links)[:3]
 
 
 def scan(url, html, firms):
@@ -48,15 +67,62 @@ def scan(url, html, firms):
         if types:
             links[target, title] = {"title": title, "url": target, "document_types": types}
 
+    board_links = board_documents(url, soup)
     dated_awards = award_rows(soup)
     visible_text = " ".join(soup.stripped_strings)
-    mentions = [firm for firm in firms if re.search(rf"(?<!\w){re.escape(firm)}(?!\w)", visible_text, re.I)]
+    mentions = firm_mentions(visible_text, firms)
+    document_terms = evidence_types(visible_text)
+    if urlsplit(url).path.startswith(("/events/", "/agendapublic/")):
+        # An item on a meeting agenda is evidence for review. It can be tabled,
+        # rejected or amended, so text cues alone never verify an award.
+        board_cues = review_lines(soup.stripped_strings)
+    else:
+        board_cues = []
     return {
         "source": url,
-        "status": "leads_found" if rows or links or mentions or dated_awards else "no_extractable_leads",
+        "status": "leads_found" if rows or links or mentions or dated_awards or board_cues or board_links else "no_extractable_leads",
         "solicitation_rows": rows,
         "dated_award_rows": dated_awards,
         "evidence_links": list(links.values()),
+        "firm_mentions_for_review": mentions,
+        "board_items_for_review": board_cues,
+        "board_document_urls": board_links,
+        "document_type_cues": document_terms,
+    }
+
+
+def evidence_types(text):
+    return [stage for stage, pattern in EVIDENCE.items() if re.search(pattern, text, re.I)]
+
+
+def firm_mentions(text, firms):
+    return [firm for firm in firms if re.search(rf"(?<!\w){re.escape(firm)}(?!\w)", text, re.I)]
+
+
+def review_lines(lines):
+    stages = {"responses", "recommended_selection", "consultant_selection", "award", "contract", "solicitation"}
+    items = {}
+    for line in lines:
+        normalized = " ".join(line.split())
+        if not 30 <= len(normalized) <= 240:
+            continue
+        cues = stages.intersection(evidence_types(normalized))
+        if cues:
+            items[normalized] = {"item": normalized, "document_type_cues": sorted(cues)}
+        if len(items) >= 60:
+            break
+    return list(items.values())
+
+
+def scan_pdf(url, raw, firms):
+    text, pages = pdf_text(raw)
+    items = review_lines(text.splitlines())
+    mentions = firm_mentions(text, firms)
+    return {
+        "source": url,
+        "status": "leads_found" if items or mentions else "no_extractable_leads",
+        "pages": pages,
+        "board_items_for_review": items,
         "firm_mentions_for_review": mentions,
     }
 
@@ -102,14 +168,47 @@ def putnam_bardin(firms):
         return {"status": "document_list_unavailable", "error": type(error).__name__}
 
 
+FLAGLER_PORTAL = "https://flaglercofl.portal.civicclerk.com/"
+FLAGLER_EVENTS = "https://flaglercofl.api.civicclerk.com/v1/Events"
+
+
+def flagler_board_index():
+    response = requests.get(FLAGLER_EVENTS, params={
+        "$orderby": "eventDate desc",
+        "$filter": "categoryName eq 'Board of County Commissioners' and isPublished eq 'Published'",
+        "$top": 6,
+    }, timeout=(8, 20))
+    response.raise_for_status()
+    events = []
+    for event in response.json()["value"]:
+        documents = [
+            {"title": item["name"], "kind": item["type"]}
+            for item in event.get("publishedFiles", []) or []
+            if item.get("name") and item.get("type") in {"Agenda", "Agenda Packet", "Minutes"}
+        ]
+        if documents:
+            events.append({
+                "title": event["eventName"],
+                "date": event["eventDate"],
+                "url": urljoin(FLAGLER_PORTAL, f"event/{event['id']}"),
+                "published_documents": documents,
+            })
+    return {"source": FLAGLER_PORTAL, "resolved_api": response.url,
+            "status": "leads_found" if events else "no_extractable_leads", "board_document_index": events}
+
+
 def collect(url, firms):
     try:
+        if url == FLAGLER_PORTAL:
+            return flagler_board_index()
         raw, resolved = download(url)
-        result = scan(resolved, raw, firms)
+        result = scan_pdf(resolved, raw, firms) if raw.startswith(b"%PDF") else scan(resolved, raw, firms)
+        if links := result.get("board_document_urls"):
+            result["board_document_reviews"] = [collect(link, firms) for link in links]
         if url == PUTNAM:
             result["bardin_27_03"] = putnam_bardin(firms)
         return result
-    except (requests.RequestException, ValueError) as error:
+    except (requests.RequestException, ValueError, TimeoutError, KeyError) as error:
         return {"source": url, "status": "source_unavailable", "error": type(error).__name__}
 
 
@@ -132,6 +231,9 @@ def main():
     )
     report["regional_award_sources_requiring_county_match"] = [
         collect(url, args.firm) for url in regional_award_sources
+    ]
+    report["state_consultant_sources_requiring_project_match"] = [
+        collect("https://www.fdot.gov/procurement/advertisements.shtm", args.firm)
     ]
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n")
