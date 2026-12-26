@@ -59932,11 +59932,11 @@
     "countyID": "FL-12107",
     "title": "CR309D(BARDIN RD) FROM OLD STARKE RD TO CLAY C/L",
     "type": "Infrastructure Project",
-    "status": "FDOT work-program planning/funding; physical work dates not verified",
+    "status": "County engineering-design qualifications request open; construction dates unverified",
     "plannedYear": "Not provided",
     "latitude": 29.74529717387345,
     "longitude": -81.7416662518926,
-    "details": "Financial project 403855-4. Adopted work-program entries: CST   CONSTRUCTION (fiscal 2027). Fiscal years describe programmed phases/funding, not an announced construction start or completion year.",
+    "details": "Financial project 403855-4. Adopted work-program entries: CST   CONSTRUCTION (fiscal 2027). Fiscal years describe programmed phases/funding, not an announced construction start or completion year. Putnam County RFQ 27-03 seeks engineering design from Old Starke Road to the Clay County line. The county published a December 1 pre-submittal attendance sheet listing LJA Engineering. Attendance does not establish a submitted proposal, ranking, or award.",
     "schedule": "Work dates not verified",
     "sourceURL": "https://www.arcgis.com/apps/mapviewer/index.html?layers=47107b2e81ec4ee4beda8b02a286524e&find=4038554",
     "locationPrecision": "estimated",
@@ -59950,7 +59950,25 @@
     "constructionStatus": "planning",
     "projectHorizon": "future",
     "reviewOnly": false,
-    "publicationAllowed": true
+    "publicationAllowed": true,
+    "evidenceEvents": [
+      {
+        "date": "2026-11-23",
+        "kind": "Engineering design RFQ",
+        "summary": "RFQ 27-03 seeks professional engineering design services. Responses due January 6, 2027, at 2 p.m. Eastern.",
+        "sourceURL": "https://apps.putnam-fl.com/imagetmp/613179.pdf",
+        "checkedAt": "2026-12-26T01:55:44.435352+00:00",
+        "applicationID": "RFQ 27-03"
+      },
+      {
+        "date": "2026-12-01",
+        "kind": "Public pre-submittal meeting",
+        "summary": "The attendee sheet lists LJA Engineering. No proposal submission, ranking, or award is established.",
+        "sourceURL": "https://apps.putnam-fl.com/imagetmp/613282.pdf",
+        "checkedAt": "2026-12-26T01:55:44.435352+00:00",
+        "applicationID": "RFQ 27-03"
+      }
+    ]
   },
   {
     "projectId": "FL-12107:fdot-plan:424696-5",
@@ -60296,5 +60314,219 @@
     "locationEstimateBasis": "Interior point of the county parcel acquired for the proposed car wash. The layout and building footprint are unverified.",
     "reviewOnly": false,
     "publicationAllowed": true
+  },
+  {
+    "title": "Landings at Greenbriar Phase 1C",
+    "type": "Development Application",
+    "status": "Plat recorded; physical construction dates unverified",
+    "plannedYear": "Not provided",
+    "latitude": 30.048301505950132,
+    "longitude": -81.62669904297708,
+    "details": "County recorded Phase 1C on November 2, 2026, for 120 lots. The marker represents an approximate project area.",
+    "schedule": "Work dates not verified",
+    "projectId": "PLAT2026000017",
+    "sourceURL": "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2026000017&ApplType=PLAT",
+    "locationSourceKind": "Official county GIS representative point",
+    "locationSourceRef": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27PLAT2026000017%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
+    "parcelNumber": "000691-0006",
+    "locationEstimateBasis": "County parcel legal description matches the recorded phase and plat book/pages.",
+    "locationEvidenceURLs": [
+      "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2026000017&ApplType=PLAT",
+      "https://webapp.sjcfl.us/CSubmitalWeb/ProjData.aspx?ApplNum=2026000017&ApplType=PLAT",
+      "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel/FeatureServer/0/query?f=json&where=UPPER%28legal_summary%29+LIKE+%27%25LANDINGS%25GREENBRIAR%251C%25%27+OR+UPPER%28description%29+LIKE+%27%25LANDINGS%25GREENBRIAR%251C%25%27&outFields=pin%2Cprp_addr%2Clegal_summary%2Cdescription&returnGeometry=true&outSR=4326"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false,
+    "locationPrecision": "estimated",
+    "locationReviewedAt": "2026-12-26T01:55:44.435352+00:00"
+  },
+  {
+    "title": "Tidal 210 - Phase 1A",
+    "type": "Development Application",
+    "status": "Plat recorded; physical construction dates unverified",
+    "plannedYear": "Not provided",
+    "latitude": 30.06150494161164,
+    "longitude": -81.49216774038774,
+    "details": "County recorded Phase 1A on November 2, 2026, for 58 multifamily lots. The marker represents an approximate project area.",
+    "schedule": "Work dates not verified",
+    "projectId": "PLAT2026000006",
+    "sourceURL": "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2026000006&ApplType=PLAT",
+    "locationSourceKind": "Official county GIS representative point",
+    "locationSourceRef": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27PLAT2026000006%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
+    "parcelNumber": "026750-9991",
+    "locationEstimateBasis": "County parcel legal description matches the recorded phase and plat book/pages.",
+    "locationEvidenceURLs": [
+      "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2026000006&ApplType=PLAT",
+      "https://webapp.sjcfl.us/CSubmitalWeb/ProjData.aspx?ApplNum=2026000006&ApplType=PLAT",
+      "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel/FeatureServer/0/query?f=json&where=UPPER%28legal_summary%29+LIKE+%27%25TIDAL%25210%251A%25%27+OR+UPPER%28description%29+LIKE+%27%25TIDAL%25210%251A%25%27&outFields=pin%2Cprp_addr%2Clegal_summary%2Cdescription&returnGeometry=true&outSR=4326"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false,
+    "locationPrecision": "estimated",
+    "locationReviewedAt": "2026-12-26T01:55:44.435352+00:00"
+  },
+  {
+    "title": "St. Johns Executive Park",
+    "type": "Development Application",
+    "status": "County commercial case documented; building inspections unverified",
+    "plannedYear": "Not provided",
+    "latitude": 30.060548044151375,
+    "longitude": -81.60983860951086,
+    "details": "The commercial case describes 38 office-condo units in 15 buildings and lists associated building case numbers. The marker represents an approximate project area.",
+    "schedule": "Work dates not verified",
+    "projectId": "COMM2026000089",
+    "sourceURL": "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2026000089&ApplType=COMM",
+    "locationSourceKind": "Official county GIS representative point",
+    "locationSourceRef": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27COMM2026000089%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
+    "parcelNumber": "001750-0010",
+    "locationEstimateBasis": "Representative point on one of the two parcels listed on the exact commercial case.",
+    "locationEvidenceURLs": [
+      "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2026000089&ApplType=COMM",
+      "https://webapp.sjcfl.us/CSubmitalWeb/ProjData.aspx?ApplNum=2026000089&ApplType=COMM",
+      "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel/FeatureServer/0/query?f=json&where=pin%3D%27001750+0010%27+OR+pin%3D%27002060+0010%27&outFields=pin%2Cprp_addr%2Clegal_summary%2Cdescription&returnGeometry=true&outSR=4326"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false,
+    "locationPrecision": "estimated",
+    "locationReviewedAt": "2026-12-26T01:55:44.435352+00:00"
+  },
+  {
+    "projectId": "FL-12107:sjrwmd:175235:43",
+    "countyID": "FL-12107",
+    "title": "Cedar Creek Expansion Mitigation Bank",
+    "type": "Environmental Permit",
+    "status": "District permit application pending; physical work unverified",
+    "plannedYear": "Not provided",
+    "latitude": 29.78475178371355,
+    "longitude": -81.58132028671724,
+    "details": "The named project and archived location match the official polygon for district record 175235/43. The agency lists review / pending. This does not establish physical construction.",
+    "schedule": "Work dates not verified",
+    "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=175235&seqNo=43",
+    "locationPrecision": "estimated",
+    "locationEstimateBasis": "Prior representative point lies inside the current district GIS polygon for the same named project.",
+    "locationEvidenceURLs": [
+      "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=175235&seqNo=43",
+      "https://services.arcgis.com/s8wtJX9suxFen6TA/arcgis/rest/services/Environmental_Resource_Permit_ERP/FeatureServer/0/query?f=json&where=COUNTY%3D%27Putnam%27+AND+%28UPPER%28PRMT_PROJ_NM%29+LIKE+%27%25MITIGATION+BANK%25%27+OR+UPPER%28PRMT_PROJ_NM%29+LIKE+%27%25CEDAR%25CREEK%25%27%29&outFields=OFFCL_PRMT_ID%2CSEQ_NO%2CPRMT_PROJ_NM%2CCOUNTY%2CPRMT_STTS%2CPRMT_STAGE%2CLINK&returnGeometry=true&outSR=4326"
+    ],
+    "locationReviewedAt": "2026-12-26T01:55:44.435352+00:00",
+    "coordinateVerification": "official_project_area_estimate",
+    "constructionStatus": "unknown",
+    "projectHorizon": "unknown",
+    "applicationType": "Mitigation Bank",
+    "relatedApplicationIDs": [
+      "FL-12107:sjrwmd:255670:1"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false
+  },
+  {
+    "projectId": "FL-12089:sjrwmd:19722:56",
+    "countyID": "FL-12089",
+    "title": "Amelia Island Plantation Stormwater Management",
+    "type": "Environmental Permit",
+    "status": "Historical district permit record — closed without issuance; no active work confirmed",
+    "plannedYear": "Not provided",
+    "latitude": 30.550655463263702,
+    "longitude": -81.4528475195055,
+    "details": "The named project and archived location match the official polygon for district record 19722/56. The agency lists closed / never issued. This does not establish physical construction.",
+    "schedule": "Work dates not verified",
+    "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=19722&seqNo=56",
+    "locationPrecision": "estimated",
+    "locationEstimateBasis": "Prior representative point lies inside the current district GIS polygon for the same named project.",
+    "locationEvidenceURLs": [
+      "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=19722&seqNo=56",
+      "https://services.arcgis.com/s8wtJX9suxFen6TA/arcgis/rest/services/Environmental_Resource_Permit_ERP/FeatureServer/0/query?f=json&where=OFFCL_PRMT_ID+IN+%28255670%2C256010%2C256323%29+OR+UPPER%28PRMT_PROJ_NM%29+LIKE+%27%25BEN%25BRANCH%25PHASE%252%25%27+OR+UPPER%28PRMT_PROJ_NM%29+LIKE+%27%25CEDAR+CREEK%25MITIGATION%25EXPANSION%25%27+OR+UPPER%28PRMT_PROJ_NM%29+LIKE+%27%25AMELIA+ISLAND+PLANTATION%25STORMWATER%25%27&outFields=OFFCL_PRMT_ID%2CSEQ_NO%2CPRMT_PROJ_NM%2CCOUNTY%2CPRMT_STTS%2CPRMT_STAGE%2CLINK&returnGeometry=true&outSR=4326"
+    ],
+    "locationReviewedAt": "2026-12-26T01:55:44.435352+00:00",
+    "coordinateVerification": "official_project_area_estimate",
+    "constructionStatus": "unknown",
+    "projectHorizon": "unknown",
+    "applicationType": "ERP Pre-Application",
+    "relatedApplicationIDs": [
+      "FL-12089:sjrwmd:256010:1"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false
+  },
+  {
+    "projectId": "FL-12089:sjrwmd:114401:15",
+    "countyID": "FL-12089",
+    "title": "Benderson - Ben's Branch Phase 2",
+    "type": "Environmental Permit",
+    "status": "District permit application pending; physical work unverified",
+    "plannedYear": "Not provided",
+    "latitude": 30.45849382624425,
+    "longitude": -81.85801314638894,
+    "details": "The named project and archived location match the official polygon for district record 114401/15. The agency lists review / pending. This does not establish physical construction.",
+    "schedule": "Work dates not verified",
+    "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=114401&seqNo=15",
+    "locationPrecision": "estimated",
+    "locationEstimateBasis": "Prior representative point lies inside the current district GIS polygon for the same named project.",
+    "locationEvidenceURLs": [
+      "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=114401&seqNo=15",
+      "https://services.arcgis.com/s8wtJX9suxFen6TA/arcgis/rest/services/Environmental_Resource_Permit_ERP/FeatureServer/0/query?f=json&where=OFFCL_PRMT_ID+IN+%28255670%2C256010%2C256323%29+OR+UPPER%28PRMT_PROJ_NM%29+LIKE+%27%25BEN%25BRANCH%25PHASE%252%25%27+OR+UPPER%28PRMT_PROJ_NM%29+LIKE+%27%25CEDAR+CREEK%25MITIGATION%25EXPANSION%25%27+OR+UPPER%28PRMT_PROJ_NM%29+LIKE+%27%25AMELIA+ISLAND+PLANTATION%25STORMWATER%25%27&outFields=OFFCL_PRMT_ID%2CSEQ_NO%2CPRMT_PROJ_NM%2CCOUNTY%2CPRMT_STTS%2CPRMT_STAGE%2CLINK&returnGeometry=true&outSR=4326"
+    ],
+    "locationReviewedAt": "2026-12-26T01:55:44.435352+00:00",
+    "coordinateVerification": "official_project_area_estimate",
+    "constructionStatus": "unknown",
+    "projectHorizon": "unknown",
+    "applicationType": "ERP Individual",
+    "relatedApplicationIDs": [
+      "FL-12089:sjrwmd:256323:1"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false
+  },
+  {
+    "projectId": "FL-12031:operator:gate-seven-pines",
+    "countyID": "FL-12031",
+    "title": "GATE Fuel and Convenience Store — Seven Pines",
+    "type": "Commercial Development",
+    "sourceURL": "https://www.jaxdailyrecord.com/news/2026/nov/30/jacksonville-based-gate-expanding-into-seven-pines/",
+    "latitude": 30.23651,
+    "longitude": -81.51085,
+    "status": "Proposed fuel station and convenience store; building permit and construction start unverified",
+    "address": "Gate Parkway and Stillwood Pines Boulevard",
+    "details": "The seller’s representative identified this corner as the site of the proposed GATE station and convenience store. County GIS confirms the parent tract. Child parcel and construction permits are unconfirmed.",
+    "projectHorizon": "future",
+    "plannedYear": "Not provided",
+    "schedule": "Work dates not verified",
+    "locationEstimateBasis": "Estimated northwest corner of Gate Parkway and Stillwood Pines Boulevard within the mapped parent tract. The reported 2.29-acre purchase is smaller than the parent GIS parcel.",
+    "locationEvidenceURLs": [
+      "https://www.jaxdailyrecord.com/news/2026/nov/30/jacksonville-based-gate-expanding-into-seven-pines/",
+      "https://paopropertysearch.coj.net/Basic/Detail.aspx?RE=1677410110",
+      "https://maps.coj.net/coj/rest/services/CityBiz/Parcels/MapServer/0/query?f=json&where=RE_NOSPACE%3D%271677410110%27&outFields=RE_NOSPACE%2CLNAMEOWNER%2CACRES%2CLONGNAME&returnGeometry=true&outSR=4326"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false,
+    "locationPrecision": "estimated",
+    "locationReviewedAt": "2026-12-26T01:55:44.435352+00:00"
+  },
+  {
+    "projectId": "FL-12031:operator:gate-everrange",
+    "countyID": "FL-12031",
+    "title": "GATE Fuel and Convenience Store — EverRange",
+    "type": "Commercial Development",
+    "sourceURL": "https://www.jaxdailyrecord.com/news/2026/dec/23/gate-exploring-development-of-everrange-c-store/",
+    "latitude": 30.10881209599227,
+    "longitude": -81.48202698768303,
+    "status": "Proposed fuel station and convenience store; building permit and construction start unverified",
+    "address": "Paceline Avenue near Philips Highway",
+    "details": "The PARC Group announced a GATE Fresh Kitchen at The Station at EverRange. A reported utility service request identifies the 1.48-acre site. The property GIS lists GPC Acquisitions LLC, while reporting identifies GLC Acquisitions LLC. Building permits and work start remain unverified.",
+    "projectHorizon": "future",
+    "plannedYear": "Not provided",
+    "schedule": "Work dates not verified",
+    "locationEstimateBasis": "Interior point of the 1.48-acre Duval parcel at Paceline Avenue matching the size and road frontage described in the utility-request reporting.",
+    "locationEvidenceURLs": [
+      "https://www.jaxdailyrecord.com/news/2026/dec/23/gate-exploring-development-of-everrange-c-store/",
+      "https://everrange.com/everrange-news/gate-station-opening-in-everrange",
+      "https://paopropertysearch.coj.net/Basic/Detail.aspx?RE=1679011770",
+      "https://maps.coj.net/coj/rest/services/CityBiz/Parcels/MapServer/0/query?f=json&where=RE_NOSPACE%3D%271679011770%27&outFields=RE_NOSPACE%2CLNAMEOWNER%2CACRES%2CLONGNAME&returnGeometry=true&outSR=4326"
+    ],
+    "parcelNumber": "1679011770",
+    "publicationAllowed": true,
+    "reviewOnly": false,
+    "locationPrecision": "estimated",
+    "locationReviewedAt": "2026-12-26T01:55:44.435352+00:00"
   }
 ]

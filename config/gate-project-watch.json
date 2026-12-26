@@ -33,15 +33,18 @@
       "name": "Seven Pines",
       "county": "Duval",
       "address": "Northwest Gate Parkway and Stillwood Pines Boulevard",
-      "status": "Reported land purchase and plans; confirm site-specific permits",
-      "source": "https://www.jaxdailyrecord.com/news/2026/nov/30/jacksonville-based-gate-expanding-into-seven-pines/"
+      "status": "Proposed fuel and convenience store. Mapped as an estimated site within the official parent tract at the reported northwest corner. Child parcel and building permit remain unverified.",
+      "source": "https://www.jaxdailyrecord.com/news/2026/nov/30/jacksonville-based-gate-expanding-into-seven-pines/",
+      "productionProjectID": "FL-12031:operator:gate-seven-pines"
     },
     {
       "name": "EverRange",
       "county": "Duval",
       "address": "Philips Highway, EverRange",
-      "status": "Reported utility-service review; confirm parcel and construction permits",
-      "source": "https://www.jaxdailyrecord.com/news/2026/dec/23/gate-exploring-development-of-everrange-c-store/"
+      "status": "Proposed fuel and convenience store. Official parcel geometry matches the published 1.48-acre site. A utility request is documented in reporting. Building permit and construction remain unverified.",
+      "source": "https://www.jaxdailyrecord.com/news/2026/dec/23/gate-exploring-development-of-everrange-c-store/",
+      "productionProjectID": "FL-12031:operator:gate-everrange",
+      "parcel": "1679011770"
     },
     {
       "name": "Cecil Commerce Center",
