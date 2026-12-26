@@ -15,6 +15,40 @@ def form(html):
   elif x.get('type') not in ['radio','checkbox','button','submit','image']:fields[x['name']]=x.get('value','')
  return fields
 
+def is_planning_detail_url(url):
+ u=urlsplit(url); q=parse_qs(u.query)
+ return (u.scheme=='https' and u.hostname=='aca-prod.accela.com'
+         and u.port in (None,443) and u.username is None and u.password is None
+         and u.path.lower()=='/nassau/cap/capdetail.aspx'
+         and q.get('agencyCode')==['NASSAU'] and q.get('Module')==['Planning']
+         and all(len(q.get(key,[]))==1 for key in ('capID1','capID2','capID3')))
+
+def parse_single_redirect(response,checked):
+ # A normal Accela search with one result can redirect straight to its detail.
+ if not (len(response.history)==1 and response.history[0].status_code in (302,303)
+         and response.history[0].url==URL and response.history[0].request.method=='POST'
+         and is_planning_detail_url(response.url)):
+  raise ValueError('Unrecognized redirect from Nassau planning search')
+ b=BeautifulSoup(response.text,'html.parser')
+ identity=b.find(id='ctl00_PlaceHolderMain_lblPermitNumber')
+ status_box=b.find(id='ctl00_PlaceHolderMain_divRecordStatus')
+ number=identity.get_text(' ',strip=True) if identity else ''
+ status=status_box.get_text(' ',strip=True).removeprefix('Record Status:').strip() if status_box else ''
+ if not re.fullmatch(r'[A-Z0-9]+(?:-[A-Z0-9]+)+',number) or not status:
+  raise ValueError('Missing exact Nassau planning detail identity or status')
+ ident='FL-12089:nassau-planning:'+number
+ if disposition(status) or status.lower() in {'closed','completed','complete'}:
+  return [],[{'id':ident,'reason':'Terminal/closed application','status':status}]
+ return [{
+  'id':ident,'county_id':'FL-12089','state':'FL','title':number,
+  'record_number':number,'record_type':'nassau-planning','authority':'Nassau County Planning',
+  'status':status,'address':'','applicationNumber':number,
+  'description':'Single result returned by the bounded planning search. Detail shows no listing date. Administrative status only.',
+  'source_urls':[response.url],'checked_at':checked,'coordinates':None,
+  'physicalWorkDates':None,'physicalWorkStatus':'unknown','publication_eligible':False,
+  'applicationEvents':[]
+ }],[]
+
 def parse(html,checked,start,end):
  b=BeautifulSoup(html,'html.parser');text=b.get_text(' ',strip=True)
  if re.search(r'cross.site request|an error has occurred|access denied|captcha|verify you are',text,re.I):raise ValueError('Search blocked or error page')
@@ -32,8 +66,8 @@ def parse(html,checked,start,end):
   if not link:continue
   def value(suffix):
    x=tr.find(id=re.compile(suffix+'$'));return x.get_text(' ',strip=True) if x else ''
-  number=value('lblPermitNumber1');url=urljoin(BASE,link.get('href',''));u=urlsplit(url);q=parse_qs(u.query)
-  if not number or u.scheme!='https' or u.hostname!='aca-prod.accela.com' or u.path.lower()!='/nassau/cap/capdetail.aspx' or q.get('agencyCode')!=['NASSAU'] or q.get('Module')!=['Planning'] or any(not q.get(k) for k in ['capID1','capID2','capID3']):raise ValueError('Untrusted or incomplete exact record link')
+  number=value('lblPermitNumber1');url=urljoin(BASE,link.get('href',''))
+  if not number or not is_planning_detail_url(url):raise ValueError('Untrusted or incomplete exact record link')
   ident='FL-12089:nassau-planning:'+number
   if ident in seen:raise ValueError('Duplicate planning identity')
   seen.add(ident);status=value('lblStatus');date=value('lblUpdatedTime')
@@ -55,6 +89,9 @@ def collect(s,checked,now):
   fields.update({'__EVENTTARGET':'ctl00$PlaceHolderMain$btnNewSearch','__EVENTARGUMENT':'','ctl00$PlaceHolderMain$generalSearchForm$txtGSStartDate':a.strftime('%m/%d/%Y'),'ctl00$PlaceHolderMain$generalSearchForm$txtGSEndDate':z.strftime('%m/%d/%Y')})
   r=s.post(URL,data=fields,headers={'Referer':URL,'Origin':BASE},timeout=(12,45));r.raise_for_status()
   if len(r.content)>5_000_000:raise ValueError('Search response exceeds limit')
+  if r.history:
+   rows,held=parse_single_redirect(r,checked)
+   return rows,held,[hashlib.sha256(r.content).hexdigest()]
   try:rows,held=parse(r.text,checked,a,z)
   except ValueError as e:
    if 'paginated/truncated' not in str(e) or a==z:raise
