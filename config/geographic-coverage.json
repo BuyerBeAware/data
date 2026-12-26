@@ -1,0 +1,9 @@
+{
+  "FL-12003": {"name": "Macclenny and Glen St. Mary", "terms": ["Macclenny", "Glen St Mary"], "bounds": [-82.20,30.23,-82.05,30.34]},
+  "FL-12019": {"name": "Green Cove Springs and SR 16", "terms": ["Green Cove Springs", "SR 16", "US 17"], "bounds": [-81.78,29.91,-81.64,30.06]},
+  "FL-12031": {"name": "Herlong and West Jacksonville", "terms": ["Herlong", "103rd Street", "Normandy Boulevard", "Chaffee Road"], "bounds": [-81.88,30.22,-81.76,30.32]},
+  "FL-12035": {"name": "Palm Coast and Flagler Beach", "terms": ["Palm Coast", "Flagler Beach", "SR 100"], "bounds": [-81.32,29.44,-81.08,29.64]},
+  "FL-12089": {"name": "Yulee and SR 200", "terms": ["Yulee", "SR 200", "Wildlight"], "bounds": [-81.70,30.56,-81.47,30.69]},
+  "FL-12107": {"name": "Palatka and East Palatka", "terms": ["Palatka", "East Palatka", "US 17"], "bounds": [-81.72,29.60,-81.53,29.72]},
+  "FL-12109": {"name": "CR 210 and SilverLeaf", "terms": ["County Road 210", "SilverLeaf", "World Golf Village"], "bounds": [-81.61,29.94,-81.39,30.13]}
+}
