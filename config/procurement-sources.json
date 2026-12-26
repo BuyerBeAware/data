@@ -1,9 +1,28 @@
 {
-  "Baker": ["https://www.bakercountyfl.org/purchasing.php"],
-  "Clay": ["https://www.claycountygov.com/government/purchasing/formal-bid-solicitations", "https://procurement.opengov.com/portal/claycounty"],
-  "Duval": ["https://www.jacksonville.gov/departments/administrative-services/procurement/jacksonville-area-bidding-opportunities"],
-  "Flagler": ["https://www.flaglercounty.gov/Government/Departments/Financial-Services/Office-of-Procurement-and-Contracts-OPC", "https://procurement.opengov.com/portal/flaglercounty"],
-  "Nassau": ["https://www.nassaucountyfl.com/301/RFP-RFQ-and-Bid-Lists-Document", "https://pbsystem.planetbids.com/portal/49083/bo/bo-search"],
-  "Putnam": ["https://apps.putnam-fl.com/bocc/callForBidsViewer/"],
-  "St. Johns": ["https://www.sjcfl.us/active-bids/", "https://www.demandstar.com/app/agencies/florida/st-johns-county-purchasing-department/procurement-opportunities/5a5c8611-ac18-4c9a-9614-284ee7adaf43/"]
+  "Baker": [
+    "https://www.bakercountyfl.org/purchasing.php"
+  ],
+  "Clay": [
+    "https://www.claycountygov.com/government/purchasing/formal-bid-solicitations",
+    "https://procurement.opengov.com/portal/claycounty"
+  ],
+  "Duval": [
+    "https://www.jacksonville.gov/departments/administrative-services/procurement/jacksonville-area-bidding-opportunities",
+    "https://www.jacksonville.gov/departments/administrative-services/procurement/meetings/agendas-and-minutes"
+  ],
+  "Flagler": [
+    "https://www.flaglercounty.gov/Government/Departments/Financial-Services/Office-of-Procurement-and-Contracts-OPC",
+    "https://procurement.opengov.com/portal/flaglercounty"
+  ],
+  "Nassau": [
+    "https://www.nassaucountyfl.com/301/RFP-RFQ-and-Bid-Lists-Document",
+    "https://pbsystem.planetbids.com/portal/49083/bo/bo-search"
+  ],
+  "Putnam": [
+    "https://apps.putnam-fl.com/bocc/callForBidsViewer/"
+  ],
+  "St. Johns": [
+    "https://www.sjcfl.us/active-bids/",
+    "https://www.demandstar.com/app/agencies/florida/st-johns-county-purchasing-department/procurement-opportunities/5a5c8611-ac18-4c9a-9614-284ee7adaf43/"
+  ]
 }

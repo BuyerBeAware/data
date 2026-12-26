@@ -10,10 +10,11 @@ from urllib.parse import urljoin, urlsplit
 import requests
 from bs4 import BeautifulSoup
 
-from bba_infrastructure_lifecycle import award_rows, download
+from bba_infrastructure_lifecycle import SOURCES, award_rows, download
 
 ROOT = Path(__file__).resolve().parents[1]
 EVIDENCE = {
+    "committee_record": r"JPAC (?:agenda|package|minutes)",
     "meeting_attendance": r"sign.in|attendance sheet|attendee list",
     "responses": r"bid tabulation|bid opening|proposal register",
     "recommended_selection": r"intent to award|intended award|rank order|recommendation of award|request to award",
@@ -125,6 +126,13 @@ def main():
         "review_only": True,
         "sources": [collect(url, args.firm) for url in sources[args.county]],
     }
+    regional_award_sources = dict.fromkeys(
+        url for counties, stage, url in SOURCES
+        if args.county in counties and stage == "award"
+    )
+    report["regional_award_sources_requiring_county_match"] = [
+        collect(url, args.firm) for url in regional_award_sources
+    ]
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n")
     for source in report["sources"]:
