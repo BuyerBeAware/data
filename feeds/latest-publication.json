@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-26T16:40:53.391872+00:00",
-  "revision": "c23ae0d3ace0810d73ed969af9d9ec864b46ac62e9353a09d3f57e0be17d670b",
+  "generatedAt": "2026-12-27T17:04:32.674421+00:00",
+  "revision": "a0cfd119e6e45fd0b2adc25dc35beb1fb299698418c26a36d6d9705dd810cb07",
   "count": 1022,
   "changes": {
-    "added": 80,
-    "updated": 687,
+    "added": 81,
+    "updated": 691,
     "retained": 1022,
     "withheld": [
       {
@@ -30,6 +30,10 @@
       {
         "id": "FL-12035:flagler-development:d7358fe0-f767-425d-b321-39832f29ecb6:77",
         "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12602609",
+        "reason": "Existing coordinate changed; location review required"
       }
     ],
     "retirements": [
@@ -37,7 +41,7 @@
         "projectId": "SUPMAJ2026000013",
         "disposition": "denied",
         "sourceURL": "https://sjcfl.maps.arcgis.com/apps/instant/basic/index.html?appid=3fb1ca4c55be457bb294678067b8c9e6&find=SUPMAJ+2026-013",
-        "checkedAt": "2026-12-26T16:41:12.582124+00:00"
+        "checkedAt": "2026-12-27T17:04:49.717807+00:00"
       },
       {
         "projectId": "ENCERT2026000015",
@@ -49,7 +53,7 @@
         "projectId": "REZ2026000017",
         "disposition": "denied",
         "sourceURL": "https://sjcfl.maps.arcgis.com/apps/instant/basic/index.html?appid=3fb1ca4c55be457bb294678067b8c9e6&find=REZ+2026-017",
-        "checkedAt": "2026-12-26T16:41:12.582239+00:00"
+        "checkedAt": "2026-12-27T17:04:49.717982+00:00"
       },
       {
         "projectId": "NZVAR2022000008",
@@ -512,6 +516,12 @@
         "disposition": "canceled",
         "sourceURL": "https://flaglercountyfl-fcmaps.opendata.arcgis.com/",
         "checkedAt": "2026-12-07T12:14:22.867639+00:00"
+      },
+      {
+        "projectId": "SJC-BP-12602651",
+        "disposition": "void",
+        "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12602651&PopUp=1",
+        "checkedAt": "2026-12-03T12:48:26.848015+00:00"
       }
     ]
   },
