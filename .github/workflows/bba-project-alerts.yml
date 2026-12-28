@@ -1,0 +1,33 @@
+name: BBA Sandbox Project Alerts
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23,53 * * * *'
+permissions:
+  contents: read
+concurrency:
+  group: bba-sandbox-project-alerts
+  cancel-in-progress: false
+jobs:
+  deliver:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Drain verified sandbox alerts
+        env:
+          BBA_ALERT_PUBLISHER_KEY: ${{ secrets.BBA_SANDBOX_ALERT_PUBLISHER_KEY }}
+        run: |
+          set -eu
+          test -n "$BBA_ALERT_PUBLISHER_KEY"
+          echo "::add-mask::$BBA_ALERT_PUBLISHER_KEY"
+          python3 - <<'PY'
+          import json
+          import os
+          from urllib.request import Request, urlopen
+
+          url = "https://config-bba-alerts-render-sandbox-env.onrender.com/internal/deliver"
+          headers = {"Authorization": "Bearer " + os.environ["BBA_ALERT_PUBLISHER_KEY"]}
+          with urlopen(Request(url, method="POST", headers=headers), timeout=235) as response:
+              counts = json.load(response)
+          print("Sandbox alerts:", {key: counts[key] for key in ("claimed", "sent", "deferred")})
+          PY
