@@ -1,4 +1,5 @@
 """Private registration and verified status delivery for BuyerBeAware."""
+import base64
 import hashlib
 import hmac
 import os
@@ -200,6 +201,13 @@ def create_app(database, apple, publisher_key):
     return app
 
 
+def secret_key(name):
+    encoded = os.environ.get(f"{name}_B64")
+    if encoded:
+        return base64.b64decode(encoded, validate=True)
+    return Path(os.environ[f"{name}_FILE"]).read_bytes()
+
+
 class AppleDelivery:
     """StoreKit verification and APNs using Apple's library and standard HTTP clients."""
     def __init__(self):
@@ -225,10 +233,10 @@ class AppleDelivery:
         app_id = None if sandbox else int(os.environ["BBA_APP_APPLE_ID"])
         self.verifier = SignedDataVerifier(roots, True, environment, self.bundle, app_id)
         self.server = AppStoreServerAPIClient(
-            Path(os.environ["BBA_STOREKIT_KEY_FILE"]).read_bytes(), os.environ["BBA_STOREKIT_KEY_ID"],
+            secret_key("BBA_STOREKIT_KEY"), os.environ["BBA_STOREKIT_KEY_ID"],
             os.environ["BBA_STOREKIT_ISSUER_ID"], self.bundle, environment
         )
-        self.push_key = Path(os.environ["BBA_APNS_KEY_FILE"]).read_bytes()
+        self.push_key = secret_key("BBA_APNS_KEY")
         self.push_key_id = os.environ["BBA_APNS_KEY_ID"]
         self.team = os.environ["BBA_APPLE_TEAM_ID"]
         self.host = "api.sandbox.push.apple.com" if sandbox else "api.push.apple.com"

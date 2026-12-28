@@ -33,3 +33,5 @@ Enable Push Notifications for the BBA App ID and target in Xcode, refresh the si
 ## Local verification
 
 Run `python -m unittest -v` from this directory. Tests use an Apple service double and a temporary SQLite database. They exercise the review gate, publish-to-deliver flow, matching exact pin IDs, deduplication, active entitlement check, unfollow, and opt-out. Live APNs delivery requires the Apple credentials and a provisioned Apple device.
+
+Render can also supply the key PEM bytes as single-line base64 secrets in `BBA_APNS_KEY_B64` and `BBA_STOREKIT_KEY_B64`. Treat these exactly like the corresponding private key files.
