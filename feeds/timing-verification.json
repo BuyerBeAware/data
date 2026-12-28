@@ -6,8 +6,8 @@
       "countyID": "FL-12019",
       "title": "2. County Road 209 from CR 315B to Highway 17",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-20T20:11:43.448478+00:00",
-      "nextCheckAt": "2026-12-21T20:11:43.448478+00:00",
+      "checkedAt": "2026-12-28T23:24:00.126022+00:00",
+      "nextCheckAt": "2026-12-29T23:24:00.126022+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -52,8 +52,8 @@
       "countyID": "FL-12019",
       "title": "6B. First Coast Connector from SR 23 to CR 315 - DB",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
-      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
+      "checkedAt": "2026-12-28T23:24:00.126022+00:00",
+      "nextCheckAt": "2026-12-29T23:24:00.126022+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -149,8 +149,8 @@
       "countyID": "FL-12019",
       "title": "6A. First Coast Connector from US 17 to CR 315 - Group 2",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
-      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
+      "checkedAt": "2026-12-28T23:24:00.126022+00:00",
+      "nextCheckAt": "2026-12-29T23:24:00.126022+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -194,8 +194,8 @@
       "countyID": "FL-12019",
       "title": "1. County Road 218 from Pine Tree Ln to Cosmos Ave",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
-      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
+      "checkedAt": "2026-12-28T23:24:00.126022+00:00",
+      "nextCheckAt": "2026-12-29T23:24:00.126022+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2647,8 +2647,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 26-0015",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
-      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
+      "checkedAt": "2026-12-28T23:24:00.126022+00:00",
+      "nextCheckAt": "2026-12-29T23:24:00.126022+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2692,8 +2692,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 26-0017",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
-      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
+      "checkedAt": "2026-12-28T23:24:00.126022+00:00",
+      "nextCheckAt": "2026-12-29T23:24:00.126022+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2737,8 +2737,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 26-0017",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
-      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
+      "checkedAt": "2026-12-28T23:24:00.126022+00:00",
+      "nextCheckAt": "2026-12-29T23:24:00.126022+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2782,8 +2782,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: ZON 26-0024",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
-      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
+      "checkedAt": "2026-12-28T23:24:00.126022+00:00",
+      "nextCheckAt": "2026-12-29T23:24:00.126022+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -6116,8 +6116,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 26-0011",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-20T20:11:43.448478+00:00",
-      "nextCheckAt": "2026-12-21T20:11:43.448478+00:00",
+      "checkedAt": "2026-12-28T23:24:00.126022+00:00",
+      "nextCheckAt": "2026-12-29T23:24:00.126022+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -7866,9 +7866,249 @@
         "SJC-BP-12504235",
         "12504235"
       ]
+    },
+    "FL-12035:palm-coast-capital:72953f14-e972-4716-bc70-1413219afae5:48": {
+      "fingerprint": "01efaa739c2a2c5dbb29cba35ed2a04c7f379923141e55de6869c0d9bffa606d",
+      "countyID": "FL-12035",
+      "title": "Belle Terre Pkwy. & East Hampton Blvd.",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-28T23:24:00.126022+00:00",
+      "nextCheckAt": "2026-12-29T23:24:00.126022+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:72953f14-e972-4716-bc70-1413219afae5:48",
+        "72953f14-e972-4716-bc70-1413219afae5"
+      ]
+    },
+    "SJC-BP-12504548": {
+      "fingerprint": "aed9ea486e66395314d6517da5fbe0895a8f7e5f0aedacb56b9838335c50f2dd",
+      "countyID": "FL-12109",
+      "title": "TTI Logistics",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-28T23:24:00.126022+00:00",
+      "nextCheckAt": "2026-12-29T23:24:00.126022+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12504548",
+        "12504548"
+      ]
+    },
+    "FL-12035:palm-coast-capital:733ddb45-4258-411f-848c-f4658e6f6033:143": {
+      "fingerprint": "864d8f4c747b8c1bfb688c87fe51c19c1a05971524d808e4d5493a9e5efdb042",
+      "countyID": "FL-12035",
+      "title": "COLO2 Relocation",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-28T23:24:00.126022+00:00",
+      "nextCheckAt": "2026-12-29T23:24:00.126022+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:733ddb45-4258-411f-848c-f4658e6f6033:143",
+        "733ddb45-4258-411f-848c-f4658e6f6033"
+      ]
+    },
+    "SJC-BP-12504682": {
+      "fingerprint": "7c0f3ce75bb39d886148fec3de068bbd9346b4d04d7b7b539432b6014c07926c",
+      "countyID": "FL-12109",
+      "title": "MAI Office",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-28T23:24:00.126022+00:00",
+      "nextCheckAt": "2026-12-29T23:24:00.126022+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12504682",
+        "12504682"
+      ]
+    },
+    "FL-12035:palm-coast-capital:76808efe-26c2-4c8c-880b-0b6c9b3a6bb8:290": {
+      "fingerprint": "b8ded36a9e7e922158c5264fdb5a59b7e929b73094a16880dba24bacd035e8ed",
+      "countyID": "FL-12035",
+      "title": "Central Park Master Plan",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-28T23:24:00.126022+00:00",
+      "nextCheckAt": "2026-12-29T23:24:00.126022+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:76808efe-26c2-4c8c-880b-0b6c9b3a6bb8:290",
+        "76808efe-26c2-4c8c-880b-0b6c9b3a6bb8"
+      ]
+    },
+    "SJC-BP-12505237": {
+      "fingerprint": "938444fbcecf767ad4e3220f2d09bb443b5b61328a55b48a6570ca30756ada48",
+      "countyID": "FL-12109",
+      "title": "U-Haul of Mill Creek Shade Structure/Concrete Pad/",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-28T23:24:00.126022+00:00",
+      "nextCheckAt": "2026-12-29T23:24:00.126022+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12505237",
+        "12505237"
+      ]
+    },
+    "FL-12035:palm-coast-capital:7911f687-53b4-4634-8be6-dc01a6f9e65a:507": {
+      "fingerprint": "2ca3717cf2df90b711c3d6f65fdb1025429c8bdd72fb2a4ca4ee92470275c2dc",
+      "countyID": "FL-12035",
+      "title": "Palm Coast Pkwy. Street Lighting",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-28T23:24:00.126022+00:00",
+      "nextCheckAt": "2026-12-29T23:24:00.126022+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:7911f687-53b4-4634-8be6-dc01a6f9e65a:507",
+        "7911f687-53b4-4634-8be6-dc01a6f9e65a"
+      ]
+    },
+    "SJC-BP-12506367": {
+      "fingerprint": "1d7644b2b94a6e3caae4c008595571f0ef31c141e7917ae5d948b64a699081d8",
+      "countyID": "FL-12109",
+      "title": "Newbrook 112 Outdoor Kitchen",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-28T23:24:00.126022+00:00",
+      "nextCheckAt": "2026-12-29T23:24:00.126022+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12506367",
+        "12506367"
+      ]
+    },
+    "FL-12035:palm-coast-capital:79b2ee35-0137-42cc-ae44-2fea105ef7be:385": {
+      "fingerprint": "854dc214abb5ce03b2fac49d15e8e322c086649344adf9aa41348c9f84e58b8c",
+      "countyID": "FL-12035",
+      "title": "Continuous Street Lighting ‐Citation Boulevard",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-28T23:24:00.126022+00:00",
+      "nextCheckAt": "2026-12-29T23:24:00.126022+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:79b2ee35-0137-42cc-ae44-2fea105ef7be:385",
+        "79b2ee35-0137-42cc-ae44-2fea105ef7be"
+      ]
+    },
+    "SJC-BP-12506989": {
+      "fingerprint": "b18b78e503bb9cd773606924053664312bfb8d0488513f8dfbd6d942538b5a2e",
+      "countyID": "FL-12109",
+      "title": "SHANTI KAVA",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-28T23:24:00.126022+00:00",
+      "nextCheckAt": "2026-12-29T23:24:00.126022+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12506989",
+        "12506989"
+      ]
+    },
+    "FL-12035:palm-coast-capital:79f0f166-0322-4024-9ac8-10336baa8c20:160": {
+      "fingerprint": "a899decdb53f9087557ee3f9a046007baa5946fea29b9b768d206bd677be402a",
+      "countyID": "FL-12035",
+      "title": "Bulldog Pump Station Pond Berm Rehabilitation",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-28T23:24:00.126022+00:00",
+      "nextCheckAt": "2026-12-29T23:24:00.126022+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:79f0f166-0322-4024-9ac8-10336baa8c20:160",
+        "79f0f166-0322-4024-9ac8-10336baa8c20"
+      ]
+    },
+    "SJC-BP-12507006": {
+      "fingerprint": "9dcb275c2db725c68153bc83117e6af9f1e49bae6b1d2afe3b37535c0aa06e18",
+      "countyID": "FL-12109",
+      "title": "Computer Evidence Specialists Reno",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-28T23:24:00.126022+00:00",
+      "nextCheckAt": "2026-12-29T23:24:00.126022+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12507006",
+        "12507006"
+      ]
+    },
+    "FL-12035:palm-coast-capital:7e59fb36-53cb-46ae-a4c9-47dbd866c887:198": {
+      "fingerprint": "f10690459f90a4ca0f1e0e1c40998c665807531d1c85e33e0c2a391e01459a10",
+      "countyID": "FL-12035",
+      "title": "Continuous Street Lighting (Seminole Woods Pkwy.)",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-28T23:24:00.126022+00:00",
+      "nextCheckAt": "2026-12-29T23:24:00.126022+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:7e59fb36-53cb-46ae-a4c9-47dbd866c887:198",
+        "7e59fb36-53cb-46ae-a4c9-47dbd866c887"
+      ]
+    },
+    "SJC-BP-12507082": {
+      "fingerprint": "29d8ebcfc3a8bcbbeb39e774ddcf29e0617cbeacf0dc6bb267013d188f869c7a",
+      "countyID": "FL-12109",
+      "title": "Ground Control",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-28T23:24:00.126022+00:00",
+      "nextCheckAt": "2026-12-29T23:24:00.126022+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12507082",
+        "12507082"
+      ]
+    },
+    "FL-12035:palm-coast-capital:7fa45cc0-2c50-4732-80fc-5e17811223fd:145": {
+      "fingerprint": "de9d7362d23229a4239fd3cd2676d4030764992ee3372e220965d13fbef5b091",
+      "countyID": "FL-12035",
+      "title": "Pipe-Lining - K-10 Seminole Woods Blvd (South of Citation)",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-28T23:24:00.126022+00:00",
+      "nextCheckAt": "2026-12-29T23:24:00.126022+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:7fa45cc0-2c50-4732-80fc-5e17811223fd:145",
+        "7fa45cc0-2c50-4732-80fc-5e17811223fd"
+      ]
+    },
+    "SJC-BP-12507209": {
+      "fingerprint": "d60e4f1b6fbb5f41c54d8426c545335f35fb3835c4926ee1324e7442bb8bb0b0",
+      "countyID": "FL-12109",
+      "title": "Kingfish Grill",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-28T23:24:00.126022+00:00",
+      "nextCheckAt": "2026-12-29T23:24:00.126022+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12507209",
+        "12507209"
+      ]
     }
   },
-  "generatedAt": "2026-12-27T18:29:31.606842+00:00",
+  "generatedAt": "2026-12-28T23:24:00.126022+00:00",
   "lastRun": {
     "aiRequested": false,
     "aiStatus": "not_requested",
