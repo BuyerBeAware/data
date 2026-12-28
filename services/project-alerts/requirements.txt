@@ -1,0 +1,5 @@
+app-store-server-library>=2,<4
+Flask>=3.1,<4
+httpx[http2]>=0.28,<1
+PyJWT[crypto]>=2.10,<3
+gunicorn>=23,<26
