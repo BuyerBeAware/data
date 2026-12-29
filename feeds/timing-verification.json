@@ -354,8 +354,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD -0923-00012",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
-      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
+      "checkedAt": "2026-12-29T20:48:36.577945+00:00",
+      "nextCheckAt": "2026-12-30T20:48:36.577945+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -400,8 +400,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 24-0002",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
-      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
+      "checkedAt": "2026-12-29T20:48:36.577945+00:00",
+      "nextCheckAt": "2026-12-30T20:48:36.577945+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -446,8 +446,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 24-0003",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
-      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
+      "checkedAt": "2026-12-29T20:48:36.577945+00:00",
+      "nextCheckAt": "2026-12-30T20:48:36.577945+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -492,8 +492,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 25-0001",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
-      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
+      "checkedAt": "2026-12-29T20:48:36.577945+00:00",
+      "nextCheckAt": "2026-12-30T20:48:36.577945+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -538,8 +538,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 25-0002",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
-      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
+      "checkedAt": "2026-12-29T20:48:36.577945+00:00",
+      "nextCheckAt": "2026-12-30T20:48:36.577945+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -584,8 +584,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 25-0006",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
-      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
+      "checkedAt": "2026-12-29T20:48:36.577945+00:00",
+      "nextCheckAt": "2026-12-30T20:48:36.577945+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -630,8 +630,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 25-0008",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
-      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
+      "checkedAt": "2026-12-29T20:48:36.577945+00:00",
+      "nextCheckAt": "2026-12-30T20:48:36.577945+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -2827,8 +2827,8 @@
       "countyID": "FL-12019",
       "title": "Laurelton (Governors Park)",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
-      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
+      "checkedAt": "2026-12-29T20:48:36.577945+00:00",
+      "nextCheckAt": "2026-12-30T20:48:36.577945+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -6177,8 +6177,8 @@
       "countyID": "FL-12019",
       "title": "Agricola master-planned community",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-21T21:41:51.243557+00:00",
-      "nextCheckAt": "2026-12-22T21:41:51.243557+00:00",
+      "checkedAt": "2026-12-29T20:48:36.577945+00:00",
+      "nextCheckAt": "2026-12-30T20:48:36.577945+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -8106,9 +8106,249 @@
         "SJC-BP-12507209",
         "12507209"
       ]
+    },
+    "FL-12035:palm-coast-capital:8130ad45-a920-4a7d-bef0-5e2cd4357d38:293": {
+      "fingerprint": "57c4980e03d9d7ff24487f0b5c09fb6ec5967662e7197c1aa7f75d34c8d63f79",
+      "countyID": "FL-12035",
+      "title": "COLO 2B",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-29T20:48:36.577945+00:00",
+      "nextCheckAt": "2026-12-30T20:48:36.577945+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:8130ad45-a920-4a7d-bef0-5e2cd4357d38:293",
+        "8130ad45-a920-4a7d-bef0-5e2cd4357d38"
+      ]
+    },
+    "SJC-BP-12507240": {
+      "fingerprint": "ada1f1aa6a5e3fbee0c02f7915b40c304c6a8923a278c9353138fecb8ab2aa15",
+      "countyID": "FL-12109",
+      "title": "Aldi- St. Johns",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-29T20:48:36.577945+00:00",
+      "nextCheckAt": "2026-12-30T20:48:36.577945+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12507240",
+        "12507240"
+      ]
+    },
+    "FL-12035:palm-coast-capital:83a621c0-d6f3-413f-b73c-ece82cb01f4f:401": {
+      "fingerprint": "0eb1b72a253c69e7e305d9425a5d0020d22003c1f31fe0375f5fefdf8e7c9ed3",
+      "countyID": "FL-12035",
+      "title": "WWTP 1- Spray Field to RIB Conversion",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-29T20:48:36.577945+00:00",
+      "nextCheckAt": "2026-12-30T20:48:36.577945+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:83a621c0-d6f3-413f-b73c-ece82cb01f4f:401",
+        "83a621c0-d6f3-413f-b73c-ece82cb01f4f"
+      ]
+    },
+    "SJC-BP-12507526": {
+      "fingerprint": "137602354b2d3dc2c0f81bd904c8e66c652a2bbbdf555462745b75dfabe6d964",
+      "countyID": "FL-12109",
+      "title": "Volleyball 1 on 1",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-29T20:48:36.577945+00:00",
+      "nextCheckAt": "2026-12-30T20:48:36.577945+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12507526",
+        "12507526"
+      ]
+    },
+    "FL-12035:palm-coast-capital:85eec16e-e05c-4dba-9588-bd510ec52cab:195": {
+      "fingerprint": "aaad5f1cf9a0ae7a4b3f081c705ca2956fb273a94709303c6d865d70bc1718d1",
+      "countyID": "FL-12035",
+      "title": "Sidewalk Extension - Town Center Blvd RB to Imagine School",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-29T20:48:36.577945+00:00",
+      "nextCheckAt": "2026-12-30T20:48:36.577945+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:85eec16e-e05c-4dba-9588-bd510ec52cab:195",
+        "85eec16e-e05c-4dba-9588-bd510ec52cab"
+      ]
+    },
+    "SJC-BP-12507547": {
+      "fingerprint": "8ad78a1a2dcb7eff044be6c7419082a3a20a266359a4e24d1452b131d3d8bc7f",
+      "countyID": "FL-12109",
+      "title": "ARC Renovation",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-29T20:48:36.577945+00:00",
+      "nextCheckAt": "2026-12-30T20:48:36.577945+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12507547",
+        "12507547"
+      ]
+    },
+    "FL-12035:palm-coast-capital:86410485-2cab-48f9-adea-6e2dd45b3c7b:374": {
+      "fingerprint": "9ab345cc70667076c6285062f0619580990b18399be08ca7a0072d854c831ac5",
+      "countyID": "FL-12035",
+      "title": "Whiteview Pkwy Safety Improvements",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-29T20:48:36.577945+00:00",
+      "nextCheckAt": "2026-12-30T20:48:36.577945+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:86410485-2cab-48f9-adea-6e2dd45b3c7b:374",
+        "86410485-2cab-48f9-adea-6e2dd45b3c7b"
+      ]
+    },
+    "SJC-BP-12507604": {
+      "fingerprint": "e7b3f8d7cd10091a63540c68ce6856e668e932cdd1780187aa77488bd16334fa",
+      "countyID": "FL-12109",
+      "title": "Hastings Ice Cream",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-29T20:48:36.577945+00:00",
+      "nextCheckAt": "2026-12-30T20:48:36.577945+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12507604",
+        "12507604"
+      ]
+    },
+    "FL-12035:palm-coast-capital:87940302-85c1-4978-b0b5-0bf23e406a6c:487": {
+      "fingerprint": "ff9218be3543eaabe85cf872405e7688647eb3e0b91d63f551e6d25d321ea591",
+      "countyID": "FL-12035",
+      "title": "City Hall Covered Area / Water Intrusion remeditation",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-29T20:48:36.577945+00:00",
+      "nextCheckAt": "2026-12-30T20:48:36.577945+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:87940302-85c1-4978-b0b5-0bf23e406a6c:487",
+        "87940302-85c1-4978-b0b5-0bf23e406a6c"
+      ]
+    },
+    "SJC-BP-12507910": {
+      "fingerprint": "ffb701bc36cb274c845810c4e3fefac8dd7e5aef721cc4ef6124e52a29ea7016",
+      "countyID": "FL-12109",
+      "title": "Coffee Cafe",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-29T20:48:36.577945+00:00",
+      "nextCheckAt": "2026-12-30T20:48:36.577945+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12507910",
+        "12507910"
+      ]
+    },
+    "FL-12035:palm-coast-capital:8c4c7eeb-bca6-4bda-9e0e-220240b7254e:463": {
+      "fingerprint": "d5ea0bd4ebed2c68b345a03efbc5fab041c456bddb7d05f7d1e1029921ca8965",
+      "countyID": "FL-12035",
+      "title": "Continuous Street Lighting  - Rymfire Dr.",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-29T20:48:36.577945+00:00",
+      "nextCheckAt": "2026-12-30T20:48:36.577945+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:8c4c7eeb-bca6-4bda-9e0e-220240b7254e:463",
+        "8c4c7eeb-bca6-4bda-9e0e-220240b7254e"
+      ]
+    },
+    "SJC-BP-12507924": {
+      "fingerprint": "a34cb1003bc5e14be79975eb37f409edb8596df122903f5d15c1f367a6bb0fde",
+      "countyID": "FL-12109",
+      "title": "Oscar Nail Salon",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-29T20:48:36.577945+00:00",
+      "nextCheckAt": "2026-12-30T20:48:36.577945+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12507924",
+        "12507924"
+      ]
+    },
+    "FL-12035:palm-coast-capital:8cea37ca-5912-446d-ab48-de427b9b45cf:523": {
+      "fingerprint": "59ffad6b88786cdee4886c6e9ff3aa9fcdf5c5515068173210851fc51b792014",
+      "countyID": "FL-12035",
+      "title": "2027 Street Resurfacing",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-29T20:48:36.577945+00:00",
+      "nextCheckAt": "2026-12-30T20:48:36.577945+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:8cea37ca-5912-446d-ab48-de427b9b45cf:523",
+        "8cea37ca-5912-446d-ab48-de427b9b45cf"
+      ]
+    },
+    "SJC-BP-12508296": {
+      "fingerprint": "80a93097482849d8cdfb5a43dcec57ff9be535728f0c6ac434d9526c2032a9f6",
+      "countyID": "FL-12109",
+      "title": "Eve Partners",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-29T20:48:36.577945+00:00",
+      "nextCheckAt": "2026-12-30T20:48:36.577945+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12508296",
+        "12508296"
+      ]
+    },
+    "FL-12035:palm-coast-capital:90d49147-a7ec-435a-88c0-33c3de714a7b:327": {
+      "fingerprint": "8e7edb33f19cf49af9dc09b125f223ae25171370be0feabf92d960082e2aaee0",
+      "countyID": "FL-12035",
+      "title": "Boulder Rock Dr. Fiber Connection",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-29T20:48:36.577945+00:00",
+      "nextCheckAt": "2026-12-30T20:48:36.577945+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:90d49147-a7ec-435a-88c0-33c3de714a7b:327",
+        "90d49147-a7ec-435a-88c0-33c3de714a7b"
+      ]
+    },
+    "SJC-BP-12508340": {
+      "fingerprint": "7225831b861bd40718413ec23c7823338bfd18bfb4ca79b6a3d4d94a3d96e246",
+      "countyID": "FL-12109",
+      "title": "Belle Ceil Salon Renovation",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-29T20:48:36.577945+00:00",
+      "nextCheckAt": "2026-12-30T20:48:36.577945+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12508340",
+        "12508340"
+      ]
     }
   },
-  "generatedAt": "2026-12-28T23:24:00.126022+00:00",
+  "generatedAt": "2026-12-29T20:48:36.577945+00:00",
   "lastRun": {
     "aiRequested": false,
     "aiStatus": "not_requested",
