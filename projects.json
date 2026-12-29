@@ -60569,5 +60569,43 @@
     ],
     "reviewOnly": false,
     "publicationAllowed": true
+  },
+  {
+    "title": "Bohdi Dental Interior Build Out",
+    "type": "Commercial Building Permit",
+    "status": "County permit: Open; construction activity not independently verified",
+    "plannedYear": "Not provided",
+    "latitude": 30.06304804616947,
+    "longitude": -81.61083856827008,
+    "details": "Interior Build-Out / Bodhi Dental Studio Ste 601-602\nSite: 80 ROBERTS VILLAGE CT STE 601\nPermit use: COMMERCIAL BUILD-OUT (PREVIOUS USE SHELL)",
+    "schedule": "Construction start and completion dates not verified. Permit issued 2026-12-28.",
+    "projectId": "SJC-BP-12613389",
+    "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12613389&PopUp=1",
+    "locationSourceKind": "County parcel ID and site address matched; approximate parcel interior",
+    "locationSourceRef": "https://maps.sjcutility.us/server/rest/services/Parcels/MapServer/1/query?where=PIN+IN+%28%27000692+0003%27%2C%27002060+0012%27%2C%27002061+0600%27%2C%27003920+0000%27%2C%27004240+0100%27%2C%27009635+0003%27%2C%27010330+0040%27%2C%27010340+0000%27%2C%27010381+0006%27%2C%27023430+0090%27%2C%27023464+0018%27%2C%27023540+0030%27%2C%27023595+0002%27%2C%27023630+0085%27%2C%27023700+0167%27%2C%27023700+0175%27%2C%27023840+0010%27%2C%27025981+1122%27%2C%27026130+0070%27%2C%27026343+0020%27%2C%27026920+0004%27%2C%27026920+0005%27%2C%27026920+0013%27%2C%27026926+0000%27%2C%27027971+0008%27%2C%27028200+0040%27%2C%27028232+0010%27%2C%27028670+0028%27%2C%27028770+0000%27%2C%27045870+0000%27%2C%27051280+0010%27%2C%27061420+1310%27%2C%27061445+0000%27%2C%27061460+0124%27%2C%27061519+0200%27%2C%27061909+9006%27%2C%27061940+0040%27%2C%27061985+1103%27%2C%27061986+0948%27%2C%27062280+0040%27%29&outFields=PIN%2CPRP_ADDR&returnGeometry=true&outSR=4326&f=json",
+    "evidenceConfidence": "official_permit_and_parcel_match",
+    "coordinateVerification": "exact_parcel_id_and_site_address_match",
+    "projectHorizon": "unknown",
+    "countyID": "FL-12109",
+    "locationPrecision": "estimated",
+    "locationReviewedAt": "2026-12-29T11:30:26.878346+00:00",
+    "locationEstimateBasis": "Exact county permit parcel ID and site address match a single parcel geometry. Estimated parcel interior, not the building footprint.",
+    "locationEvidenceURLs": [
+      "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12613389&PopUp=1"
+    ],
+    "applicationIssuedDate": "2026-12-28",
+    "dateCheckedAt": "2026-12-29T11:30:26.878346+00:00",
+    "dateCheckStatus": "County permit record checked; physical work timing unverified",
+    "evidenceEvents": [
+      {
+        "date": "2026-12-28",
+        "kind": "Permit issued",
+        "summary": "County commercial building permit issued; current permit status: Open. This is not an opening date.",
+        "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12613389&PopUp=1",
+        "checkedAt": "2026-12-29T11:30:26.878346+00:00"
+      }
+    ],
+    "reviewOnly": false,
+    "publicationAllowed": true
   }
 ]
