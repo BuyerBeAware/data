@@ -84,11 +84,35 @@ def ready(row):
                 (row.get("locationPrecision") == "estimated" and row.get("locationEstimateBasis"))))
 
 
+def apply_confirmed_tenants(projects, confirmations):
+    by_id = {project["projectId"]: project for project in projects}
+    updated = 0
+    for confirmation in confirmations:
+        project = by_id.get(confirmation["projectId"])
+        if not project or project.get("title") != confirmation["title"]:
+            continue
+        tenant = confirmation["tenant"]
+        aliases = project.get("projectAliases") or []
+        details = project.get("details") or ""
+        evidence = f'{confirmation["summary"]} Retailer confirmation: {confirmation["sourceURL"]}'
+        changed = False
+        if not any(alias.casefold() == tenant.casefold() for alias in aliases):
+            project["projectAliases"] = [*aliases, tenant]
+            changed = True
+        if evidence not in details:
+            # Older installed builds search details as well as the title.
+            project["details"] = f"{details.rstrip()} {evidence}".strip()
+            changed = True
+        updated += changed
+    return updated
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--production", type=Path, default=Path("projects.json"))
     parser.add_argument("--feed", type=Path, default=Path("feeds/beta-v3.json"))
     parser.add_argument("--legacy-gis", type=Path)
+    parser.add_argument("--confirmed-tenants", type=Path, default=Path("config/confirmed-tenants.json"))
     parser.add_argument("--write", action="store_true")
     args = parser.parse_args()
     current = json.loads(args.production.read_text())
@@ -116,9 +140,12 @@ def main():
         public = {key: value for key, value in row.items() if key in PUBLIC_FIELDS}
         public.update(reviewOnly=False, publicationAllowed=True)
         additions.append(public)
-    if args.write and additions:
-        args.production.write_text(json.dumps(current + additions, ensure_ascii=False, indent=2) + "\n")
-    print(json.dumps({"retained": len(current), "added": len(additions), "held": held}, indent=2))
+    published = current + additions
+    confirmations = json.loads(args.confirmed_tenants.read_text()) if args.confirmed_tenants.exists() else []
+    enriched = apply_confirmed_tenants(published, confirmations)
+    if args.write and (additions or enriched):
+        args.production.write_text(json.dumps(published, ensure_ascii=False, indent=2) + "\n")
+    print(json.dumps({"retained": len(current), "added": len(additions), "tenantAliasesUpdated": enriched, "held": held}, indent=2))
 
 
 if __name__ == "__main__":

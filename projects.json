@@ -7878,7 +7878,7 @@
     "plannedYear": "Not provided",
     "latitude": 29.979205570317376,
     "longitude": -81.5126141598223,
-    "details": "Silverleaf Retail Marketplace: the county commercial application COMM 2026-0007 describes a grocery store and retail outlots. The county docket links this exact construction-plan modification (MODCP 2026-150) to that application. The parent clearance identifies 125 Arbor Wood Way, parcel 027980-0000. The construction-plan modification includes five retail buildings, grading, drainage and utility changes. The building permit link on the grocery clearance is blank. Physical construction and opening dates remain unverified.",
+    "details": "Silverleaf Retail Marketplace: the county commercial application COMM 2026-0007 describes a grocery store and retail outlots. The county docket links this exact construction-plan modification (MODCP 2026-150) to that application. The parent clearance identifies 125 Arbor Wood Way, parcel 027980-0000. The construction-plan modification includes five retail buildings, grading, drainage and utility changes. The building permit link on the grocery clearance is blank. Physical construction and opening dates remain unverified. Harris Teeter confirmed a planned approximately 61,000-square-foot store near Silverleaf Parkway and State Road 16. Retailer confirmation: https://www.harristeeter.com/i/harris_teeter_announces_continued_growth_with_six_new_stores_across_the_southeast",
     "schedule": "Construction dates not verified",
     "projectId": "MODCP2026000150",
     "sourceURL": "https://sjcfl.maps.arcgis.com/apps/instant/basic/index.html?appid=3fb1ca4c55be457bb294678067b8c9e6&find=MODCP+2026-150",
@@ -7906,6 +7906,9 @@
     "projectHorizon": "future",
     "relatedApplicationIDs": [
       "COMM2026000007"
+    ],
+    "projectAliases": [
+      "Harris Teeter"
     ]
   },
   {
@@ -24131,7 +24134,7 @@
     "plannedYear": "Not provided",
     "latitude": 30.048836496156877,
     "longitude": -81.5728883988813,
-    "details": "Incremental Master Development Plan Map to show the construction of a commercial center with 94,850 sf of retail proposed with associated parking and stormwater infrastructure.",
+    "details": "Incremental Master Development Plan Map to show the construction of a commercial center with 94,850 sf of retail proposed with associated parking and stormwater infrastructure. Harris Teeter confirmed a planned store at Helow Commercial Center near County Road 210 and Veterans Parkway. Retailer confirmation: https://www.harristeeter.com/i/harris_teeter_announces_continued_growth_with_six_new_stores_across_the_southeast",
     "schedule": "Meeting dates: FEE 12/21/2026",
     "projectId": "MDP2026000043",
     "sourceURL": "https://sjcfl.maps.arcgis.com/apps/instant/basic/index.html?appid=3fb1ca4c55be457bb294678067b8c9e6&find=MDP+2026-043",
@@ -24148,7 +24151,10 @@
     ],
     "locationReviewedAt": "2026-12-23T17:30:41.770654+00:00",
     "evidenceConfidence": "official_geometry_estimated_work_location",
-    "coordinateVerification": "official_project_area_estimate"
+    "coordinateVerification": "official_project_area_estimate",
+    "projectAliases": [
+      "Harris Teeter"
+    ]
   },
   {
     "title": "Johnston Auto Warehouse - Davis Industrial Lot 13",
