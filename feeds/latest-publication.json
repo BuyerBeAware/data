@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-27T17:04:32.674421+00:00",
-  "revision": "a0cfd119e6e45fd0b2adc25dc35beb1fb299698418c26a36d6d9705dd810cb07",
-  "count": 1022,
+  "generatedAt": "2026-12-29T11:30:19.074113+00:00",
+  "revision": "f84151403c4a4d99f721eb429aca7ff3e5391a14ac82a5dcf120e7984c001fc6",
+  "count": 1023,
   "changes": {
-    "added": 81,
-    "updated": 691,
+    "added": 80,
+    "updated": 658,
     "retained": 1022,
     "withheld": [
       {
@@ -32,7 +32,119 @@
         "reason": "Existing coordinate changed; location review required"
       },
       {
-        "id": "SJC-BP-12602609",
+        "id": "SJC-BP-12514523",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12513891",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12514854",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12512854",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12514634",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12512808",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12514565",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12515290",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12514492",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12600137",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12600030",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12600293",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12515014",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12515519",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12600423",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12600751",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12600581",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12600228",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12612965",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12612685",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12613674",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12613730",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12613335",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12613515",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12613846",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12612177",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12613001",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12613543",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12614106",
         "reason": "Existing coordinate changed; location review required"
       }
     ],
@@ -41,19 +153,13 @@
         "projectId": "SUPMAJ2026000013",
         "disposition": "denied",
         "sourceURL": "https://sjcfl.maps.arcgis.com/apps/instant/basic/index.html?appid=3fb1ca4c55be457bb294678067b8c9e6&find=SUPMAJ+2026-013",
-        "checkedAt": "2026-12-27T17:04:49.717807+00:00"
-      },
-      {
-        "projectId": "ENCERT2026000015",
-        "disposition": "withdrawn",
-        "sourceURL": "https://sjcfl.maps.arcgis.com/apps/instant/basic/index.html?appid=3fb1ca4c55be457bb294678067b8c9e6&find=ENCERT+2026-015",
-        "checkedAt": "2026-12-07T12:14:22.772729+00:00"
+        "checkedAt": "2026-12-29T11:30:50.988613+00:00"
       },
       {
         "projectId": "REZ2026000017",
         "disposition": "denied",
         "sourceURL": "https://sjcfl.maps.arcgis.com/apps/instant/basic/index.html?appid=3fb1ca4c55be457bb294678067b8c9e6&find=REZ+2026-017",
-        "checkedAt": "2026-12-27T17:04:49.717982+00:00"
+        "checkedAt": "2026-12-29T11:30:50.988760+00:00"
       },
       {
         "projectId": "NZVAR2022000008",
@@ -516,18 +622,12 @@
         "disposition": "canceled",
         "sourceURL": "https://flaglercountyfl-fcmaps.opendata.arcgis.com/",
         "checkedAt": "2026-12-07T12:14:22.867639+00:00"
-      },
-      {
-        "projectId": "SJC-BP-12602651",
-        "disposition": "void",
-        "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12602651&PopUp=1",
-        "checkedAt": "2026-12-03T12:48:26.848015+00:00"
       }
     ]
   },
   "stJohns": {
     "fetched": 293,
-    "accepted": 291,
+    "accepted": 289,
     "locationReviews": [
       {
         "project_id": "REZ2026000014",
@@ -920,16 +1020,11 @@
             "route": "US-1",
             "quote": "west of US Highway 1",
             "ambiguous_wording": false,
-            "result": "consistent",
-            "road_source_url": "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Road/MapServer/2/query?where=ROADNAME%3D%271%27+AND+PRETYPE%3D%27US%27&geometry=-81.4414013078394%2C29.701976594217285%2C-81.24140130783941%2C29.901976594217288&geometryType=esriGeometryEnvelope&inSR=4326&outFields=OBJECTID%2CNAME%2CROADNAME%2CPRETYPE&returnGeometry=true&f=json&outSR=4326",
-            "distance_to_road_band_metres": 2009,
-            "road_transect_range": [
-              -81.3206030230309,
-              -81.3206030230309
-            ]
+            "result": "unresolved",
+            "reason": "URLError"
           }
         ],
-        "status": "directionally_consistent_not_parcel_verified",
+        "status": "unresolved",
         "publication_allowed": false,
         "replacement_coordinate": null,
         "boundary_source_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Polygon/FeatureServer/0/query?where=PROJECT_NUM%3D%27ENCERT2026000015%27&outFields=PROJECT_NUM&returnGeometry=true&f=json&outSR=4326",
@@ -950,16 +1045,11 @@
             "route": "US-1",
             "quote": "west of US 1",
             "ambiguous_wording": false,
-            "result": "consistent",
-            "road_source_url": "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Road/MapServer/2/query?where=ROADNAME%3D%271%27+AND+PRETYPE%3D%27US%27&geometry=-81.44143399573596%2C29.70691309344244%2C-81.24143399573597%2C29.906913093442444&geometryType=esriGeometryEnvelope&inSR=4326&outFields=OBJECTID%2CNAME%2CROADNAME%2CPRETYPE&returnGeometry=true&f=json&outSR=4326",
-            "distance_to_road_band_metres": 1931,
-            "road_transect_range": [
-              -81.32144249676908,
-              -81.32144249676908
-            ]
+            "result": "unresolved",
+            "reason": "URLError"
           }
         ],
-        "status": "directionally_consistent_not_parcel_verified",
+        "status": "unresolved",
         "publication_allowed": false,
         "replacement_coordinate": null,
         "boundary_source_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Polygon/FeatureServer/0/query?where=PROJECT_NUM%3D%27ENCERT2026000017%27&outFields=PROJECT_NUM&returnGeometry=true&f=json&outSR=4326",
@@ -1617,16 +1707,11 @@
             "route": "I-95",
             "quote": "located on the eastern side of Interstate 95",
             "ambiguous_wording": false,
-            "result": "conflict",
-            "road_source_url": "https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Road/MapServer/2/query?where=ROADNAME%3D%2795%27+AND+PRETYPE%3D%27I%27&geometry=-81.60426102423594%2C29.993042504716804%2C-81.40426102423595%2C30.193042504716807&geometryType=esriGeometryEnvelope&inSR=4326&outFields=OBJECTID%2CNAME%2CROADNAME%2CPRETYPE&returnGeometry=true&f=json&outSR=4326",
-            "distance_to_road_band_metres": 602,
-            "road_transect_range": [
-              -81.4980081188148,
-              -81.49773212755272
-            ]
+            "result": "unresolved",
+            "reason": "URLError"
           }
         ],
-        "status": "conflict",
+        "status": "unresolved",
         "publication_allowed": false,
         "replacement_coordinate": null,
         "boundary_source_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Polygon/FeatureServer/0/query?where=PROJECT_NUM%3D%27MAJMOD2026000009%27&outFields=PROJECT_NUM&returnGeometry=true&f=json&outSR=4326",
@@ -4379,7 +4464,7 @@
     ],
     "skipped": [
       {
-        "object_id": 238078,
+        "object_id": 238957,
         "reason": "identical duplicate application row merged"
       }
     ]
