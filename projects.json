@@ -7768,30 +7768,325 @@
     "type": "Development Application",
     "status": "Approved roadway plans and grading and drainage revision",
     "plannedYear": "Not provided",
-    "latitude": 30.05610213526625,
-    "longitude": -81.56750660459056,
-    "details": "St. Johns County approved the Veterans Parkway (CR 223) extension on June 27, 2022, and approved a grading and storm drainage revision on December 10, 2026. The approved corridor extends south from the existing Veterans Parkway segment to CR 210 at Greenbriar Road. See the county intersection exhibit for the tie-in alignment. The pin is an estimated project area. The approval does not establish a public opening date.",
+    "latitude": 30.0479395799378,
+    "longitude": -81.5757070580196,
+    "details": "St. Johns County approved the Veterans Parkway (CR 223) extension on June 27, 2022, and approved a grading and storm drainage revision on December 10, 2026. The approved corridor extends south from the existing Veterans Parkway segment to CR 210 at Greenbriar Road. See the county intersection exhibit for the tie-in alignment. The pin marks the approximate CR 210 tie-in. The county centerline traces the extension south of the mapped Veterans Parkway segment. The approval does not establish a public opening date.",
     "schedule": "Not provided",
     "projectId": "MODCP2026000152",
     "sourceURL": "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2026000152&ApplType=MODCP",
-    "locationSourceKind": "Official county GIS representative point",
-    "locationSourceRef": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27MODCP2026000152%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
+    "locationSourceKind": "County road centerline endpoint at CR 210 and Greenbriar Road",
+    "locationSourceRef": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/Road/FeatureServer/0",
     "reviewOnly": false,
     "publicationAllowed": true,
     "countyID": "FL-12109",
     "locationPrecision": "estimated",
-    "locationEstimateBasis": "Official county GIS representative point for this application. The county intersection exhibit documents the south tie-in at CR 210 and Greenbriar Road. The marker represents the project area.",
+    "locationEstimateBasis": "Approximate center of the CR 210 and Greenbriar Road tie-in, using the shared endpoint of county-mapped road centerlines. The dashed line follows the county-mapped Veterans Parkway extension; it does not show lane-level or drainage work limits.",
     "locationEvidenceURLs": [
       "https://sjcfl.maps.arcgis.com/apps/instant/basic/index.html?appid=3fb1ca4c55be457bb294678067b8c9e6&find=MODCP+2026-152",
       "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27MODCP2026000152%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
       "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2026000152&ApplType=MODCP",
       "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2021000010&ApplType=RW+CONST",
       "https://stjohnsclerk.com/minrec/agendas/2024/050724cd/05-07-24CON11.pdf#page=11",
-      "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2026000024&ApplType=ASBULT"
+      "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2026000024&ApplType=ASBULT",
+      "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/Road/FeatureServer/0"
     ],
-    "locationReviewedAt": "2026-12-27T19:49:14.562464+00:00",
+    "locationReviewedAt": "2026-12-29T00:00:00Z",
     "evidenceConfidence": "official_geometry_estimated_work_location",
-    "coordinateVerification": "official_project_area_estimate"
+    "coordinateVerification": "official_project_area_estimate",
+    "roadAlignment": {
+      "id": "sjc-cr223-extension",
+      "projectID": "MODCP2026000152",
+      "sourceProjectURL": "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2026000152&ApplType=MODCP",
+      "sourceMapURL": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/Road/FeatureServer/0",
+      "checkedAt": "2026-12-29",
+      "basis": "Approximate center of the CR 210 and Greenbriar Road tie-in, using the shared endpoint of county-mapped road centerlines. The dashed line follows the county-mapped Veterans Parkway extension; it does not show lane-level or drainage work limits.",
+      "points": [
+        {
+          "latitude": 30.0690346070314,
+          "longitude": -81.5646773282639
+        },
+        {
+          "latitude": 30.0683249852461,
+          "longitude": -81.5645445914009
+        },
+        {
+          "latitude": 30.0574080826458,
+          "longitude": -81.5624973901572
+        },
+        {
+          "latitude": 30.0572790044474,
+          "longitude": -81.5624765995482
+        },
+        {
+          "latitude": 30.0571492480872,
+          "longitude": -81.5624625319309
+        },
+        {
+          "latitude": 30.0570190763632,
+          "longitude": -81.5624552160512
+        },
+        {
+          "latitude": 30.0568887505196,
+          "longitude": -81.5624546662822
+        },
+        {
+          "latitude": 30.0567585349121,
+          "longitude": -81.562460885319
+        },
+        {
+          "latitude": 30.0566286923426,
+          "longitude": -81.5624738587883
+        },
+        {
+          "latitude": 30.0564994856148,
+          "longitude": -81.5624935615374
+        },
+        {
+          "latitude": 30.0563711759782,
+          "longitude": -81.5625199531422
+        },
+        {
+          "latitude": 30.0562440223515,
+          "longitude": -81.5625529806019
+        },
+        {
+          "latitude": 30.0561182813217,
+          "longitude": -81.5625925774413
+        },
+        {
+          "latitude": 30.0559942079224,
+          "longitude": -81.562638662812
+        },
+        {
+          "latitude": 30.0558720525231,
+          "longitude": -81.5626911441875
+        },
+        {
+          "latitude": 30.0557520616066,
+          "longitude": -81.5627499155667
+        },
+        {
+          "latitude": 30.0556344777695,
+          "longitude": -81.5628148574735
+        },
+        {
+          "latitude": 30.0555195397214,
+          "longitude": -81.5628858405506
+        },
+        {
+          "latitude": 30.0554074776203,
+          "longitude": -81.5629627183726
+        },
+        {
+          "latitude": 30.0515160629817,
+          "longitude": -81.5657729890429
+        },
+        {
+          "latitude": 30.0514050032908,
+          "longitude": -81.5658571504052
+        },
+        {
+          "latitude": 30.0512974347262,
+          "longitude": -81.5659471606984
+        },
+        {
+          "latitude": 30.0511935874577,
+          "longitude": -81.5660428276828
+        },
+        {
+          "latitude": 30.0510936846575,
+          "longitude": -81.5661439447462
+        },
+        {
+          "latitude": 30.0509979401675,
+          "longitude": -81.566250297191
+        },
+        {
+          "latitude": 30.050906559277,
+          "longitude": -81.5663616541502
+        },
+        {
+          "latitude": 30.0508197379443,
+          "longitude": -81.566477779367
+        },
+        {
+          "latitude": 30.0507376627974,
+          "longitude": -81.566598424008
+        },
+        {
+          "latitude": 30.0506605088003,
+          "longitude": -81.5667233257651
+        },
+        {
+          "latitude": 30.0505884431416,
+          "longitude": -81.566852221432
+        },
+        {
+          "latitude": 30.0505216174579,
+          "longitude": -81.5669848334291
+        },
+        {
+          "latitude": 30.0504601771652,
+          "longitude": -81.5671208760924
+        },
+        {
+          "latitude": 30.0504042544601,
+          "longitude": -81.5672600583676
+        },
+        {
+          "latitude": 30.0503539667647,
+          "longitude": -81.5674020829123
+        },
+        {
+          "latitude": 30.0503094245026,
+          "longitude": -81.5675466434011
+        },
+        {
+          "latitude": 30.0502707217672,
+          "longitude": -81.5676934317118
+        },
+        {
+          "latitude": 30.0502379425432,
+          "longitude": -81.5678421316374
+        },
+        {
+          "latitude": 30.0502111568176,
+          "longitude": -81.5679924260726
+        },
+        {
+          "latitude": 30.0501904198027,
+          "longitude": -81.5681439907257
+        },
+        {
+          "latitude": 30.0501757789342,
+          "longitude": -81.5682965031014
+        },
+        {
+          "latitude": 30.0501672637624,
+          "longitude": -81.5684496344163
+        },
+        {
+          "latitude": 30.0501648937282,
+          "longitude": -81.5686030567853
+        },
+        {
+          "latitude": 30.0501686734973,
+          "longitude": -81.5687564414252
+        },
+        {
+          "latitude": 30.050187832827,
+          "longitude": -81.5691778833457
+        },
+        {
+          "latitude": 30.0503227434839,
+          "longitude": -81.5721463733886
+        },
+        {
+          "latitude": 30.0503255310689,
+          "longitude": -81.5722803975375
+        },
+        {
+          "latitude": 30.0503217217582,
+          "longitude": -81.5724143893469
+        },
+        {
+          "latitude": 30.0503113287694,
+          "longitude": -81.572547918524
+        },
+        {
+          "latitude": 30.0502943855361,
+          "longitude": -81.5726805592673
+        },
+        {
+          "latitude": 30.0502709464849,
+          "longitude": -81.5728118866736
+        },
+        {
+          "latitude": 30.0502410847024,
+          "longitude": -81.5729414821281
+        },
+        {
+          "latitude": 30.050204898157,
+          "longitude": -81.5730689279141
+        },
+        {
+          "latitude": 30.0501625003667,
+          "longitude": -81.5731938188914
+        },
+        {
+          "latitude": 30.0501157349439,
+          "longitude": -81.5733117560101
+        },
+        {
+          "latitude": 30.0500634316378,
+          "longitude": -81.573426579568
+        },
+        {
+          "latitude": 30.0500057459539,
+          "longitude": -81.5735379446121
+        },
+        {
+          "latitude": 30.0499428512814,
+          "longitude": -81.573645519664
+        },
+        {
+          "latitude": 30.049874935783,
+          "longitude": -81.5737489822285
+        },
+        {
+          "latitude": 30.0489342698874,
+          "longitude": -81.5751033012155
+        },
+        {
+          "latitude": 30.0488734693362,
+          "longitude": -81.5751849769394
+        },
+        {
+          "latitude": 30.0488079799346,
+          "longitude": -81.5752617119293
+        },
+        {
+          "latitude": 30.0487381033751,
+          "longitude": -81.5753331522489
+        },
+        {
+          "latitude": 30.0486641638999,
+          "longitude": -81.5753989664199
+        },
+        {
+          "latitude": 30.0485865020812,
+          "longitude": -81.5754588508117
+        },
+        {
+          "latitude": 30.0485054787089,
+          "longitude": -81.5755125269466
+        },
+        {
+          "latitude": 30.0484214677928,
+          "longitude": -81.5755597486861
+        },
+        {
+          "latitude": 30.048334858895,
+          "longitude": -81.5756002941464
+        },
+        {
+          "latitude": 30.0482460516877,
+          "longitude": -81.5756339800713
+        },
+        {
+          "latitude": 30.0481554582855,
+          "longitude": -81.5756606474588
+        },
+        {
+          "latitude": 30.0480040551622,
+          "longitude": -81.5756989597074
+        },
+        {
+          "latitude": 30.0479395799378,
+          "longitude": -81.5757070580196
+        }
+      ]
+    }
   },
   {
     "title": "Fountains East Parcel 5",
