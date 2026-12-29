@@ -61160,5 +61160,61 @@
     ],
     "reviewOnly": false,
     "publicationAllowed": true
+  },
+  {
+    "title": "Sandy Crossing — Sandy Creek Parkway to Moon Bay Parkway",
+    "type": "Road Project",
+    "status": "Roadway construction plans approved",
+    "plannedYear": "Not provided",
+    "latitude": 30.0638567136108,
+    "longitude": -81.4960205724205,
+    "details": "A new roadway connection between Sandy Creek Parkway and Moon Bay Parkway, with paving, storm drainage and utility work. St. Johns County approved the roadway construction case on May 8, 2026. Construction start and opening dates are not verified.",
+    "schedule": "Roadway plans approved May 8, 2026; construction start and opening unverified.",
+    "projectId": "RWCONST2023000001",
+    "sourceURL": "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2023000001&ApplType=RW+CONST",
+    "reviewOnly": false,
+    "publicationAllowed": true,
+    "countyID": "FL-12109",
+    "locationPrecision": "estimated",
+    "locationEstimateBasis": "County road GIS centerline for Sandy Crossing Boulevard, matched to both named intersections and the published county plan. Pin marks the approximate Sandy Creek Parkway tie-in.",
+    "locationEvidenceURLs": [
+      "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2023000001&ApplType=RW+CONST",
+      "https://stjohnsclerk.com/minrec/agendas/2025/050625cd/05-06-25REG01.pdf#page=13",
+      "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/Road/FeatureServer/0"
+    ],
+    "locationSourceKind": "County roadway centerline",
+    "locationSourceRef": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/Road/FeatureServer/0",
+    "locationReviewedAt": "2026-12-29T21:25:22.030546+00:00",
+    "projectAliases": [
+      "Sandy Creek Crossing",
+      "Sandy Crossing Boulevard",
+      "Moon Bay Parkway",
+      "Sandy Creek Parkway"
+    ],
+    "applicationType": "RWCONST",
+    "applicationDisposition": "Approved",
+    "applicationCompletedDate": "2026-05-08",
+    "roadAlignment": {
+      "id": "sjc-sandy-crossing",
+      "projectID": "RWCONST2023000001",
+      "sourceProjectURL": "https://webapp.sjcfl.us/CSubmitalWeb/Record?ApplNum=2023000001&ApplType=RW+CONST",
+      "sourceMapURL": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/Road/FeatureServer/0",
+      "checkedAt": "2026-12-29",
+      "basis": "County road GIS centerline for Sandy Crossing Boulevard, matched to both named intersections and the published county plan. Pin marks the approximate Sandy Creek Parkway tie-in.",
+      "points": [
+        {
+          "latitude": 30.0639705403165,
+          "longitude": -81.4896927371513
+        },
+        {
+          "latitude": 30.0638568675484,
+          "longitude": -81.496011989018
+        },
+        {
+          "latitude": 30.0638567136108,
+          "longitude": -81.4960205724205
+        }
+      ]
+    }
   }
 ]
