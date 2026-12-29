@@ -22028,6 +22028,36 @@
       "checkedAt": "2026-11-30T13:05:31.004604+00:00",
       "acceptedWorkClaims": 0,
       "conflicts": []
+    },
+    "roadAlignment": {
+      "id": "clay-bonded-road-1",
+      "projectID": "FL-12019:clay-bonded-roads:5:1",
+      "sourceProjectURL": "https://experience.arcgis.com/experience/95646f1556894445ac181d042999fa41/",
+      "sourceMapURL": "https://experience.arcgis.com/experience/95646f1556894445ac181d042999fa41/",
+      "checkedAt": "2026-12-29",
+      "basis": "Approximate alignment from Clay County's bonded transportation project layer. The existing pin marks a representative point on the alignment. County geometry does not establish lane-level limits or construction status.",
+      "points": [
+        {
+          "latitude": 30.0960316443808,
+          "longitude": -81.8308096820401
+        },
+        {
+          "latitude": 30.09609905027155,
+          "longitude": -81.8213841132055
+        },
+        {
+          "latitude": 30.0961664561623,
+          "longitude": -81.8119585443709
+        },
+        {
+          "latitude": 30.0962563306493,
+          "longitude": -81.8107677094525
+        },
+        {
+          "latitude": 30.0967281707321,
+          "longitude": -81.8097790922165
+        }
+      ]
     }
   },
   {
@@ -22062,6 +22092,28 @@
       "checkedAt": "2026-12-21T21:41:51.243557+00:00",
       "acceptedWorkClaims": 0,
       "conflicts": []
+    },
+    "roadAlignment": {
+      "id": "clay-bonded-road-2",
+      "projectID": "FL-12019:clay-bonded-roads:1:2",
+      "sourceProjectURL": "https://experience.arcgis.com/experience/95646f1556894445ac181d042999fa41/",
+      "sourceMapURL": "https://experience.arcgis.com/experience/95646f1556894445ac181d042999fa41/",
+      "checkedAt": "2026-12-29",
+      "basis": "Approximate alignment from Clay County's bonded transportation project layer. The existing pin marks a representative point on the alignment. County geometry does not establish lane-level limits or construction status.",
+      "points": [
+        {
+          "latitude": 30.0630702392421,
+          "longitude": -81.8767579239658
+        },
+        {
+          "latitude": 30.06298306701315,
+          "longitude": -81.88732162706594
+        },
+        {
+          "latitude": 30.0628958947842,
+          "longitude": -81.8978853301661
+        }
+      ]
     }
   },
   {
@@ -22096,6 +22148,72 @@
       "checkedAt": "2026-11-30T12:57:56.568695+00:00",
       "acceptedWorkClaims": 0,
       "conflicts": []
+    },
+    "roadAlignment": {
+      "id": "clay-bonded-road-3",
+      "projectID": "FL-12019:clay-bonded-roads:4:3",
+      "sourceProjectURL": "https://experience.arcgis.com/experience/95646f1556894445ac181d042999fa41/",
+      "sourceMapURL": "https://experience.arcgis.com/experience/95646f1556894445ac181d042999fa41/",
+      "checkedAt": "2026-12-29",
+      "basis": "Approximate alignment from Clay County's bonded transportation project layer. The existing pin marks a representative point on the alignment. County geometry does not establish lane-level limits or construction status.",
+      "points": [
+        {
+          "latitude": 30.0460362488121,
+          "longitude": -81.8093578066976
+        },
+        {
+          "latitude": 30.04619423103285,
+          "longitude": -81.79313830140696
+        },
+        {
+          "latitude": 30.0463522132536,
+          "longitude": -81.7769187961163
+        },
+        {
+          "latitude": 30.0464210233943,
+          "longitude": -81.7760986933379
+        },
+        {
+          "latitude": 30.0470950806836,
+          "longitude": -81.7742113330135
+        },
+        {
+          "latitude": 30.0478140756895,
+          "longitude": -81.7720318807597
+        },
+        {
+          "latitude": 30.0483533209676,
+          "longitude": -81.7696502113929
+        },
+        {
+          "latitude": 30.0486454125317,
+          "longitude": -81.7679201307931
+        },
+        {
+          "latitude": 30.0489599728263,
+          "longitude": -81.7672011363454
+        },
+        {
+          "latitude": 30.0496115614723,
+          "longitude": -81.7661001755133
+        },
+        {
+          "latitude": 30.0502856190769,
+          "longitude": -81.7650666214911
+        },
+        {
+          "latitude": 30.0508473334245,
+          "longitude": -81.7641454095147
+        },
+        {
+          "latitude": 30.0518134825833,
+          "longitude": -81.7614491801986
+        },
+        {
+          "latitude": 30.0561274494255,
+          "longitude": -81.7503721713778
+        }
+      ]
     }
   },
   {
@@ -22130,6 +22248,56 @@
       "checkedAt": "2026-11-30T12:57:56.568695+00:00",
       "acceptedWorkClaims": 0,
       "conflicts": []
+    },
+    "roadAlignment": {
+      "id": "clay-bonded-road-4",
+      "projectID": "FL-12019:clay-bonded-roads:3:4",
+      "sourceProjectURL": "https://experience.arcgis.com/experience/95646f1556894445ac181d042999fa41/",
+      "sourceMapURL": "https://experience.arcgis.com/experience/95646f1556894445ac181d042999fa41/",
+      "checkedAt": "2026-12-29",
+      "basis": "Approximate alignment from Clay County's bonded transportation project layer. The existing pin marks a representative point on the alignment. County geometry does not establish lane-level limits or construction status.",
+      "points": [
+        {
+          "latitude": 30.0561274491016,
+          "longitude": -81.750372171572
+        },
+        {
+          "latitude": 30.0461326322332,
+          "longitude": -81.73972507561825
+        },
+        {
+          "latitude": 30.0361378153648,
+          "longitude": -81.7290779796645
+        },
+        {
+          "latitude": 30.0355622920857,
+          "longitude": -81.7283681102657
+        },
+        {
+          "latitude": 30.0351818587782,
+          "longitude": -81.7275568318512
+        },
+        {
+          "latitude": 30.0345868199753,
+          "longitude": -81.7262272362975
+        },
+        {
+          "latitude": 30.0336028037804,
+          "longitude": -81.7238934015112
+        },
+        {
+          "latitude": 30.0333589322199,
+          "longitude": -81.7234180436056
+        },
+        {
+          "latitude": 30.0326882815566,
+          "longitude": -81.7226609910948
+        },
+        {
+          "latitude": 30.0290301074974,
+          "longitude": -81.7188053042161
+        }
+      ]
     }
   },
   {
@@ -22164,6 +22332,36 @@
       "checkedAt": "2026-12-20T20:11:43.448478+00:00",
       "acceptedWorkClaims": 0,
       "conflicts": []
+    },
+    "roadAlignment": {
+      "id": "clay-bonded-road-5",
+      "projectID": "FL-12019:clay-bonded-roads:2:5",
+      "sourceProjectURL": "https://experience.arcgis.com/experience/95646f1556894445ac181d042999fa41/",
+      "sourceMapURL": "https://experience.arcgis.com/experience/95646f1556894445ac181d042999fa41/",
+      "checkedAt": "2026-12-29",
+      "basis": "Approximate alignment from Clay County's bonded transportation project layer. The existing pin marks a representative point on the alignment. County geometry does not establish lane-level limits or construction status.",
+      "points": [
+        {
+          "latitude": 30.0290301074974,
+          "longitude": -81.7188053042161
+        },
+        {
+          "latitude": 30.0295483576469,
+          "longitude": -81.7177313458361
+        },
+        {
+          "latitude": 30.0298849128712,
+          "longitude": -81.7167172475933
+        },
+        {
+          "latitude": 30.03093602721885,
+          "longitude": -81.7127612081175
+        },
+        {
+          "latitude": 30.0319871415665,
+          "longitude": -81.7088051686417
+        }
+      ]
     }
   },
   {
@@ -22198,6 +22396,36 @@
       "checkedAt": "2026-12-21T21:41:51.243557+00:00",
       "acceptedWorkClaims": 0,
       "conflicts": []
+    },
+    "roadAlignment": {
+      "id": "clay-bonded-road-6",
+      "projectID": "FL-12019:clay-bonded-roads:6:6",
+      "sourceProjectURL": "https://experience.arcgis.com/experience/95646f1556894445ac181d042999fa41/",
+      "sourceMapURL": "https://experience.arcgis.com/experience/95646f1556894445ac181d042999fa41/",
+      "checkedAt": "2026-12-29",
+      "basis": "Approximate alignment from Clay County's bonded transportation project layer. The existing pin marks a representative point on the alignment. County geometry does not establish lane-level limits or construction status.",
+      "points": [
+        {
+          "latitude": 30.0216951516507,
+          "longitude": -81.7312158523614
+        },
+        {
+          "latitude": 30.0212392950332,
+          "longitude": -81.7335687206519
+        },
+        {
+          "latitude": 30.01992921739435,
+          "longitude": -81.7492981143773
+        },
+        {
+          "latitude": 30.0186191397555,
+          "longitude": -81.7650275081027
+        },
+        {
+          "latitude": 30.0195870056795,
+          "longitude": -81.7788678849228
+        }
+      ]
     }
   },
   {
@@ -22232,6 +22460,36 @@
       "checkedAt": "2026-12-21T21:41:51.243557+00:00",
       "acceptedWorkClaims": 0,
       "conflicts": []
+    },
+    "roadAlignment": {
+      "id": "clay-bonded-road-8",
+      "projectID": "FL-12019:clay-bonded-roads:6:8",
+      "sourceProjectURL": "https://experience.arcgis.com/experience/95646f1556894445ac181d042999fa41/",
+      "sourceMapURL": "https://experience.arcgis.com/experience/95646f1556894445ac181d042999fa41/",
+      "checkedAt": "2026-12-29",
+      "basis": "Approximate alignment from Clay County's bonded transportation project layer. The existing pin marks a representative point on the alignment. County geometry does not establish lane-level limits or construction status.",
+      "points": [
+        {
+          "latitude": 30.0240873386226,
+          "longitude": -81.7065437497455
+        },
+        {
+          "latitude": 30.0240306629228,
+          "longitude": -81.7151188895813
+        },
+        {
+          "latitude": 30.0217636176976,
+          "longitude": -81.7173444980371
+        },
+        {
+          "latitude": 30.021729384674153,
+          "longitude": -81.72428017519925
+        },
+        {
+          "latitude": 30.0216951516507,
+          "longitude": -81.7312158523614
+        }
+      ]
     }
   },
   {

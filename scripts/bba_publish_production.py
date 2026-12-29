@@ -143,9 +143,11 @@ def main():
     published = current + additions
     confirmations = json.loads(args.confirmed_tenants.read_text()) if args.confirmed_tenants.exists() else []
     enriched = apply_confirmed_tenants(published, confirmations)
-    if args.write and (additions or enriched):
+    from bba_road_alignment import apply_clay_alignments
+    route_updates = apply_clay_alignments(published, checked_at)
+    if args.write and (additions or enriched or route_updates):
         args.production.write_text(json.dumps(published, ensure_ascii=False, indent=2) + "\n")
-    print(json.dumps({"retained": len(current), "added": len(additions), "tenantAliasesUpdated": enriched, "held": held}, indent=2))
+    print(json.dumps({"retained": len(current), "added": len(additions), "tenantAliasesUpdated": enriched, "roadAlignmentsAdded": route_updates, "held": held}, indent=2))
 
 
 if __name__ == "__main__":
