@@ -11,6 +11,8 @@ import json
 import math
 from pathlib import Path
 import re
+import time
+from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode, urlsplit
 from urllib.request import Request, build_opener, HTTPCookieProcessor, HTTPRedirectHandler
 import xml.etree.ElementTree as ET
@@ -80,7 +82,16 @@ class Client:
         params = {'where': 'pin IN (' + ','.join("'" + p + "'" for p in values) + ')',
                   'outFields': 'pin,prp_addr', 'returnGeometry': 'true', 'outSR': '4326', 'f': 'json'}
         url = PARCEL + '?' + urlencode(params)
-        return json.loads(self.read(url)), url
+        for attempt in range(2):
+            try:
+                return json.loads(self.read(url)), url
+            except HTTPError as exc:
+                if exc.code not in {429, 500, 502, 503, 504} or attempt:
+                    raise
+            except (URLError, TimeoutError):
+                if attempt:
+                    raise
+            time.sleep(2)
 
 
 class HiddenFields(HTMLParser):
