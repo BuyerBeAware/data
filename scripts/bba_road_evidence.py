@@ -8,11 +8,12 @@ from datetime import datetime,timezone
 import json
 from pathlib import Path
 import re
-from urllib.parse import urlsplit,parse_qs
+from urllib.parse import urlsplit,parse_qs,urlencode
 from urllib.request import Request,urlopen
 
 ROOT=Path(__file__).resolve().parents[1]
-COUNTIES={'clay','stjohns','flagler'}
+COUNTIES={'baker','clay','duval','flagler','nassau','putnam','stjohns'}
+CONTRACT_LAYER='https://gis.fdot.gov/arcgis/rest/services/Active_Construction_Projects/MapServer/1'
 
 def financial_id(value):
     if not isinstance(value,str):return None
@@ -45,7 +46,7 @@ def reconcile(projects,map_records):
         if not counties & COUNTIES:continue
         raw=p.get('source_project_number') or ''
         identifiers=[]
-        for value in raw.split(','):
+        for value in re.split(r'[,/]', raw):
             ident=financial_id(value)
             if ident and ident not in identifiers:identifiers.append(ident)
         for ident in identifiers:all_ids[ident]+=1
@@ -116,6 +117,53 @@ def read_json(url):
     return result
 
 
+def inspect_contract_alignments(records, fetch=read_json):
+    """Look up exact FDOT financial project segments. Results require scope review."""
+    identities = {tuple(key.split('-')[:2]) for row in records for key in row['financialProjectIDs']}
+    items = sorted({item for item, _ in identities})
+    matches = {}
+    for start in range(0, len(items), 30):
+        batch = items[start:start + 30]
+        query = urlencode({
+            'where': 'Item IN (' + ','.join("'" + item + "'" for item in batch) + ')',
+            'outFields': 'OBJECTID,Item,ItemSeg,FinProjNum,County,Description',
+            'returnGeometry': 'true', 'outSR': 4326, 'f': 'json',
+        })
+        data = fetch(CONTRACT_LAYER + '/query?' + query)
+        features = data['features']
+        if data.get('exceededTransferLimit') or (features and (
+            data.get('geometryType') != 'esriGeometryPolyline' or
+            data.get('spatialReference', {}).get('wkid') != 4326
+        )):
+            raise ValueError('Incomplete or incompatible FDOT contract geometry')
+        for feature in features:
+            attrs = feature['attributes']
+            key = (attrs['Item'], attrs['ItemSeg'])
+            if key not in identities:
+                continue
+            paths = (feature.get('geometry') or {}).get('paths', [])
+            if not paths or not all(len(path) >= 2 and all(
+                len(pt) >= 2 and -82.8 <= pt[0] <= -80.8 and 29 <= pt[1] <= 31 for pt in path
+            ) for path in paths):
+                continue
+            matches.setdefault(key, []).append({
+                'featureID': attrs['OBJECTID'], 'financialProjectNumber': attrs['FinProjNum'].strip(),
+                'county': attrs.get('County'), 'scope': attrs.get('Description'), 'paths': len(paths),
+            })
+    for row in records:
+        candidates = []
+        for key in row['financialProjectIDs']:
+            parts = key.split('-')
+            candidates.extend(item for item in matches.get(tuple(parts[:2]), []) if
+                              item['financialProjectNumber'].startswith(''.join(parts)))
+        row['contractAlignment'] = {
+            'sourceURL': CONTRACT_LAYER,
+            'status': 'exactSegmentNeedsScopeReview' if candidates else 'noExactContractGeometry',
+            'candidates': list({item['featureID']: item for item in candidates}.values()),
+            'publicationAllowed': False,
+        }
+
+
 def markdown(report):
     def safe(value):return str(value or 'Not stated').replace('\\','\\\\').replace('|','\\|').replace('\n',' ').replace('[','\\[').replace(']','\\]').replace('<','&lt;').replace('>','&gt;')
     lines=['# BBA road evidence review','', 'Generated: '+report['generatedAt'],'',
@@ -126,6 +174,7 @@ def markdown(report):
         notes=row['conflicts'] or [row['nextAction']]
         types=[m['alignmentStatus'] for m in row.get('mapEvidence',[])]
         if types:notes=notes+types
+        if row.get('contractAlignment'):notes=notes+[row['contractAlignment']['status']]
         lines.append('| ['+safe(row['title'])+']('+row['sourceURL']+') | '+safe(row['sourceSchedule'].get('start'))+' | '+safe(row['sourceSchedule'].get('completion'))+' | '+safe(', '.join(row['financialProjectIDs']))+' | '+safe('; '.join(notes))+' |')
     return '\n'.join(lines)+'\n'
 
@@ -144,4 +193,12 @@ if __name__=='__main__':
             for url in row['officialLinkedMaps'][:3]:
                 try:row['mapEvidence'].append(inspect_map(url,read_json))
                 except Exception as exc:row['mapEvidence'].append({'officialLinkedURL':url,'alignmentStatus':'inspection_failed','errorType':type(exc).__name__,'publicationAllowed':False})
+        try:
+            inspect_contract_alignments(output['records'])
+        except Exception as exc:
+            output['contractAlignmentSource'] = {'status':'unavailable','errorType':type(exc).__name__}
+            print('::warning::FDOT contract alignment source unavailable; existing routes were preserved.')
+        output['summary']['exactContractGeometryCandidates'] = sum(
+            row.get('contractAlignment', {}).get('status') == 'exactSegmentNeedsScopeReview' for row in output['records']
+        )
     a.out.parent.mkdir(parents=True,exist_ok=True);a.out.write_text(json.dumps(output,indent=2)+'\n');a.out.with_suffix('.md').write_text(markdown(output));print(json.dumps(output['summary']))

@@ -32,7 +32,8 @@ class RoadEvidenceTests(unittest.TestCase):
   self.assertIn('Late 2030/early 2031',text);self.assertIn('Road \\| \\[name\\] &lt;tag&gt;',text);self.assertIn('review records',text)
  def test_inverted_schedule_and_other_counties(self):
   r=self.road();r['schedule']={'start':'2031','completion':'2027'};a=e.reconcile([r],[])['records'][0];self.assertTrue(a['conflicts'])
-  r['county']='Duval';self.assertFalse(e.reconcile([r],[])['records'])
+  r['county']='Duval';self.assertTrue(e.reconcile([r],[])['records'])
+        r['county']='Alachua';self.assertFalse(e.reconcile([r],[])['records'])
 
 class MapEvidenceTests(unittest.TestCase):
  def test_vector_drawing_is_not_verified_geometry(self):
