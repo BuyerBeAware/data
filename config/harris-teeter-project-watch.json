@@ -1,0 +1,6 @@
+{
+  "name": "Harris Teeter",
+  "operatorPatterns": ["\\bHarris\\s+Teeter\\b"],
+  "sitePatterns": ["Silverleaf Retail Marketplace", "Silverleaf Plaza", "Helow Commercial Center", "Chaffee Square", "Atlantic North"],
+  "trackedSites": ["SilverLeaf at CR 16A", "Helow at CR 210 and Veterans Parkway", "Chaffee Square", "Atlantic North"]
+}

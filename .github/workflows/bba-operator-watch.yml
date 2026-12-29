@@ -9,11 +9,15 @@ jobs:
   scan:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        operator: [gate, harris-teeter]
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/bba_operator_watch.py
+      - run: python3 scripts/bba_operator_watch.py --profile config/${{ matrix.operator }}-project-watch.json --output research-output/${{ matrix.operator }}-project-watch.json
       - uses: actions/upload-artifact@v4
         with:
-          name: gate-project-watch
-          path: research-output/gate-project-watch.json
+          name: ${{ matrix.operator }}-project-watch
+          path: research-output/${{ matrix.operator }}-project-watch.json
           if-no-files-found: error
