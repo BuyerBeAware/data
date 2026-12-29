@@ -8,7 +8,7 @@ import calendar
 import hashlib
 import json
 from pathlib import Path
-from sjc_permits import Client, parse_export, parcel_matches, qualify, map_project
+from sjc_permits import Client, parse_export, parcel_matches, qualify, map_project, parcel_source_unavailable
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -51,7 +51,7 @@ def run(root=ROOT, client=None, today=None):
             if set(found) - set(batch): raise ValueError('Unexpected parcel identity')
             matches.update(found); urls.update({p: url for p in batch})
         except Exception as exc:
-            report['status'] = 'partial'; report['errors'].append(dict(parcels=batch, error=type(exc).__name__))
+            report['status'] = 'partial'; report['errors'].append(dict(parcels=batch, error=type(exc).__name__, sourceUnavailable=parcel_source_unavailable(exc)))
     for permit in permits.values():
         candidate = qualify(permit, matches, urls.get(permit['parcel_id'], ''))
         report['candidates'].append(candidate)
@@ -67,6 +67,9 @@ def run(root=ROOT, client=None, today=None):
              summary='County commercial building permit issued; current permit status: ' + permit['status'] + '. This is not an opening date.',
              sourceURL=permit['source_url'], checkedAt=stamp)]
         report['projects'].append(row)
+    if report['errors'] and all(error.get('sourceUnavailable') for error in report['errors']):
+        report['status'] = 'parcel_source_unavailable'
+        print('::warning::County parcel sources unavailable. Retain previously verified commercial locations.')
     out = Path(root)/'research-output'; out.mkdir(parents=True, exist_ok=True)
     (out/'commercial-permits.review.json').write_text(json.dumps(report, indent=2)+'\n')
     print('Commercial permits:', report['status'], len(permits), 'records;', len(report['projects']), 'located candidates')
@@ -75,4 +78,4 @@ def run(root=ROOT, client=None, today=None):
 
 if __name__ == '__main__':
     result = run()
-    raise SystemExit(0 if result['status']=='completed' else 1)
+    raise SystemExit(0 if result['status'] in {'completed', 'parcel_source_unavailable'} else 1)

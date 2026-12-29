@@ -26,6 +26,7 @@ from sjc_import import write
 
 REPORT = 'https://webapp.sjcfl.us/WATSWebX/WATSReport/MasterQuery.aspx'
 PARCEL = 'https://www.gis.sjcfl.us/portal_sjcgis/rest/services/Hosted/Parcel/FeatureServer/0/query'
+UTILITY_PARCEL = 'https://maps.sjcutility.us/server/rest/services/Parcels/MapServer/1/query'
 PERMIT = 'https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx'
 # Include commercial building development; routine roof/sign/pool work remains in review counts.
 USES = {'213', '214', '318', '319', '320', '320S', '321', '322', '323',
@@ -45,6 +46,7 @@ def allowed(url):
                 and p.port in (None, 443) and (p.hostname, p.path) in {
                     ('webapp.sjcfl.us', urlsplit(REPORT).path),
                     ('www.gis.sjcfl.us', urlsplit(PARCEL).path),
+                    ('maps.sjcutility.us', urlsplit(UTILITY_PARCEL).path),
                     ('webapp.sjcfl.us', urlsplit(PERMIT).path)})
     except ValueError:
         return False
@@ -79,19 +81,31 @@ class Client:
     def parcels(self, pins):
         # Inputs are validated ten-digit identifiers, never arbitrary SQL.
         values = [pin[:6] + ' ' + pin[6:] for pin in pins]
-        params = {'where': 'pin IN (' + ','.join("'" + p + "'" for p in values) + ')',
-                  'outFields': 'pin,prp_addr', 'returnGeometry': 'true', 'outSR': '4326', 'f': 'json'}
-        url = PARCEL + '?' + urlencode(params)
-        for attempt in range(2):
-            try:
-                return json.loads(self.read(url)), url
-            except HTTPError as exc:
-                if exc.code not in {429, 500, 502, 503, 504} or attempt:
-                    raise
-            except (URLError, TimeoutError):
-                if attempt:
-                    raise
-            time.sleep(2)
+        for endpoint, pin_field, address_field in (
+            (PARCEL, 'pin', 'prp_addr'),
+            (UTILITY_PARCEL, 'PIN', 'PRP_ADDR'),
+        ):
+            params = {'where': pin_field + ' IN (' + ','.join("'" + p + "'" for p in values) + ')',
+                      'outFields': pin_field + ',' + address_field, 'returnGeometry': 'true',
+                      'outSR': '4326', 'f': 'json'}
+            url = endpoint + '?' + urlencode(params)
+            for attempt in range(2):
+                try:
+                    return json.loads(self.read(url)), url
+                except (URLError, TimeoutError) as exc:
+                    if not parcel_source_unavailable(exc):
+                        raise
+                    if attempt:
+                        if endpoint == UTILITY_PARCEL:
+                            raise
+                        break
+                    time.sleep(2)
+
+
+def parcel_source_unavailable(exc):
+    if isinstance(exc, HTTPError):
+        return exc.code in {429, 500, 502, 503, 504}
+    return isinstance(exc, (URLError, TimeoutError))
 
 
 class HiddenFields(HTMLParser):
@@ -234,7 +248,7 @@ def parcel_matches(data):
         raise PermitError('Parcel response incomplete or not WGS84 polygons')
     matches = {}
     for f in data['features']:
-        a = f['attributes']
+        a = {key.lower(): value for key, value in f['attributes'].items()}
         pin = pin_id(a['pin'])
         entry = {'address': a.get('prp_addr') or '', 'rings': (f.get('geometry') or {}).get('rings')}
         if entry not in matches.setdefault(pin, []):
