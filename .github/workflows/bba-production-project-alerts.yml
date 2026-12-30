@@ -1,0 +1,101 @@
+name: BBA Production Project Alerts
+on:
+  workflow_dispatch:
+    inputs:
+      previous_commit:
+        description: Previous production feed commit SHA, required when publishing
+        type: string
+      review:
+        description: Reviewed status-change JSON object, leave blank to drain only
+        type: string
+  schedule:
+    - cron: '12,42 * * * *'
+permissions:
+  contents: read
+concurrency:
+  group: bba-production-project-alerts
+  cancel-in-progress: false
+jobs:
+  production:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      BBA_ALERT_HOST: https://bba-production-alerts.onrender.com
+    steps:
+      - uses: actions/checkout@v4
+        if: github.event_name == 'workflow_dispatch' && inputs.review != ''
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Publish the reviewed status change
+        if: github.event_name == 'workflow_dispatch' && inputs.review != ''
+        env:
+          PREVIOUS_COMMIT: ${{ inputs.previous_commit }}
+          STATUS_REVIEW: ${{ inputs.review }}
+          BBA_ALERT_PUBLISHER_KEY: ${{ secrets.BBA_PRODUCTION_ALERT_PUBLISHER_KEY }}
+        run: |
+          set -eu
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          import subprocess
+          from pathlib import Path
+          from urllib.request import urlopen
+
+          previous = os.environ["PREVIOUS_COMMIT"]
+          if not re.fullmatch(r"[0-9a-f]{40}", previous):
+              raise SystemExit("Provide a full lowercase production commit SHA.")
+          subprocess.run(["git", "merge-base", "--is-ancestor", previous, "HEAD"], check=True)
+          review = json.loads(os.environ["STATUS_REVIEW"])
+          required = {"projectId", "previousStatus", "status", "sourceURL", "sourceSHA256", "checkedAt"}
+          if not isinstance(review, dict) or not all(isinstance(review.get(k), str) and review[k] for k in required):
+              raise SystemExit("The review must contain all six status evidence fields.")
+          output = Path(os.environ["RUNNER_TEMP"])
+          (output / "previous-projects.json").write_bytes(subprocess.check_output(["git", "show", f"{previous}:projects.json"]))
+          with urlopen("https://raw.githubusercontent.com/BuyerBeAware/data/refs/heads/main/projects.json", timeout=20) as response:
+              (output / "current-projects.json").write_bytes(response.read())
+          (output / "status-review.json").write_text(json.dumps([review]), encoding="utf-8")
+          PY
+          curl --fail --silent --show-error --max-time 20 \
+            https://raw.githubusercontent.com/BuyerBeAware/data/04e63f381e5ce4bdd5df11c5bc06e631ff85ec61/services/project-alerts/publish_verified_status.py \
+            -o "$RUNNER_TEMP/publish_verified_status.py"
+          python3 - <<'PY'
+          import json
+          import os
+          import sys
+          from pathlib import Path
+
+          folder = Path(os.environ["RUNNER_TEMP"])
+          sys.path.insert(0, str(folder))
+          from publish_verified_status import events, main
+
+          paths = [folder / name for name in ("previous-projects.json", "current-projects.json", "status-review.json")]
+          inputs = [json.loads(path.read_text(encoding="utf-8")) for path in paths]
+          if len(list(events(*inputs))) != 1:
+              raise SystemExit("No unique reviewed transition matches the live feed. Nothing was published.")
+          if not os.environ["BBA_ALERT_PUBLISHER_KEY"]:
+              raise SystemExit("Production publisher credential is missing.")
+          sys.argv = [sys.argv[0], *map(str, paths)]
+          main()
+          print("Production accepted one reviewed status event.")
+          PY
+      - name: Deliver queued production alerts
+        env:
+          BBA_ALERT_PUBLISHER_KEY: ${{ secrets.BBA_PRODUCTION_ALERT_PUBLISHER_KEY }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          from urllib.request import Request, urlopen
+
+          key = os.environ["BBA_ALERT_PUBLISHER_KEY"]
+          if not key:
+              raise SystemExit("Production publisher credential is missing.")
+          url = os.environ["BBA_ALERT_HOST"] + "/internal/deliver"
+          request = Request(url, method="POST", headers={"Authorization": "Bearer " + key})
+          with urlopen(request, timeout=235) as response:
+              counts = json.load(response)
+          print("Production alerts:", {key: counts[key] for key in ("claimed", "sent", "deferred")})
+          PY
