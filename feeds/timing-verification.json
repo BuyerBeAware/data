@@ -222,36 +222,11 @@
       "fingerprint": "24aa9847d6494e44baaf184c4667a9bc8ea242cbd9ef56c47a43e4c632eac0ad",
       "countyID": "FL-12019",
       "title": "3. County Road 209 from Sandridge Rd to CR 315B",
-      "state": "candidate_needs_review",
-      "checkedAt": "2026-11-30T12:57:56.568695+00:00",
-      "nextCheckAt": "2026-12-30T12:57:56.568695+00:00",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-30T20:16:17.073245+00:00",
+      "nextCheckAt": "2026-12-31T20:16:17.073245+00:00",
       "accepted": [],
-      "review": [
-        {
-          "kind": "actual_start",
-          "date": "2024-Summer",
-          "sourceURL": "https://www.claycountygov.com/government/bonded-transportation-program/cr-209-from-sandridge-road-to-cr-315b?utm_source=openai",
-          "reason": "HTTPError"
-        },
-        {
-          "kind": "planned_completion",
-          "date": "2026-Summer",
-          "sourceURL": "https://www.claycountygov.com/government/bonded-transportation-program/cr-209-from-sandridge-road-to-cr-315b?utm_source=openai",
-          "reason": "HTTPError"
-        },
-        {
-          "kind": "actual_completion",
-          "date": "2026-05-19",
-          "sourceURL": "https://www.claycountygov.com/government/engineering/road-projects?utm_source=openai",
-          "reason": "HTTPError"
-        },
-        {
-          "kind": "hearing",
-          "date": "2026-06-15",
-          "sourceURL": "https://www.claycountygov.com/government/engineering/road-projects?utm_source=openai",
-          "reason": "HTTPError"
-        }
-      ],
+      "review": [],
       "errors": [],
       "searchIdentities": [
         "FL-12019:clay-bonded-roads:3:4"
@@ -301,18 +276,11 @@
       "fingerprint": "79c8be021875951e6d0b01676c1bb79e4d55d994ff251c17d6309cd7eb5a8810",
       "countyID": "FL-12019",
       "title": "4. Sandridge Road from Henley Rd to CR 209",
-      "state": "candidate_needs_review",
-      "checkedAt": "2026-11-30T12:57:56.568695+00:00",
-      "nextCheckAt": "2026-12-30T12:57:56.568695+00:00",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-30T20:16:17.073245+00:00",
+      "nextCheckAt": "2026-12-31T20:16:17.073245+00:00",
       "accepted": [],
-      "review": [
-        {
-          "kind": "planned_completion",
-          "date": "2025",
-          "sourceURL": "https://www.news4jax.com/news/local/2024/09/18/it-is-hell-lake-asbury-residents-are-beyond-frustrated-with-ongoing-road-construction/?utm_source=openai",
-          "reason": "Outside primary authority allowlist"
-        }
-      ],
+      "review": [],
       "errors": [],
       "searchIdentities": [
         "FL-12019:clay-bonded-roads:4:3"
@@ -339,9 +307,9 @@
       "fingerprint": "3334cd95f16f3e0f30cb7363b7efbbc13df5b9a47856620c29bc264fa1fb49b1",
       "countyID": "FL-12019",
       "title": "5. County Road 220 from Baxley Rd to Henley Rd",
-      "state": "no_work_schedule_found_in_checked_sources",
-      "checkedAt": "2026-11-30T13:05:31.004604+00:00",
-      "nextCheckAt": "2026-12-30T13:05:31.004604+00:00",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-30T20:16:17.073245+00:00",
+      "nextCheckAt": "2026-12-31T20:16:17.073245+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -676,8 +644,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 25-009",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
-      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
+      "checkedAt": "2026-12-30T20:16:17.073245+00:00",
+      "nextCheckAt": "2026-12-31T20:16:17.073245+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -721,8 +689,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 26-0001",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-22T19:55:52.795875+00:00",
-      "nextCheckAt": "2026-12-23T19:55:52.795875+00:00",
+      "checkedAt": "2026-12-30T20:16:17.073245+00:00",
+      "nextCheckAt": "2026-12-31T20:16:17.073245+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -770,8 +738,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 26-0002",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
-      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
+      "checkedAt": "2026-12-30T20:16:17.073245+00:00",
+      "nextCheckAt": "2026-12-31T20:16:17.073245+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -815,8 +783,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 26-0003",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
-      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
+      "checkedAt": "2026-12-30T20:16:17.073245+00:00",
+      "nextCheckAt": "2026-12-31T20:16:17.073245+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -861,8 +829,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 26-0006",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
-      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
+      "checkedAt": "2026-12-30T20:16:17.073245+00:00",
+      "nextCheckAt": "2026-12-31T20:16:17.073245+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -907,8 +875,8 @@
       "countyID": "FL-12019",
       "title": "Clay zoning record: PUD 26-0007",
       "state": "awaiting_ai_research",
-      "checkedAt": "2026-12-23T19:37:15.722398+00:00",
-      "nextCheckAt": "2026-12-24T19:37:15.722398+00:00",
+      "checkedAt": "2026-12-30T20:16:17.073245+00:00",
+      "nextCheckAt": "2026-12-31T20:16:17.073245+00:00",
       "accepted": [],
       "review": [],
       "errors": [],
@@ -8346,9 +8314,249 @@
         "SJC-BP-12508340",
         "12508340"
       ]
+    },
+    "FL-12035:palm-coast-capital:934d6b1c-fbd5-4f7a-a45b-50d543a593df:427": {
+      "fingerprint": "4bf28f72e1bd1d4821481b4b4c7305e2531e03a1e9d81a0bee7b3696b5811c45",
+      "countyID": "FL-12035",
+      "title": "WTP 1 - Engineering Investigation & Related Improvements",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-30T20:16:17.073245+00:00",
+      "nextCheckAt": "2026-12-31T20:16:17.073245+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:934d6b1c-fbd5-4f7a-a45b-50d543a593df:427",
+        "934d6b1c-fbd5-4f7a-a45b-50d543a593df"
+      ]
+    },
+    "SJC-BP-12508404": {
+      "fingerprint": "1c78e3ccd843d08267c71ce17f68386948b03f5c7b6b41aa5d788ca7d3a6cec2",
+      "countyID": "FL-12109",
+      "title": "Creston House Condo Bldg 1 Concrete Repair",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-30T20:16:17.073245+00:00",
+      "nextCheckAt": "2026-12-31T20:16:17.073245+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12508404",
+        "12508404"
+      ]
+    },
+    "FL-12035:palm-coast-capital:93b66e5e-fe74-4156-89d4-96efeaabfc31:5": {
+      "fingerprint": "8875e56acdcad3ed8c7f95844ffa0c6f3cebecbba8b6d5c9a249de146338eddc",
+      "countyID": "FL-12035",
+      "title": "39 Flemingwood Trenchless Pipe Rehabilitation",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-30T20:16:17.073245+00:00",
+      "nextCheckAt": "2026-12-31T20:16:17.073245+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:93b66e5e-fe74-4156-89d4-96efeaabfc31:5",
+        "93b66e5e-fe74-4156-89d4-96efeaabfc31"
+      ]
+    },
+    "SJC-BP-12508405": {
+      "fingerprint": "79caff7fc058905eba3446ade0567f1836d408627dfee0c9e448e971b6531b3a",
+      "countyID": "FL-12109",
+      "title": "Creston House Condo Bldg 2 Concrete Repair",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-30T20:16:17.073245+00:00",
+      "nextCheckAt": "2026-12-31T20:16:17.073245+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12508405",
+        "12508405"
+      ]
+    },
+    "FL-12035:palm-coast-capital:96091950-b21b-4119-b6fd-e20c807112f7:383": {
+      "fingerprint": "e60751dad17d507118d157dbe994d815e65d39cd89299c6676691dbb307666b2",
+      "countyID": "FL-12035",
+      "title": "Continuous Street Lighting ‐ Palm Harbor Pkwy",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-30T20:16:17.073245+00:00",
+      "nextCheckAt": "2026-12-31T20:16:17.073245+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:96091950-b21b-4119-b6fd-e20c807112f7:383",
+        "96091950-b21b-4119-b6fd-e20c807112f7"
+      ]
+    },
+    "SJC-BP-12508406": {
+      "fingerprint": "8e28c8ebd603eb21a538d1f92166e655f7663f4b5602b02e43f8cada7dfce588",
+      "countyID": "FL-12109",
+      "title": "Creston House Condo Bldg 3 Concrete Repair",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-30T20:16:17.073245+00:00",
+      "nextCheckAt": "2026-12-31T20:16:17.073245+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12508406",
+        "12508406"
+      ]
+    },
+    "FL-12035:palm-coast-capital:985e330e-d022-4f41-97b7-37d74ba4a73c:205": {
+      "fingerprint": "34e97b91cf7a32a368808b4bc2e4b74e2b32125d36da837b4fdba09e8d891d5a",
+      "countyID": "FL-12035",
+      "title": "Continuous Street Lighting (Belle Terre Blvd.)",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-30T20:16:17.073245+00:00",
+      "nextCheckAt": "2026-12-31T20:16:17.073245+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:985e330e-d022-4f41-97b7-37d74ba4a73c:205",
+        "985e330e-d022-4f41-97b7-37d74ba4a73c"
+      ]
+    },
+    "SJC-BP-12508407": {
+      "fingerprint": "7cdaa730077de96d89007b6de0ebcbae860c4aa8883d67d3790e9f496ddc5cc8",
+      "countyID": "FL-12109",
+      "title": "Creston House Condo Bldg 4 Concrete Repair",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-30T20:16:17.073245+00:00",
+      "nextCheckAt": "2026-12-31T20:16:17.073245+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12508407",
+        "12508407"
+      ]
+    },
+    "FL-12035:palm-coast-capital:9985c9f2-140f-44aa-9ed7-71c8a5d8674d:9": {
+      "fingerprint": "454e4422e28d5e187f9ca426937ab6c47934febcc52ad4fd90f83e15e968da6e",
+      "countyID": "FL-12035",
+      "title": "L-4 Weir Replacement (Royal Palms Parkway-Town Center)",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-30T20:16:17.073245+00:00",
+      "nextCheckAt": "2026-12-31T20:16:17.073245+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:9985c9f2-140f-44aa-9ed7-71c8a5d8674d:9",
+        "9985c9f2-140f-44aa-9ed7-71c8a5d8674d"
+      ]
+    },
+    "SJC-BP-12508408": {
+      "fingerprint": "6654fc8f26cb5303315e72f3d864996b68dc4f33bfe0ea2833add9cb80e77abf",
+      "countyID": "FL-12109",
+      "title": "Creston House Condo Bldg 5 Concrete Repair",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-30T20:16:17.073245+00:00",
+      "nextCheckAt": "2026-12-31T20:16:17.073245+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12508408",
+        "12508408"
+      ]
+    },
+    "FL-12035:palm-coast-capital:9cc38011-0c67-43b7-95dd-e9b82a772863:167": {
+      "fingerprint": "95986a94d01e5c6fda46c39ac8237bfcba09eddbc7e0e7c94e60b2cca999ee06",
+      "countyID": "FL-12035",
+      "title": "White View Pkwy Trenchless Pipe Rehab",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-30T20:16:17.073245+00:00",
+      "nextCheckAt": "2026-12-31T20:16:17.073245+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:9cc38011-0c67-43b7-95dd-e9b82a772863:167",
+        "9cc38011-0c67-43b7-95dd-e9b82a772863"
+      ]
+    },
+    "SJC-BP-12508409": {
+      "fingerprint": "ff6421a5db660da88ead80f39a54b87b075e5cf4cf22362577d5ff66db555d4d",
+      "countyID": "FL-12109",
+      "title": "Creston House Condo Bldg 6 Concrete Repair",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-30T20:16:17.073245+00:00",
+      "nextCheckAt": "2026-12-31T20:16:17.073245+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12508409",
+        "12508409"
+      ]
+    },
+    "FL-12035:palm-coast-capital:a0066aae-fe94-45c4-9061-9ce4859cb268:208": {
+      "fingerprint": "fb3deefa051dcf9b15dfb95a54bd6a1cfbcf601fe0c6ace9a636778c1bb09618",
+      "countyID": "FL-12035",
+      "title": "60 Beachway Trenchless Pipe Rehabilitation",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-30T20:16:17.073245+00:00",
+      "nextCheckAt": "2026-12-31T20:16:17.073245+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:a0066aae-fe94-45c4-9061-9ce4859cb268:208",
+        "a0066aae-fe94-45c4-9061-9ce4859cb268"
+      ]
+    },
+    "SJC-BP-12508410": {
+      "fingerprint": "71774fcc678d9c17086420794687b2ef67fa8d42ae5bac0c047defd47e7e49cd",
+      "countyID": "FL-12109",
+      "title": "Creston House Condo Bldg 7 Concrete Repair",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-30T20:16:17.073245+00:00",
+      "nextCheckAt": "2026-12-31T20:16:17.073245+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12508410",
+        "12508410"
+      ]
+    },
+    "FL-12035:palm-coast-capital:a028d141-2259-47a1-ad18-30b42593da82:512": {
+      "fingerprint": "94b5eb5efd411c2b9c8923e8de59680ca2e85c9e59388b1238bcdcd1c99bf261",
+      "countyID": "FL-12035",
+      "title": "Citation/LL Section Drainage Improvement",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-30T20:16:17.073245+00:00",
+      "nextCheckAt": "2026-12-31T20:16:17.073245+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "FL-12035:palm-coast-capital:a028d141-2259-47a1-ad18-30b42593da82:512",
+        "a028d141-2259-47a1-ad18-30b42593da82"
+      ]
+    },
+    "SJC-BP-12508411": {
+      "fingerprint": "c540de8b6a69f52a7962335303127efbaf47433748962bc86db25679825cd79d",
+      "countyID": "FL-12109",
+      "title": "Creston House Condo Bldg 8 Concrete Repair",
+      "state": "awaiting_ai_research",
+      "checkedAt": "2026-12-30T20:16:17.073245+00:00",
+      "nextCheckAt": "2026-12-31T20:16:17.073245+00:00",
+      "accepted": [],
+      "review": [],
+      "errors": [],
+      "searchIdentities": [
+        "SJC-BP-12508411",
+        "12508411"
+      ]
     }
   },
-  "generatedAt": "2026-12-29T20:48:36.577945+00:00",
+  "generatedAt": "2026-12-30T20:16:17.073245+00:00",
   "lastRun": {
     "aiRequested": false,
     "aiStatus": "not_requested",
