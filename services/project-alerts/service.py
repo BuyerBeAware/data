@@ -2,6 +2,7 @@
 import base64
 import hashlib
 import hmac
+import logging
 import os
 import re
 import sqlite3
@@ -232,6 +233,9 @@ class AppleDelivery:
             raise ValueError("Apple root certificates are required")
         app_id = None if sandbox else int(os.environ["BBA_APP_APPLE_ID"])
         self.verifier = SignedDataVerifier(roots, True, environment, self.bundle, app_id)
+        self.sandbox_diagnostic_verifier = (
+            None if sandbox else SignedDataVerifier(roots, True, Environment.SANDBOX, self.bundle, None)
+        )
         self.server = AppStoreServerAPIClient(
             secret_key("BBA_STOREKIT_KEY"), os.environ["BBA_STOREKIT_KEY_ID"],
             os.environ["BBA_STOREKIT_ISSUER_ID"], self.bundle, environment
@@ -253,9 +257,21 @@ class AppleDelivery:
     def verify_registration(self, proof):
         try:
             txn = self.verifier.verify_and_decode_signed_transaction(proof)
-        except self.invalid:
+        except self.invalid as error:
+            result = error.status.name
+            if result == "INVALID_ENVIRONMENT" and self.sandbox_diagnostic_verifier is not None:
+                try:
+                    self.sandbox_diagnostic_verifier.verify_and_decode_signed_transaction(proof)
+                except self.invalid:
+                    pass
+                else:
+                    result = "SANDBOX_TRANSACTION"
+            logging.getLogger(__name__).warning("StoreKit registration rejected: %s", result)
             return None
-        return txn.originalTransactionId if self.eligible(txn) else None
+        if not self.eligible(txn):
+            logging.getLogger(__name__).warning("StoreKit registration rejected: INELIGIBLE_SUBSCRIPTION")
+            return None
+        return txn.originalTransactionId
 
     def has_active_subscription(self, original):
         response = self.server.get_all_subscription_statuses(original)
