@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T18:14:43.172077+00:00",
-  "revision": "50dc11b2ba0c4d543b4c55926577c3a1621e79c2477a7a9c9506e48489b738e8",
-  "count": 1023,
+  "generatedAt": "2026-12-30T17:54:56.975637+00:00",
+  "revision": "60d4e8af98c02a431b1eb8d4beded29ec7dbf2064adee3f5ca6c1f45c3c279a7",
+  "count": 1036,
   "changes": {
-    "added": 79,
-    "updated": 659,
+    "added": 91,
+    "updated": 651,
     "retained": 1023,
     "withheld": [
       {
@@ -68,42 +68,6 @@
         "reason": "Existing coordinate changed; location review required"
       },
       {
-        "id": "SJC-BP-12600137",
-        "reason": "Existing coordinate changed; location review required"
-      },
-      {
-        "id": "SJC-BP-12600030",
-        "reason": "Existing coordinate changed; location review required"
-      },
-      {
-        "id": "SJC-BP-12600293",
-        "reason": "Existing coordinate changed; location review required"
-      },
-      {
-        "id": "SJC-BP-12515014",
-        "reason": "Existing coordinate changed; location review required"
-      },
-      {
-        "id": "SJC-BP-12515519",
-        "reason": "Existing coordinate changed; location review required"
-      },
-      {
-        "id": "SJC-BP-12600423",
-        "reason": "Existing coordinate changed; location review required"
-      },
-      {
-        "id": "SJC-BP-12600751",
-        "reason": "Existing coordinate changed; location review required"
-      },
-      {
-        "id": "SJC-BP-12600581",
-        "reason": "Existing coordinate changed; location review required"
-      },
-      {
-        "id": "SJC-BP-12600228",
-        "reason": "Existing coordinate changed; location review required"
-      },
-      {
         "id": "SJC-BP-12612965",
         "reason": "Existing coordinate changed; location review required"
       },
@@ -153,13 +117,7 @@
         "projectId": "SUPMAJ2026000013",
         "disposition": "denied",
         "sourceURL": "https://sjcfl.maps.arcgis.com/apps/instant/basic/index.html?appid=3fb1ca4c55be457bb294678067b8c9e6&find=SUPMAJ+2026-013",
-        "checkedAt": "2026-12-29T18:15:05.220996+00:00"
-      },
-      {
-        "projectId": "REZ2026000017",
-        "disposition": "denied",
-        "sourceURL": "https://sjcfl.maps.arcgis.com/apps/instant/basic/index.html?appid=3fb1ca4c55be457bb294678067b8c9e6&find=REZ+2026-017",
-        "checkedAt": "2026-12-29T18:15:05.221106+00:00"
+        "checkedAt": "2026-12-30T17:55:15.725623+00:00"
       },
       {
         "projectId": "NZVAR2022000008",
@@ -626,8 +584,8 @@
     ]
   },
   "stJohns": {
-    "fetched": 293,
-    "accepted": 289,
+    "fetched": 297,
+    "accepted": 293,
     "locationReviews": [
       {
         "project_id": "REZ2026000014",
@@ -1096,19 +1054,6 @@
         "replacement_coordinate": null
       },
       {
-        "project_id": "REZ2026000017",
-        "name": "Arapaho Commercial Rezoning (DENIED)",
-        "original_coordinate": {
-          "latitude": 29.876829240895013,
-          "longitude": -81.32130799907506
-        },
-        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27REZ2026000017%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
-        "checks": [],
-        "status": "not_checked_no_supported_statement",
-        "publication_allowed": false,
-        "replacement_coordinate": null
-      },
-      {
         "project_id": "NZVAR2026000029",
         "name": "Ascension St Vincent's",
         "original_coordinate": {
@@ -1207,6 +1152,19 @@
           "longitude": -81.51406778936055
         },
         "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27MDP2026000027%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
+        "checks": [],
+        "status": "not_checked_no_supported_statement",
+        "publication_allowed": false,
+        "replacement_coordinate": null
+      },
+      {
+        "project_id": "MDP2026000049",
+        "name": "Beachwalk Parcel 9 Outparcel 1",
+        "original_coordinate": {
+          "latitude": 30.083328013156798,
+          "longitude": -81.47578138444054
+        },
+        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27MDP2026000049%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
         "checks": [],
         "status": "not_checked_no_supported_statement",
         "publication_allowed": false,
@@ -1395,6 +1353,19 @@
         "replacement_coordinate": null
       },
       {
+        "project_id": "COMM2026000130",
+        "name": "Camachee Cove Marina",
+        "original_coordinate": {
+          "latitude": 29.91588803287987,
+          "longitude": -81.30760489022026
+        },
+        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27COMM2026000130%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
+        "checks": [],
+        "status": "not_checked_no_supported_statement",
+        "publication_allowed": false,
+        "replacement_coordinate": null
+      },
+      {
         "project_id": "COMM2026000119",
         "name": "Chick-fil-A Nocatee",
         "original_coordinate": {
@@ -1506,6 +1477,19 @@
           "longitude": -81.31838449576327
         },
         "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27COMM2026000114%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
+        "checks": [],
+        "status": "not_checked_no_supported_statement",
+        "publication_allowed": false,
+        "replacement_coordinate": null
+      },
+      {
+        "project_id": "MODCP2026000161",
+        "name": "Cottages at St. Augustine",
+        "original_coordinate": {
+          "latitude": 29.859329674878683,
+          "longitude": -81.34091446137961
+        },
+        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27MODCP2026000161%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
         "checks": [],
         "status": "not_checked_no_supported_statement",
         "publication_allowed": false,
@@ -1979,19 +1963,6 @@
         "replacement_coordinate": null
       },
       {
-        "project_id": "SMADJ2026000051",
-        "name": "Garrett Residence (239 Towers Ranch Dr)",
-        "original_coordinate": {
-          "latitude": 29.9917585443009,
-          "longitude": -81.5454480433943
-        },
-        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27SMADJ2026000051%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
-        "checks": [],
-        "status": "not_checked_no_supported_statement",
-        "publication_allowed": false,
-        "replacement_coordinate": null
-      },
-      {
         "project_id": "MODCP2026000117",
         "name": "Grand Oaks Phase 2A",
         "original_coordinate": {
@@ -2096,6 +2067,19 @@
         "replacement_coordinate": null
       },
       {
+        "project_id": "COMM2026000129",
+        "name": "Harris Teeter Fuel Center",
+        "original_coordinate": {
+          "latitude": 29.980363657491303,
+          "longitude": -81.51285596743217
+        },
+        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27COMM2026000129%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
+        "checks": [],
+        "status": "not_checked_no_supported_statement",
+        "publication_allowed": false,
+        "replacement_coordinate": null
+      },
+      {
         "project_id": "VACROA2026000001",
         "name": "Helen - San Marco Street R/W Vacation",
         "original_coordinate": {
@@ -2129,6 +2113,19 @@
           "longitude": -81.32711527321361
         },
         "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27VACROA2026000004%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
+        "checks": [],
+        "status": "not_checked_no_supported_statement",
+        "publication_allowed": false,
+        "replacement_coordinate": null
+      },
+      {
+        "project_id": "COMM2026000133",
+        "name": "Heritage Park - CMAC Improvements",
+        "original_coordinate": {
+          "latitude": 29.92592244689684,
+          "longitude": -81.35478484013356
+        },
+        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27COMM2026000133%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
         "checks": [],
         "status": "not_checked_no_supported_statement",
         "publication_allowed": false,
@@ -2304,19 +2301,6 @@
         "replacement_coordinate": null
       },
       {
-        "project_id": "MCPR2026000030",
-        "name": "Marsh Harbor South",
-        "original_coordinate": {
-          "latitude": 30.114512858508068,
-          "longitude": -81.37840212477316
-        },
-        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27MCPR2026000030%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
-        "checks": [],
-        "status": "not_checked_no_supported_statement",
-        "publication_allowed": false,
-        "replacement_coordinate": null
-      },
-      {
         "project_id": "NZVAR2026000025",
         "name": "Mazda of St. Augustine (High Rise Ground Sign)",
         "original_coordinate": {
@@ -2363,19 +2347,6 @@
           "longitude": -81.31886596041622
         },
         "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27COMM2025000091%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
-        "checks": [],
-        "status": "not_checked_no_supported_statement",
-        "publication_allowed": false,
-        "replacement_coordinate": null
-      },
-      {
-        "project_id": "COMM2026000084",
-        "name": "Momin School and Community Center Phase 1",
-        "original_coordinate": {
-          "latitude": 30.10174521878817,
-          "longitude": -81.48916654358368
-        },
-        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27COMM2026000084%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
         "checks": [],
         "status": "not_checked_no_supported_statement",
         "publication_allowed": false,
@@ -2558,6 +2529,19 @@
           "longitude": -81.32531674001358
         },
         "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27REZ2026000019%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
+        "checks": [],
+        "status": "not_checked_no_supported_statement",
+        "publication_allowed": false,
+        "replacement_coordinate": null
+      },
+      {
+        "project_id": "VBTCDR2026000005",
+        "name": "Old School Kingfish Shootout",
+        "original_coordinate": {
+          "latitude": 29.91626386930768,
+          "longitude": -81.29789632622757
+        },
+        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27VBTCDR2026000005%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
         "checks": [],
         "status": "not_checked_no_supported_statement",
         "publication_allowed": false,
@@ -2850,19 +2834,6 @@
         "replacement_coordinate": null
       },
       {
-        "project_id": "ZVAR2026000040",
-        "name": "Porter Pool at 49 Manresa Road",
-        "original_coordinate": {
-          "latitude": 29.91347885572551,
-          "longitude": -81.2932407291142
-        },
-        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27ZVAR2026000040%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
-        "checks": [],
-        "status": "not_checked_no_supported_statement",
-        "publication_allowed": false,
-        "replacement_coordinate": null
-      },
-      {
         "project_id": "NZVAR2023000013",
         "name": "Poulos192 Grand Palm Court",
         "original_coordinate": {
@@ -2974,19 +2945,6 @@
           "longitude": -81.65682157206973
         },
         "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27PLAT2026000028%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
-        "checks": [],
-        "status": "not_checked_no_supported_statement",
-        "publication_allowed": false,
-        "replacement_coordinate": null
-      },
-      {
-        "project_id": "SMADJ2026000049",
-        "name": "Rivertown Pines (Parcel 42)",
-        "original_coordinate": {
-          "latitude": 30.053564236671495,
-          "longitude": -81.65791370067303
-        },
-        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27SMADJ2026000049%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
         "checks": [],
         "status": "not_checked_no_supported_statement",
         "publication_allowed": false,
@@ -3201,6 +3159,32 @@
         "replacement_coordinate": null
       },
       {
+        "project_id": "SMADJ2026000055",
+        "name": "Shearwater Shopping Center",
+        "original_coordinate": {
+          "latitude": 30.04556478363784,
+          "longitude": -81.56824575188107
+        },
+        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27SMADJ2026000055%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
+        "checks": [],
+        "status": "not_checked_no_supported_statement",
+        "publication_allowed": false,
+        "replacement_coordinate": null
+      },
+      {
+        "project_id": "COMM2026000131",
+        "name": "Shearwater Shopping Center",
+        "original_coordinate": {
+          "latitude": 30.04556478363784,
+          "longitude": -81.56824575188107
+        },
+        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27COMM2026000131%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
+        "checks": [],
+        "status": "not_checked_no_supported_statement",
+        "publication_allowed": false,
+        "replacement_coordinate": null
+      },
+      {
         "project_id": "COMM2026000111",
         "name": "Shoppes at St Johns Parkway",
         "original_coordinate": {
@@ -3292,19 +3276,6 @@
         "replacement_coordinate": null
       },
       {
-        "project_id": "MODCP2026000150",
-        "name": "Silverleaf Plaza - Retail Addition",
-        "original_coordinate": {
-          "latitude": 29.979205570317376,
-          "longitude": -81.5126141598223
-        },
-        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27MODCP2026000150%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
-        "checks": [],
-        "status": "not_checked_no_supported_statement",
-        "publication_allowed": false,
-        "replacement_coordinate": null
-      },
-      {
         "project_id": "COMM2026000117",
         "name": "Sims Metal Storage Building",
         "original_coordinate": {
@@ -3344,6 +3315,19 @@
         "replacement_coordinate": null
       },
       {
+        "project_id": "MODCP2026000165",
+        "name": "Soluna Apartments - Landscape Corrections",
+        "original_coordinate": {
+          "latitude": 29.928400999362637,
+          "longitude": -81.42623941509898
+        },
+        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27MODCP2026000165%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
+        "checks": [],
+        "status": "not_checked_no_supported_statement",
+        "publication_allowed": false,
+        "replacement_coordinate": null
+      },
+      {
         "project_id": "REZ2026000023",
         "name": "Spearrin Cove",
         "original_coordinate": {
@@ -3364,6 +3348,19 @@
           "longitude": -81.40243652504695
         },
         "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27SUPMAJ2026000024%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
+        "checks": [],
+        "status": "not_checked_no_supported_statement",
+        "publication_allowed": false,
+        "replacement_coordinate": null
+      },
+      {
+        "project_id": "MODCP2026000164",
+        "name": "SR 207 & Helen St Warehouse",
+        "original_coordinate": {
+          "latitude": 29.878158412837006,
+          "longitude": -81.32800046500974
+        },
+        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27MODCP2026000164%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
         "checks": [],
         "status": "not_checked_no_supported_statement",
         "publication_allowed": false,
@@ -3416,6 +3413,19 @@
           "longitude": -81.40243652504695
         },
         "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27COMM2026000120%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
+        "checks": [],
+        "status": "not_checked_no_supported_statement",
+        "publication_allowed": false,
+        "replacement_coordinate": null
+      },
+      {
+        "project_id": "RWCONST2026000008",
+        "name": "St Augustine Gateway Parking Garage",
+        "original_coordinate": {
+          "latitude": 29.891574160450816,
+          "longitude": -81.32572862116463
+        },
+        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27RWCONST2026000008%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
         "checks": [],
         "status": "not_checked_no_supported_statement",
         "publication_allowed": false,
@@ -3572,19 +3582,6 @@
           "longitude": -81.3988708305116
         },
         "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27COMM2025000097%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
-        "checks": [],
-        "status": "not_checked_no_supported_statement",
-        "publication_allowed": false,
-        "replacement_coordinate": null
-      },
-      {
-        "project_id": "MDP2026000041",
-        "name": "St. Marks Industrial Storage",
-        "original_coordinate": {
-          "latitude": 30.00537566862563,
-          "longitude": -81.40491926906626
-        },
-        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27MDP2026000041%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
         "checks": [],
         "status": "not_checked_no_supported_statement",
         "publication_allowed": false,
@@ -3832,19 +3829,6 @@
           "longitude": -81.3494856108989
         },
         "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27COMM2026000124%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
-        "checks": [],
-        "status": "not_checked_no_supported_statement",
-        "publication_allowed": false,
-        "replacement_coordinate": null
-      },
-      {
-        "project_id": "COMM2026000096",
-        "name": "The Offices at Silverleaf Market",
-        "original_coordinate": {
-          "latitude": 29.99660147046177,
-          "longitude": -81.5115946645013
-        },
-        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27COMM2026000096%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
         "checks": [],
         "status": "not_checked_no_supported_statement",
         "publication_allowed": false,
@@ -4105,6 +4089,19 @@
           "longitude": -81.46623396473511
         },
         "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27COMM2025000083%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
+        "checks": [],
+        "status": "not_checked_no_supported_statement",
+        "publication_allowed": false,
+        "replacement_coordinate": null
+      },
+      {
+        "project_id": "REZ2026000025",
+        "name": "US-1 and Watson Road Commercial",
+        "original_coordinate": {
+          "latitude": 29.79831747115736,
+          "longitude": -81.32153461347852
+        },
+        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27REZ2026000025%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
         "checks": [],
         "status": "not_checked_no_supported_statement",
         "publication_allowed": false,
@@ -4460,11 +4457,24 @@
         "status": "not_checked_no_supported_statement",
         "publication_allowed": false,
         "replacement_coordinate": null
+      },
+      {
+        "project_id": "NZVAR2026000032",
+        "name": "Yebo Lions Head Monument Sign",
+        "original_coordinate": {
+          "latitude": 30.210575899341084,
+          "longitude": -81.40942545838158
+        },
+        "source_record_url": "https://services1.arcgis.com/t2yugAJW83eUIFui/arcgis/rest/services/WATS_Project_Point/FeatureServer/0/query?where=PROJECT_NUM%3D%27NZVAR2026000032%27&outFields=OBJECTID%2CPROJECT_NUM%2CPROJ_LABEL%2CPROJECT_NAME%2CLOCATION%2CPROJECT_DESCRIPTION%2CTYPE%2CRESULT%2CPZA_DATE%2CNUMBER_LOTS%2CSQUARE_FT&returnGeometry=true&outSR=4326&f=pjson",
+        "checks": [],
+        "status": "not_checked_no_supported_statement",
+        "publication_allowed": false,
+        "replacement_coordinate": null
       }
     ],
     "skipped": [
       {
-        "object_id": 238957,
+        "object_id": 239549,
         "reason": "identical duplicate application row merged"
       }
     ]
