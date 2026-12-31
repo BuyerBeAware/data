@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "completed",
-  "generatedAt": "2026-12-30T21:40:27.635351+00:00",
+  "generatedAt": "2026-12-31T20:57:26.420740+00:00",
   "projects": [
     {
       "id": "FL-12031:coj-capital:011356:sidewalk-design",
@@ -33,7 +33,7 @@
       "status": "Planning",
       "county": "Duval",
       "sourceURL": "https://maps.coj.net/capitalprojects/",
-      "checkedAt": "2026-12-30T20:49:21.517698+00:00",
+      "checkedAt": "2026-12-31T20:57:26.420667+00:00",
       "start": null,
       "completion": null,
       "aliases": [
@@ -56,7 +56,7 @@
       "status": "Planning",
       "county": "Duval",
       "sourceURL": "https://maps.coj.net/capitalprojects/",
-      "checkedAt": "2026-12-30T20:49:21.517718+00:00",
+      "checkedAt": "2026-12-31T20:57:26.420687+00:00",
       "start": null,
       "completion": null,
       "aliases": [
@@ -79,7 +79,7 @@
       "status": "Planning",
       "county": "Duval",
       "sourceURL": "https://maps.coj.net/capitalprojects/",
-      "checkedAt": "2026-12-30T20:49:21.517724+00:00",
+      "checkedAt": "2026-12-31T20:57:26.420694+00:00",
       "start": null,
       "completion": null,
       "aliases": [
@@ -102,7 +102,7 @@
       "status": "Planning",
       "county": "Duval",
       "sourceURL": "https://maps.coj.net/capitalprojects/",
-      "checkedAt": "2026-12-30T20:49:21.517729+00:00",
+      "checkedAt": "2026-12-31T20:57:26.420698+00:00",
       "start": null,
       "completion": null,
       "aliases": [
@@ -125,7 +125,7 @@
       "status": "Planning",
       "county": "Duval",
       "sourceURL": "https://maps.coj.net/capitalprojects/",
-      "checkedAt": "2026-12-30T20:49:21.517734+00:00",
+      "checkedAt": "2026-12-31T20:57:26.420703+00:00",
       "start": null,
       "completion": null,
       "aliases": [
@@ -148,7 +148,7 @@
       "status": "Planning",
       "county": "Duval",
       "sourceURL": "https://maps.coj.net/capitalprojects/",
-      "checkedAt": "2026-12-30T20:49:21.517739+00:00",
+      "checkedAt": "2026-12-31T20:57:26.420707+00:00",
       "start": null,
       "completion": null,
       "aliases": [
@@ -171,7 +171,7 @@
       "status": "Planning",
       "county": "Duval",
       "sourceURL": "https://maps.coj.net/capitalprojects/",
-      "checkedAt": "2026-12-30T20:49:21.517743+00:00",
+      "checkedAt": "2026-12-31T20:57:26.420711+00:00",
       "start": null,
       "completion": null,
       "aliases": [
@@ -194,7 +194,7 @@
       "status": "Planning",
       "county": "Duval",
       "sourceURL": "https://maps.coj.net/capitalprojects/",
-      "checkedAt": "2026-12-30T20:49:21.517747+00:00",
+      "checkedAt": "2026-12-31T20:57:26.420715+00:00",
       "start": null,
       "completion": null,
       "aliases": [
@@ -217,7 +217,7 @@
       "status": "Planning",
       "county": "Duval",
       "sourceURL": "https://maps.coj.net/capitalprojects/",
-      "checkedAt": "2026-12-30T20:49:21.517753+00:00",
+      "checkedAt": "2026-12-31T20:57:26.420720+00:00",
       "start": null,
       "completion": null,
       "aliases": [
@@ -240,7 +240,7 @@
       "status": "Planning",
       "county": "Duval",
       "sourceURL": "https://maps.coj.net/capitalprojects/",
-      "checkedAt": "2026-12-30T20:49:21.517757+00:00",
+      "checkedAt": "2026-12-31T20:57:26.420724+00:00",
       "start": null,
       "completion": null,
       "aliases": [
@@ -263,7 +263,7 @@
       "status": "Planning",
       "county": "Duval",
       "sourceURL": "https://maps.coj.net/capitalprojects/",
-      "checkedAt": "2026-12-30T20:49:21.517761+00:00",
+      "checkedAt": "2026-12-31T20:57:26.420728+00:00",
       "start": null,
       "completion": null,
       "aliases": [
@@ -286,7 +286,7 @@
       "status": "Planning",
       "county": "Duval",
       "sourceURL": "https://maps.coj.net/capitalprojects/",
-      "checkedAt": "2026-12-30T20:49:21.517765+00:00",
+      "checkedAt": "2026-12-31T20:57:26.420732+00:00",
       "start": null,
       "completion": null,
       "aliases": [
@@ -309,7 +309,7 @@
       "status": "Planning",
       "county": "Duval",
       "sourceURL": "https://maps.coj.net/capitalprojects/",
-      "checkedAt": "2026-12-30T20:49:21.517769+00:00",
+      "checkedAt": "2026-12-31T20:57:26.420736+00:00",
       "start": null,
       "completion": null,
       "aliases": [
@@ -326,7 +326,7 @@
       "publicationAllowed": false
     }
   ],
-  "sourceSHA256": "afea37bd959a58dcb3ef6095fa6a7fb168fbc614e9e4d806d48208c45f975db4",
+  "sourceSHA256": "0ea4f439e5acb258539f38550589247b8b460c372db549fa24c7c1ce4c7e50f4",
   "notice": "Procurement quarters, bid deadlines and capital funding years are not physical construction dates. No uncertain road pins or route geometry.",
-  "revision": "5fb64465449882e8940913fde90bc994dad99fcd74f3443a7f23a81d3c8e6683"
+  "revision": "473ba20b03abe57533ad8c019e3bc2291be06f2b2034a3ee2e1c75836192e69f"
 }
