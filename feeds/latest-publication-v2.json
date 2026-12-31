@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T17:55:47.865495+00:00",
+  "generatedAt": "2026-12-31T18:03:27.401970+00:00",
   "count": 1386,
-  "revision": "19c1653312372f318f35f79229771dc6ee33a0a6e708ff8a3c5bc56448a559de",
+  "revision": "5e116c8a714d1d1fd75c4539f1d1a35a2ae9020e0099c374b92c5111cd07244c",
   "changes": {
     "added": 0,
     "updated": 65,
@@ -10,9 +10,9 @@
     "retirements": []
   },
   "legacyMerge": {
-    "added": 13,
-    "updated": 659,
-    "retained": 1373,
+    "added": 0,
+    "updated": 665,
+    "retained": 1386,
     "withheld": [
       {
         "id": "SJC-BP-12605418",
