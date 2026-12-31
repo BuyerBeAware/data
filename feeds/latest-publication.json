@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-30T17:54:56.975637+00:00",
-  "revision": "60d4e8af98c02a431b1eb8d4beded29ec7dbf2064adee3f5ca6c1f45c3c279a7",
+  "generatedAt": "2026-12-31T18:02:28.059207+00:00",
+  "revision": "9fd03320817a3016928c592134801d100471616567444c98764cb7291668de33",
   "count": 1036,
   "changes": {
-    "added": 91,
-    "updated": 651,
-    "retained": 1023,
+    "added": 78,
+    "updated": 664,
+    "retained": 1036,
     "withheld": [
       {
         "id": "ZVAR2026000038",
@@ -29,6 +29,22 @@
       },
       {
         "id": "FL-12035:flagler-development:d7358fe0-f767-425d-b321-39832f29ecb6:77",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12513863",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12512843",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12511895",
+        "reason": "Existing coordinate changed; location review required"
+      },
+      {
+        "id": "SJC-BP-12513637",
         "reason": "Existing coordinate changed; location review required"
       },
       {
@@ -100,10 +116,6 @@
         "reason": "Existing coordinate changed; location review required"
       },
       {
-        "id": "SJC-BP-12613001",
-        "reason": "Existing coordinate changed; location review required"
-      },
-      {
         "id": "SJC-BP-12613543",
         "reason": "Existing coordinate changed; location review required"
       },
@@ -117,7 +129,7 @@
         "projectId": "SUPMAJ2026000013",
         "disposition": "denied",
         "sourceURL": "https://sjcfl.maps.arcgis.com/apps/instant/basic/index.html?appid=3fb1ca4c55be457bb294678067b8c9e6&find=SUPMAJ+2026-013",
-        "checkedAt": "2026-12-30T17:55:15.725623+00:00"
+        "checkedAt": "2026-12-31T18:02:49.043889+00:00"
       },
       {
         "projectId": "NZVAR2022000008",
@@ -4474,7 +4486,7 @@
     ],
     "skipped": [
       {
-        "object_id": 239549,
+        "object_id": 240246,
         "reason": "identical duplicate application row merged"
       }
     ]
