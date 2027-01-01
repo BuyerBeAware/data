@@ -82601,5 +82601,453 @@
     "publicationAllowed": true,
     "reviewOnly": false,
     "opportunityClosesAt": "2027-01-15T19:00:00Z"
+  },
+  {
+    "projectId": "FL-12003:local:2026-28-29",
+    "countyID": "FL-12003",
+    "title": "Hillside — Residential Land Use and Rezoning",
+    "type": "Residential Zoning",
+    "status": "Proposed",
+    "plannedYear": "Not provided",
+    "latitude": 30.331104,
+    "longitude": -82.138911,
+    "address": "14198 N County Road 23A, Macclenny, FL",
+    "details": "Ordinances 2026-28 and 2026-29 propose changing about 2.5 agricultural acres to allow medium-density residential use. The application describes half-acre lots.",
+    "schedule": "A final hearing was advertised for January 5, 2027. A decision and construction dates have not been verified.",
+    "sourceURL": "https://bakercountypress.com/wp-content/uploads/2026/12/Powers-zoning-LUA-2026-28-29.pdf",
+    "locationPrecision": "estimated",
+    "locationSourceKind": "public_record",
+    "locationEstimateBasis": "Approximate point within a mapped parcel cited in the public notice. The marker does not establish the building footprint or limits of work.",
+    "locationReviewedAt": "2027-01-01T16:09:35+00:00",
+    "locationEvidenceURLs": [
+      "https://bakercountypress.com/wp-content/uploads/2026/12/Powers-zoning-LUA-2026-28-29.pdf"
+    ],
+    "locationSourceRef": "Baker County parcel 072S22000000000141",
+    "buyerCategories": [
+      "plans",
+      "homes"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false
+  },
+  {
+    "projectId": "FL-12003:local:2026-30-31",
+    "countyID": "FL-12003",
+    "title": "Glen Nursery — Commercial Land Use and Special Use",
+    "type": "Commercial Zoning",
+    "status": "Proposed",
+    "plannedYear": "Not provided",
+    "latitude": 30.259937,
+    "longitude": -82.172271,
+    "address": "Reid Stafford Road, Glen St. Mary, FL",
+    "details": "Ordinances 2026-30 and 2026-31 would change about 18 agricultural acres to commercial use and commercial highway zoning. A related special-use request is included.",
+    "schedule": "A final hearing was advertised for January 5, 2027. A decision and construction dates have not been verified.",
+    "sourceURL": "https://bakercountypress.com/wp-content/uploads/2026/11/Glen-Nursery-LUA-REZ.pdf",
+    "locationPrecision": "estimated",
+    "locationSourceKind": "public_record",
+    "locationEstimateBasis": "Approximate point within a mapped parcel cited in the public notice. The marker does not establish the building footprint or limits of work.",
+    "locationReviewedAt": "2027-01-01T16:09:35+00:00",
+    "locationEvidenceURLs": [
+      "https://bakercountypress.com/wp-content/uploads/2026/11/Glen-Nursery-LUA-REZ.pdf"
+    ],
+    "locationSourceRef": "Baker County parcel 023S21000000000040",
+    "buyerCategories": [
+      "plans",
+      "businesses"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false
+  },
+  {
+    "projectId": "FL-12003:local:2026-32-33",
+    "countyID": "FL-12003",
+    "title": "County Road 122 — Residential Rezoning",
+    "type": "Residential Zoning",
+    "status": "Proposed",
+    "plannedYear": "Not provided",
+    "latitude": 30.43634,
+    "longitude": -82.259809,
+    "address": "County Road 122, Sanderson, FL",
+    "details": "Ordinances 2026-32 and 2026-33 propose changing one acre from agricultural use to very low density residential use, with zoning for conventional or mobile homes.",
+    "schedule": "Hearings were advertised for January 14 and 19, 2027, with final consideration scheduled for February 2. No decision has been verified.",
+    "sourceURL": "https://bakercountypress.com/wp-content/uploads/2026/12/BC-zoning-LUA-2026-32-33.pdf",
+    "locationPrecision": "estimated",
+    "locationSourceKind": "public_record",
+    "locationEstimateBasis": "Approximate point within a mapped parcel cited in the public notice. The marker does not establish the building footprint or limits of work.",
+    "locationReviewedAt": "2027-01-01T16:09:35+00:00",
+    "locationEvidenceURLs": [
+      "https://bakercountypress.com/wp-content/uploads/2026/12/BC-zoning-LUA-2026-32-33.pdf"
+    ],
+    "locationSourceRef": "Baker County parcel 011S20000000000032",
+    "buyerCategories": [
+      "plans",
+      "homes"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false
+  },
+  {
+    "projectId": "FL-12003:local:midpoint-2026-12-21",
+    "countyID": "FL-12003",
+    "title": "Midpoint Commons — Mixed-Use Development Proposal",
+    "type": "Planned Unit Development",
+    "status": "Proposed",
+    "plannedYear": "Not provided",
+    "latitude": 30.280209,
+    "longitude": -82.091115,
+    "address": "US 90 east of Macclenny, FL",
+    "details": "About 2,134 acres across multiple parcels are proposed for industrial, commercial, mixed and residential uses under ordinances 2026-12 and 2026-21. The pin represents one of the listed parcels.",
+    "schedule": "Hearings advertised for January 14 and 19, 2027. Final action depends on agency review and further hearings.",
+    "sourceURL": "https://bakercountypress.com/wp-content/uploads/2026/12/MidPoint-Commons-LUA.pdf",
+    "locationPrecision": "estimated",
+    "locationSourceKind": "public_record",
+    "locationEstimateBasis": "Approximate point within a mapped parcel cited in the public notice. The marker does not establish the building footprint or limits of work.",
+    "locationReviewedAt": "2027-01-01T16:09:35+00:00",
+    "locationEvidenceURLs": [
+      "https://bakercountypress.com/wp-content/uploads/2026/12/MidPoint-Commons-LUA.pdf"
+    ],
+    "locationSourceRef": "Baker County parcel 342S22000000000020",
+    "buyerCategories": [
+      "plans",
+      "homes",
+      "businesses"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false
+  },
+  {
+    "projectId": "FL-12003:local:tower-021s20-0080",
+    "countyID": "FL-12003",
+    "title": "Lilla Harvey Road — Proposed Communications Tower",
+    "type": "Telecommunications Utility",
+    "status": "Proposed",
+    "plannedYear": "Not provided",
+    "latitude": 30.433336,
+    "longitude": -82.281769,
+    "address": "Lilla Harvey Road, Sanderson, FL",
+    "details": "Special-use request for a 170-foot communications tower within a 70-by-70-foot lease area. The precise tower position on the parcel is unconfirmed.",
+    "schedule": "Hearings were advertised for January 14 and 19, 2027, with final consideration scheduled for February 2. No decision has been verified.",
+    "sourceURL": "https://bakercountypress.com/wp-content/uploads/2026/12/Special-Use-Altmiller.pdf",
+    "locationPrecision": "estimated",
+    "locationSourceKind": "public_record",
+    "locationEstimateBasis": "Approximate point within a mapped parcel cited in the public notice. The marker does not establish the building footprint or limits of work.",
+    "locationReviewedAt": "2027-01-01T16:09:35+00:00",
+    "locationEvidenceURLs": [
+      "https://bakercountypress.com/wp-content/uploads/2026/12/Special-Use-Altmiller.pdf"
+    ],
+    "locationSourceRef": "Baker County parcel 021S20000000000080",
+    "buyerCategories": [
+      "utilities",
+      "plans"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false
+  },
+  {
+    "projectId": "FL-12003:local:glen-2026-01",
+    "countyID": "FL-12003",
+    "title": "East Mount Vernon Street — Residential Rezoning",
+    "type": "Residential Zoning",
+    "status": "Proposed",
+    "plannedYear": "Not provided",
+    "latitude": 30.276606,
+    "longitude": -82.158617,
+    "address": "6974 East Mount Vernon Street, Glen St. Mary, FL",
+    "details": "Town ordinance 2026-01 proposes a change from general commercial to high-density residential zoning on about 0.47 acres.",
+    "schedule": "Second reading and a possible decision advertised for January 19, 2027. No construction schedule verified.",
+    "sourceURL": "https://bakercountypress.com/wp-content/uploads/2026/12/Glen-rezoning.pdf",
+    "locationPrecision": "estimated",
+    "locationSourceKind": "public_record",
+    "locationEstimateBasis": "Approximate point within a mapped parcel cited in the public notice. The marker does not establish the building footprint or limits of work.",
+    "locationReviewedAt": "2027-01-01T16:09:35+00:00",
+    "locationEvidenceURLs": [
+      "https://bakercountypress.com/wp-content/uploads/2026/12/Glen-rezoning.pdf"
+    ],
+    "locationSourceRef": "Baker County parcel 362S21005100510010",
+    "buyerCategories": [
+      "homes",
+      "plans"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false
+  },
+  {
+    "projectId": "FL-12003:local:sr121-buffer-2026",
+    "countyID": "FL-12003",
+    "title": "South SR 121 — Commercial Landscape Buffer Variance",
+    "type": "Commercial Variance",
+    "status": "Proposed",
+    "plannedYear": "Not provided",
+    "latitude": 30.221095,
+    "longitude": -82.149062,
+    "address": "6951 S State Road 121, Macclenny, FL",
+    "details": "The application seeks a reduction in the required landscape buffer from 15 feet to 10 feet for a proposed commercial driveway.",
+    "schedule": "Listed on the December 10, 2026 planning agenda. The outcome and work schedule remain unverified.",
+    "sourceURL": "https://www.bakercountyfl.org/board/agenda/LandPlanningAgency_12102026_2.pdf#page=5",
+    "locationPrecision": "estimated",
+    "locationSourceKind": "public_record",
+    "locationEstimateBasis": "Approximate point within a mapped parcel cited in the public notice. The marker does not establish the building footprint or limits of work.",
+    "locationReviewedAt": "2027-01-01T16:09:35+00:00",
+    "locationEvidenceURLs": [
+      "https://www.bakercountyfl.org/board/agenda/LandPlanningAgency_12102026_2.pdf#page=5"
+    ],
+    "locationSourceRef": "Baker County parcel 193S22000500000175",
+    "buyerCategories": [
+      "businesses",
+      "property"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false
+  },
+  {
+    "projectId": "FL-12089:local:cr121-phase1",
+    "countyID": "FL-12089",
+    "title": "County Road 121 Reconstruction — Phase 1",
+    "type": "Road Project",
+    "status": "Under construction",
+    "plannedYear": "Not provided",
+    "latitude": 30.411735,
+    "longitude": -82.029021,
+    "address": "County Road 121 at County Road 119, Bryceville, FL",
+    "details": "Nassau County is rebuilding County Road 121 from the county line to CR 119. Crews reported asphalt paving and temporary striping in December.",
+    "schedule": "County update dated December 28, 2026. Work moves along the corridor. No final completion date verified.",
+    "sourceURL": "https://www.thecountyinsider.com/home/county-road-121-project-update",
+    "locationPrecision": "estimated",
+    "locationSourceKind": "public_record",
+    "locationEstimateBasis": "Mapped intersection at the CR 119 end of Phase 1. This is a corridor reference point, not a live crew position.",
+    "locationReviewedAt": "2027-01-01T16:09:35+00:00",
+    "locationEvidenceURLs": [
+      "https://www.thecountyinsider.com/home/county-road-121-project-update",
+      "https://www.thecountyinsider.com/home/cr-121-project-update-full-road-closure-lifted"
+    ],
+    "locationSourceRef": "Nassau County public project notice",
+    "buyerCategories": [
+      "roads"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false
+  },
+  {
+    "projectId": "FL-12089:local:john-claxton-ramp",
+    "countyID": "FL-12089",
+    "title": "John Claxton Boat Ramp — Restroom and Patio",
+    "type": "Public Park Improvements",
+    "status": "Planned · county schedule published",
+    "plannedYear": "2026–2027",
+    "latitude": 30.578995,
+    "longitude": -81.587825,
+    "address": "85006 Faye Road, Yulee, FL",
+    "details": "Nassau County announced an approximately 850-square-foot restroom building and covered patio at the Wilson Neck boat ramp, including removal of the existing slab.",
+    "schedule": "The county scheduled work from September 2026 through April 2027. Physical progress has not been independently verified.",
+    "sourceURL": "https://www.thecountyinsider.com/home/wilson-neck-boat-ramp-improvements",
+    "locationPrecision": "estimated",
+    "locationSourceKind": "public_record",
+    "locationEstimateBasis": "The launch address and aerial imagery identify the public ramp property. The building footprint is approximate.",
+    "locationReviewedAt": "2027-01-01T16:09:35+00:00",
+    "locationEvidenceURLs": [
+      "https://www.thecountyinsider.com/home/wilson-neck-boat-ramp-improvements"
+    ],
+    "locationSourceRef": "Nassau County public project notice",
+    "buyerCategories": [
+      "community",
+      "construction"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false
+  },
+  {
+    "projectId": "FL-12089:local:walkover-103",
+    "countyID": "FL-12089",
+    "title": "Peters Point Beach Walkover 103 Repairs",
+    "type": "Public Park Repairs",
+    "status": "Planned · temporary closure announced",
+    "plannedYear": "2027",
+    "latitude": 30.599677,
+    "longitude": -81.443707,
+    "address": "4600 Peters Point Road, Fernandina Beach, FL",
+    "details": "Nassau County announced repairs and a temporary closure of beach walkover 103 at Peters Point Beachfront Park. The notice applies to this walkover.",
+    "schedule": "Scheduled to start January 4, 2027 and last approximately two weeks. Reopening has not been verified.",
+    "sourceURL": "https://www.thecountyinsider.com/home/beach-walkover-103-closing-for-repairs",
+    "locationPrecision": "estimated",
+    "locationSourceKind": "public_record",
+    "locationEstimateBasis": "Park address near the beach access paths. The marker represents the park rather than an individual boardwalk entrance.",
+    "locationReviewedAt": "2027-01-01T16:09:35+00:00",
+    "locationEvidenceURLs": [
+      "https://www.thecountyinsider.com/home/beach-walkover-103-closing-for-repairs"
+    ],
+    "locationSourceRef": "Nassau County public project notice",
+    "buyerCategories": [
+      "community"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false,
+    "projectedStartDate": "2027-01-04"
+  },
+  {
+    "projectId": "FL-12089:local:amelia-trail-5",
+    "countyID": "FL-12089",
+    "title": "Amelia Island Trail Phase 5 — Feasibility Study",
+    "type": "Shared-Use Path",
+    "status": "Pre-Planning · recommended route under study",
+    "plannedYear": "Not provided",
+    "latitude": 30.636618,
+    "longitude": -81.467987,
+    "address": "Friendly Road at Bonnieview Road, Fernandina Beach, FL",
+    "details": "The county study recommends a shared-use path along Friendly and Bonnieview roads toward Sadler Road. Alternatives remain under review. Funding, easements and railroad coordination are unresolved.",
+    "schedule": "The county published its preferred alternative December 8, 2026. Design and construction dates are unknown.",
+    "sourceURL": "https://www.thecountyinsider.com/home/public-meeting-held-for-amelia-island-trail-phase-5",
+    "locationPrecision": "estimated",
+    "locationSourceKind": "public_record",
+    "locationEstimateBasis": "Intersection of two streets named in the recommended alternative. This identifies the study area only.",
+    "locationReviewedAt": "2027-01-01T16:09:35+00:00",
+    "locationEvidenceURLs": [
+      "https://www.thecountyinsider.com/home/public-meeting-held-for-amelia-island-trail-phase-5"
+    ],
+    "locationSourceRef": "Nassau County public project notice",
+    "buyerCategories": [
+      "roads",
+      "community"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false,
+    "projectHorizon": "future"
+  },
+  {
+    "projectId": "FL-12089:local:jea-bill-howard",
+    "countyID": "FL-12089",
+    "title": "Yulee Water Main — Bill Howard Way",
+    "type": "Water Utility Extension",
+    "status": "Planned · utility schedule published",
+    "plannedYear": "2026–2027",
+    "latitude": 30.610234,
+    "longitude": -81.628906,
+    "address": "Bill Howard Way at Robert E. Williams Road, Yulee, FL",
+    "details": "JEA announced about 4,400 feet of new 16-inch drinking water main along parts of Robert E. Williams Road, Bill Howard Way and William Burgess Boulevard.",
+    "schedule": "Work was scheduled from November 2026 through December 2027. Current progress is unverified.",
+    "sourceURL": "https://www.thecountyinsider.com/home/jea-announces-water-improvement-project",
+    "locationPrecision": "estimated",
+    "locationSourceKind": "public_record",
+    "locationEstimateBasis": "Mapped intersection of two streets in the published work corridor. The pin does not identify an underground pipe location.",
+    "locationReviewedAt": "2027-01-01T16:09:35+00:00",
+    "locationEvidenceURLs": [
+      "https://www.thecountyinsider.com/home/jea-announces-water-improvement-project"
+    ],
+    "locationSourceRef": "Nassau County public project notice",
+    "buyerCategories": [
+      "utilities"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false
+  },
+  {
+    "projectId": "FL-12035:local:bings-landing-basin",
+    "countyID": "FL-12035",
+    "title": "Bing’s Landing Boat Basin Dredging",
+    "type": "Public Park Improvements",
+    "status": "Planned · dredging schedule announced",
+    "plannedYear": "2026–2027",
+    "latitude": 29.61525,
+    "longitude": -81.2043,
+    "address": "5862 N Ocean Shore Boulevard, Palm Coast, FL",
+    "details": "Flagler County announced dredging of the public boat basin and a temporary launch closure. Check current park notices before using the ramp.",
+    "schedule": "The county anticipated about six weeks of work starting December 1, 2026, with completion in January 2027. Reopening is unverified.",
+    "sourceURL": "https://www.flaglercounty.gov/Things-to-Do/Find-a-Park/Bings-Landing",
+    "locationPrecision": "estimated",
+    "locationSourceKind": "public_record",
+    "locationEstimateBasis": "Approximate basin at the park identified using the county address and aerial imagery.",
+    "locationReviewedAt": "2027-01-01T16:09:35+00:00",
+    "locationEvidenceURLs": [
+      "https://www.flaglercounty.gov/Things-to-Do/Find-a-Park/Bings-Landing"
+    ],
+    "locationSourceRef": "Flagler County park listing",
+    "buyerCategories": [
+      "community"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false
+  },
+  {
+    "projectId": "FL-12035:local:kraken-manufacturing",
+    "countyID": "FL-12035",
+    "title": "Kraken Technology Group — Manufacturing Expansion",
+    "type": "Commercial Building",
+    "status": "Planned · production expansion announced",
+    "plannedYear": "2027",
+    "latitude": 29.495479,
+    "longitude": -81.149646,
+    "address": "1958 Unsinkable Street, Flagler Beach, FL",
+    "details": "Kraken announced a manufacturing facility at the former Brunswick waterfront site. The county reports plans for additional hiring and investment at the existing facility.",
+    "schedule": "Announced December 21, 2026. Expansion plans extend into 2027. No separate construction start has been verified.",
+    "sourceURL": "https://www.flaglercounty.gov/News-articles/26-12-21-KRAKEN",
+    "locationPrecision": "estimated",
+    "locationSourceKind": "public_record",
+    "locationEstimateBasis": "Site address published by Flagler County. The pin represents the industrial property.",
+    "locationReviewedAt": "2027-01-01T16:09:35+00:00",
+    "locationEvidenceURLs": [
+      "https://www.flaglercounty.gov/News-articles/26-12-21-KRAKEN"
+    ],
+    "locationSourceRef": "Flagler County economic development announcement",
+    "buyerCategories": [
+      "businesses"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false
+  },
+  {
+    "projectId": "FL-12035:local:matanzas-loop",
+    "countyID": "FL-12035",
+    "title": "Matanzas Loop Road and Railway Overpass",
+    "type": "Road Project",
+    "status": "Planned · groundbreaking announced",
+    "plannedYear": "Not provided",
+    "latitude": 29.6032,
+    "longitude": -81.28555,
+    "address": "Parkgate Boulevard west of US 1, Palm Coast, FL",
+    "details": "Palm Coast plans a new multilane road west of US 1 and a bridge across the Florida East Coast Railway. The city reported a groundbreaking for the project.",
+    "schedule": "Groundbreaking held May 14, 2026. The ceremony does not establish the current construction phase or opening date.",
+    "sourceURL": "https://www.palmcoast.gov/pcprogress/roadway-projects/matanzas-loop-road",
+    "locationPrecision": "estimated",
+    "locationSourceKind": "public_record",
+    "locationEstimateBasis": "Parkgate Boulevard approach west of the US 1 roundabout, matched against aerial imagery. This marker identifies the project area only, not the rail crossing or bridge footprint.",
+    "locationReviewedAt": "2027-01-01T16:09:35+00:00",
+    "locationEvidenceURLs": [
+      "https://www.palmcoast.gov/pcprogress/roadway-projects/matanzas-loop-road",
+      "https://www.palmcoast.gov/Events/Home/Details?slug=matanzas-loop-road-groundbreaking"
+    ],
+    "locationSourceRef": "Palm Coast project and groundbreaking notices",
+    "buyerCategories": [
+      "roads"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false,
+    "projectHorizon": "planned"
+  },
+  {
+    "projectId": "FL-12003:local:macclenny-27-01-take5",
+    "countyID": "FL-12003",
+    "title": "Take 5 Oil Change — South Sixth Street",
+    "type": "Commercial Building",
+    "status": "Proposed",
+    "plannedYear": "Not provided",
+    "latitude": 30.262308,
+    "longitude": -82.122418,
+    "address": "South Sixth Street between Industrial Way and George Hodges Road, Macclenny, FL",
+    "details": "A preliminary development plan proposes a drive-through oil change facility on about 0.32 acres east of South Sixth Street. The city listed a preliminary development order as Resolution 27-01.",
+    "schedule": "Hearing advertised for October 13, 2026. Final outcome and construction dates have not been verified.",
+    "sourceURL": "https://www.cityofmacclenny.com/AgendaCenter/ViewFile/Agenda/_10132026-14",
+    "locationPrecision": "estimated",
+    "locationSourceKind": "public_record",
+    "locationEstimateBasis": "Estimated from the street segment, side of road and parcel size in the public notice. The exact parcel is unconfirmed.",
+    "locationReviewedAt": "2027-01-01T16:11:00+00:00",
+    "locationEvidenceURLs": [
+      "https://www.cityofmacclenny.com/AgendaCenter/ViewFile/Agenda/_10132026-14",
+      "https://bakercountypress.com/2026/09/10-1-2026-public-notices/"
+    ],
+    "locationSourceRef": "Macclenny City Council Resolution 27-01 and October 1 hearing notice",
+    "buyerCategories": [
+      "businesses"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false
   }
 ]

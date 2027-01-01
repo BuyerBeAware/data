@@ -3,7 +3,9 @@
     "https://www.bakercountyfl.org/purchasing.php",
     "https://www.bakercountyfl.org/board/",
     "https://www.bakercountyfl.org/board/agenda/CountyCommission_3172026_1.pdf",
-    "https://bakercountypress.com/category/legals/"
+    "https://bakercountypress.com/category/legals/",
+    "https://bakercountypress.com/wp-json/wp/v2/media?mime_type=application/pdf&per_page=100&_fields=date,source_url",
+    "https://www.cityofmacclenny.com/AgendaCenter"
   ],
   "Clay": [
     "https://www.claycountygov.com/government/purchasing/formal-bid-solicitations",
@@ -22,11 +24,27 @@
     "https://procurement.opengov.com/portal/flaglercounty",
     "https://www.flaglercounty.gov/Government/Board-of-County-Commissioners/Meetings-Agendas-Summaries/BOCC-Agendas",
     "https://flaglercofl.portal.civicclerk.com/",
-    "https://flaglerclerk.gov/records/board-records/"
+    "https://flaglerclerk.gov/records/board-records/",
+    "https://www.palmcoast.gov/procurement",
+    "https://www.bunnellcity.us/bids",
+    "https://www.palmcoast.gov/pcprogress/roadway-projects",
+    "https://www.flaglercounty.gov/News",
+    "https://www.flaglercounty.gov/Things-to-Do/Find-a-Park/Bings-Landing",
+    "https://www.palmcoast.gov/pcprogress/stormwater-projects",
+    "https://www.palmcoast.gov/pcprogress/fire-projects",
+    "https://www.palmcoast.gov/pcprogress/park-projects",
+    "https://www.palmcoast.gov/pcprogress/utility-projects",
+    "https://www.palmcoast.gov/pcprogress/public-works-projects"
   ],
   "Nassau": [
     "https://www.nassaucountyfl.com/301/RFP-RFQ-and-Bid-Lists-Document",
-    "https://pbsystem.planetbids.com/portal/49083/bo/bo-search"
+    "https://pbsystem.planetbids.com/portal/49083/bo/bo-search",
+    "https://www.nassaucountyfl.com/CivicAlerts.aspx",
+    "https://www.thecountyinsider.com/home/category/capital-projects",
+    "https://www.thecountyinsider.com/home/category/public-works",
+    "https://www.thecountyinsider.com/home/category/recreation",
+    "https://www.thecountyinsider.com/home/category/public-works/3",
+    "https://www.thecountyinsider.com/home/category/recreation/2"
   ],
   "Putnam": [
     "https://apps.putnam-fl.com/bocc/callForBidsViewer/"

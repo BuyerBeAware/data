@@ -3,6 +3,7 @@
 import argparse
 import xml.etree.ElementTree as ET
 from zoneinfo import ZoneInfo
+from bba_local_notices import PRESS, notice_documents, local_items, agenda_links, document_signals
 from bba_planning_review import EARLY_TOPICS, categories
 import json
 import re
@@ -157,7 +158,8 @@ def scan(url, html, firms):
         [(node.get_text(" ", strip=True), None) for node in soup.select(
             "article p, p, li, h1, h2, h3, a[href], tr:not(:has(td.number))"
         ) if not node.find_parent("tr")])
-    board_links = board_documents(url, soup)
+    board_links = board_documents(url, soup) + agenda_links(url, soup)
+    local = local_items(url, soup, datetime.now(EASTERN))
     dated_awards = award_rows(soup)
     visible_text = " ".join(soup.stripped_strings)
     mentions = firm_mentions(visible_text, firms)
@@ -175,7 +177,8 @@ def scan(url, html, firms):
         board_cues = []
     return {
         "source": url,
-        "status": "leads_found" if early or rows or links or mentions or dated_awards or board_cues or board_links else "no_extractable_leads",
+        "status": "leads_found" if local or early or rows or links or mentions or dated_awards or board_cues or board_links else "no_extractable_leads",
+        "local_projects_for_review": local,
         "solicitation_rows": rows,
         "pre_planning_for_review": early,
         "dated_award_rows": dated_awards,
@@ -368,15 +371,38 @@ def baker_notice_index(firms):
             "notice_issues_for_review": issues}
 
 
+def local_download(url):
+    if urlsplit(url).hostname not in ("bakercountypress.com", "www.flaglercounty.gov"):
+        return download(url)
+    with requests.get(url, timeout=(8, 20), stream=True) as response:
+        response.raise_for_status()
+        data = bytearray()
+        for block in response.iter_content(65536):
+            data.extend(block)
+            if len(data) > 12_000_000:
+                raise ValueError("local notice over size limit")
+        return bytes(data), response.url
+
+
 def collect(url, firms):
     try:
+        if url == PRESS:
+            raw, _ = local_download(url)
+            links = notice_documents(json.loads(raw), datetime.now(EASTERN))
+            return dict(source=url, status="leads_found" if links else "no_extractable_leads",
+                        document_reviews=[collect(link, firms) for link in links])
         if url == BAKER_LEGALS:
             return baker_notice_index(firms)
         if url == CLAY_PORTAL:
             return clay_board_archive(firms)
         if url == FLAGLER_PORTAL:
             return flagler_board_index()
-        raw, resolved = download(url)
+        raw, resolved = local_download(url)
+        if raw.startswith(b"%PDF") and urlsplit(url).hostname in ("bakercountypress.com", "www.cityofmacclenny.com"):
+            text, pages = pdf_text(raw)
+            signals = document_signals(text)
+            return dict(source=resolved, pages=pages, status="leads_found" if signals["topics"] else "manual_review",
+                        planning_for_review=signals, firm_mentions_for_review=firm_mentions(text, firms))
         result = scan_pdf(resolved, raw, firms) if raw.startswith(b"%PDF") else scan(resolved, raw, firms)
         if links := result.get("board_document_urls"):
             result["board_document_reviews"] = [collect(link, firms) for link in links]

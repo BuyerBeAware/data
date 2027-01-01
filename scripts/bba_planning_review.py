@@ -18,12 +18,12 @@ CHECKS = ['verify current solicitation, amendments and closing time, site versus
 
 def categories(text):
     rules = {
-        'plans': r'rezon|land use|zoning map|planned unit development',
-        'roads': r'road widening|turn lane|intersection|traffic signal|crosswalk|sidewalk',
+        'plans': r'special use|rezon|land use|zoning map|planned unit development',
+        'roads': r'road (?:reconstruction|construction)|roundabout|shared.use path|road widening|turn lane|intersection|traffic signal|crosswalk|sidewalk',
         'homes': r'apartment|subdivision|townho|residential|single.family|dwelling',
-        'businesses': r'concession|bait (?:shop|shack)|commercial|retail|warehouse|restaurant|office|tavern|hotel|bakery|self.storage|event venue',
-        'community': r'boat ramp|athletic complex|government complex|school|museum|\bpark\b|library|hospital|community center|amphitheat',
-        'utilities': r'stormwater|sewer|drainage|water reclamation|water treatment|utility|substation',
+        'businesses': r'manufacturing|concession|bait (?:shop|shack)|commercial|retail|warehouse|restaurant|office|tavern|hotel|bakery|self.storage|event venue',
+        'community': r'beach walkover|boat ramp|athletic complex|government complex|school|museum|\bpark\b|library|hospital|community center|amphitheat',
+        'utilities': r'water (?:main|improvement)|communications? tower|stormwater|sewer|drainage|water reclamation|water treatment|utility|substation',
         'property': r'setback|dock|\btrees?\b|canopy|pool|accessory|fence|variance|retaining wall',
     }
     if re.search(r"veteran.s services.*office renovation", text, re.I):
