@@ -61554,5 +61554,39 @@
     "coordinateVerification": "official_project_area_estimate",
     "reviewOnly": false,
     "publicationAllowed": true
+  },
+  {
+    "title": "St. Augustine Bayfront Seawall Replacement",
+    "type": "Road Project",
+    "status": "Under Construction",
+    "plannedYear": "2026–2027",
+    "latitude": 29.8948,
+    "longitude": -81.31082,
+    "details": "FDOT is replacing the seawall and rebuilding the waterfront promenade along State Road A1A between the Bridge of Lions and Charlotte Street. The $19.9 million project includes a 3.5-foot coquina concrete barrier and rebuilt timber pergolas. Watch for pedestrian detours as crews work north from the bridge.",
+    "schedule": "FDOT lists June 15, 2026 as the project start and expects completion in fall 2027.",
+    "projectId": "fdot-428271-2",
+    "countyID": "FL-12109",
+    "address": "A1A, Bridge of Lions to Charlotte Street, St. Augustine, FL 32084",
+    "projectAliases": [
+      "S Castillo Dr",
+      "South Castillo Drive",
+      "Avenida Menendez",
+      "Bayfront seawall",
+      "SR A1A",
+      "428271-2",
+      "T2A53"
+    ],
+    "sourceURL": "https://nflroads.com/ProjectDetails?p=5612",
+    "locationSourceKind": "FDOT project limits and Esri World Imagery",
+    "locationSourceRef": "https://gis.fdot.gov/arcgis/rest/services/Active_Construction_Projects/MapServer/1/query?where=Item%3D%27428271%27%20AND%20ItemSeg%3D%272%27&outFields=FinProjNum,Description,Vendor,StartDate,EstEndDate,ContractId&outSR=4326&f=pjson",
+    "locationPrecision": "estimated",
+    "locationEstimateBasis": "Representative point on the waterfront promenade between the Bridge of Lions and Charlotte Street. The marker does not identify the current work front.",
+    "locationEvidenceURLs": [
+      "https://nflroads.com/ProjectDetails?p=5612",
+      "https://www.arcgis.com/home/webmap/viewer.html?center=-81.31082,29.89480&level=18&basemap=satellite"
+    ],
+    "locationReviewedAt": "2027-01-01T13:31:49Z",
+    "reviewOnly": false,
+    "publicationAllowed": true
   }
 ]
