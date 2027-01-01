@@ -41,6 +41,9 @@ def run(county, out, state):
     outages=[source for source in report['coverage'] if source['status']=='source_outage']
     if outages: report['status']='partial_coverage'
     datasets.write(out/(county['id']+'.review.json'),report)
+    from bba_planning_review import review
+    datasets.write(out/(county['id']+'.planning-review.json'),
+                   review(report['records'] + report.get('leads', []), json.loads(PRODUCTION.read_text()), county['id']))
     scope=scope_for(county)
     if scope:
         datasets.write(out/(county['id']+'.geographic-coverage.review.json'),

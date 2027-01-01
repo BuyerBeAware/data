@@ -1,8 +1,9 @@
 """Phase-specific filing evidence. No inferred geography, physical work dates or feed writes."""
 import re
 from urllib.parse import urlsplit
+from bba_planning_review import CHECKS, TOPICS
 
-INACTIVE={'denied','void','withdrawn','cancelled','expired','revoked'}
+INACTIVE={'denied','void','withdrawn','cancelled','canceled','expired','revoked'}
 NUMBER=re.compile(r'\b(?:[A-Z]{1,4})-\d{2}-\d{6}\.\d{3}\b')
 
 def followup_task(county,row):
@@ -14,8 +15,8 @@ def followup_task(county,row):
     terms=list(dict.fromkeys(str(v).replace('"','')[:150] for v in values if v))[:12]
     return {'recordID':row['id'],'countyID':county['id'],'exactIdentity':identity,
       'queries':[f'"{county["name"]}" "{term}" {topic}' for term in terms for topic in
-        ('permit civil site clearing stormwater environmental water management','staff report parcel site plan amendment','construction start opening completion')],
-      'requiredEvidence':['Same county, exact record and phase; name/address matches are candidates only',
+        ('permit civil site clearing stormwater environmental water management','staff report parcel site plan amendment','construction start opening completion', *TOPICS)],
+      'requiredEvidence':[*CHECKS,'Same county, exact record and phase; name/address matches are candidates only',
         'Follow explicit linked applications, civil plans, parcel IDs, alternate addresses and owner entities',
         'Separate sitework, lagoon/building, utilities and parent zoning; one denied application does not retire another active phase',
         'Record issued, review, hearing, approval and target dates as different event types; issued permit is not physical commencement',

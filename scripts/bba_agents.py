@@ -95,12 +95,13 @@ def long_range_review():
 def news_sources():
     """Google News RSS provides leads only, not geographic proof."""
     from xml.etree import ElementTree as ET
+    from bba_planning_review import TOPICS
     leads = []
     tasks = timing_followup_tasks(ROOT) + long_range_review()['search_tasks']
     registry=json.loads((ROOT/'config/project-evidence.json').read_text())
     tasks = [{'query':'\"'+alias+'\" Florida development approval construction'} for entry in registry['projects'] for alias in entry['aliases']] + tasks
     research_queries = [t['query'] for t in tasks[:14] if isinstance(t.get('query'), str)]
-    for query in list(dict.fromkeys(NEWS_QUERIES + research_queries)):
+    for query in list(dict.fromkeys(NEWS_QUERIES + ['Northeast Florida '+topic for topic in TOPICS] + research_queries)):
         url = 'https://news.google.com/rss/search?q=' + quote(query) + '&hl=en-US&gl=US&ceid=US:en'
         xml = fetch(url)
         if not xml:

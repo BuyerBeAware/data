@@ -7,6 +7,7 @@ from pathlib import Path
 from urllib.parse import urlencode
 import xml.etree.ElementTree as ET
 import requests
+from bba_planning_review import TOPICS
 
 ROOT=Path(__file__).resolve().parents[1]
 
@@ -18,11 +19,17 @@ def queries(rows, registry, limit=12):
             query='"'+alias+'" Florida development approval construction'
             if query not in seen:tasks.append(dict(projectIDs=item['projectIDs'],query=query));seen.add(query)
     # Prioritize a deterministic daily slice; do not search every project on every run.
-    eligible=sorted([r for r in rows if r.get('projectHorizon')=='unknown' and len(r.get('title',''))>5],key=lambda r:r['projectId'])
+    eligible=sorted([r for r in rows if (r.get('projectHorizon')=='unknown' or r.get('buyerCategories')) and len(r.get('title',''))>5],key=lambda r:r['projectId'])
     if eligible:
         start=(datetime.now(timezone.utc).date().toordinal()*max(1,limit-len(tasks)))%len(eligible)
         for r in (eligible[start:]+eligible[:start])[:max(0,limit-len(tasks))]:
-            tasks.append(dict(projectIDs=[r['projectId']],query='"'+r['title']+'" Florida project permit planning'))
+            if r.get('buyerCategories'):
+                term = r['projectId'].split(':')[-1] if ':PZB' in r['projectId'] else r['title']
+                topic = TOPICS[datetime.now(timezone.utc).date().toordinal() % len(TOPICS)]
+                query = f'"{term}" Florida {topic}'
+            else:
+                query = '"'+r['title']+'" Florida project permit planning'
+            tasks.append(dict(projectIDs=[r['projectId']],query=query))
     return tasks[:limit]
 
 
@@ -30,7 +37,10 @@ def run(root=ROOT, get=requests.get):
     root=Path(root);feed=json.loads((root/'feeds/beta-v2.json').read_text())
     registry=json.loads((root/'config/project-evidence.json').read_text())
     report=dict(checkedAt=datetime.now(timezone.utc).isoformat(),reviewOnly=True,publicationAllowed=False,leads=[],queries=[],errors=[])
-    for task in queries(feed['projects'],registry):
+    rows = {r['projectId']:r for r in feed['projects']}
+    if (root/'projects.json').exists():
+        rows.update({r['projectId']:r for r in json.loads((root/'projects.json').read_text()) if r.get('buyerCategories')})
+    for task in queries(list(rows.values()),registry):
         url='https://news.google.com/rss/search?'+urlencode(dict(q=task['query'],hl='en-US',gl='US',ceid='US:en'))
         report['queries'].append(task)
         try:

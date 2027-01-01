@@ -9,6 +9,7 @@ from urllib.parse import urljoin, urlsplit
 from bs4 import BeautifulSoup
 from pypdf import PdfReader
 
+from bba_planning_review import review, TOPICS
 from bba_county_discovery import ROOT, session, rss_leads
 
 BOARD = re.compile(r'planning.{0,12}zoning|historic architectural|corridor review|development review', re.I)
@@ -48,7 +49,11 @@ def civicclerk_links(client, config, year):
             for item in event.get('publishedFiles', []):
                 if item['type'] == 'Agenda':
                     url = base + f"/Meetings/GetMeetingFileStream(fileId={item['fileId']},plainText=false)"
-                    links.append((url, event['eventDate'] + ' ' + event['categoryName']))
+                    minutes = next((f['fileId'] for f in event.get('publishedFiles', []) if f['type'] == 'Minutes'), None)
+                    label = event['eventDate'] + ' ' + event['categoryName']
+                    if minutes:
+                        label += ' | ' + base + f"/Meetings/GetMeetingFileStream(fileId={minutes},plainText=false)"
+                    links.append((url, label))
         if not data['hasMore']:
             return links
         cursor = data['items'][-1]['id']
@@ -110,18 +115,23 @@ def run(city, client, feed, year):
         report['agenda_index_status'] = 'unavailable: ' + str(exc)[:250]
         links = []
     if city.get('civicclerk'):
-        try:
-            current_links = civicclerk_links(client, city['civicclerk'], year)
-            report['civicclerk_status'] = 'listing retrieved'
-            links = current_links + links
-        except Exception as exc:
-            report['civicclerk_status'] = 'failed: ' + str(exc)[:250]
-    for url, label in links[:24]:
+        report['civicclerk_years'] = {}
+        for cycle in (year, year - 1):
+            try:
+                current_links = civicclerk_links(client, city['civicclerk'], cycle)
+                report['civicclerk_years'][cycle] = 'listing retrieved'
+                links.extend(current_links)
+            except Exception as exc:
+                report['civicclerk_years'][cycle] = 'failed: ' + str(exc)[:250]
+    for url, label in dict(links).items():
         try:
             response = client.get(url, timeout=35)
             response.raise_for_status()
             text = extract_document(response)
+            label, _, minutes_url = label.partition(' | https://')
             records = cases(text, url, city, label)
+            for record in records:
+                record['minutes_url'] = 'https://' + minutes_url if minutes_url else None
             report['documents'].append({'url': url, 'meeting': label, 'case_count': len(records), 'status': 'read' if text.strip() else 'no extractable text'})
             report['cases'].extend(records)
             for term in city['lead_terms']:
@@ -133,7 +143,7 @@ def run(city, client, feed, year):
     report['indexed_leads'] = []
     report['index_checks'] = []
     for domain in city.get('search_domains', []):
-        for topic in ['planning zoning development permits', *city['lead_terms']]:
+        for topic in ['planning zoning development permits', *TOPICS, *city['lead_terms']]:
             query = f'site:{domain} "{city["name"]}" {topic}'
             try:
                 leads = rss_leads(client, {'id': city['county_id']}, query, 'municipal-index')
@@ -146,7 +156,7 @@ def run(city, client, feed, year):
         row['possible_beta_matches'] = [
             p.get('projectId') for p in feed if any(key and key in normalized(str(p.get('projectId','')) + ' ' + p.get('title','')) for key in keys)
         ]
-    report['agenda_documents_deferred'] = max(0, len(links)-24)
+    report['agenda_documents_deferred'] = 0
     return report
 
 
@@ -159,6 +169,7 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     for city in config:
         report = run(city, client, feed, now.year)
+        report['planning_review'] = review(report['cases'], json.loads((ROOT/'projects.json').read_text()), city['id'])
         (out/(city['id']+'.json')).write_text(json.dumps(report, indent=2)+'\n')
         print(city['name'], len(report['documents']), 'documents,', len(report['cases']), 'cases,', len(report['lead_matches']), 'lead matches', flush=True)
 

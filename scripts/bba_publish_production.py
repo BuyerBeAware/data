@@ -1,5 +1,6 @@
 """Publish source-linked project locations from the vetted project feed."""
 import argparse
+from bba_display_policy import disposition, exclusions, reason
 import datetime as dt
 import json
 import math
@@ -19,7 +20,7 @@ HOSTS = {
 }
 INACTIVE = re.compile(r"^(?:(?:county )?(?:permit|application)|agency record|plan|project|approval)?\s*(?:withdrawn|denied|rejected|cancelled|canceled|abandoned|voided?|revoked|expired|superseded|terminated|completed)\b")
 PUBLIC_FIELDS = set("""
-projectId countyID title type status plannedYear address parcelNumber latitude longitude
+projectId countyID title type status buyerCategories plannedYear address parcelNumber latitude longitude
 details schedule sourceURL locationSourceKind locationSourceRef locationPrecision
 locationEstimateBasis locationEvidenceURLs locationReviewedAt coordinateVerification
 evidenceConfidence projectHorizon applicationType relatedApplicationIDs projectAliases
@@ -62,7 +63,7 @@ def ready(row):
     county = row.get("countyID") or "FL-12109"
     if county not in BOUNDS or not all(row.get(key) for key in ("title", "type", "status", "sourceURL")):
         return False
-    if any(INACTIVE.match(str(row.get(key) or "").lower().strip()) for key in ("status", "constructionStatus")):
+    if reason(row, []) or any(INACTIVE.match(str(row.get(key) or "").lower().strip()) for key in ("status", "constructionStatus")):
         return False
     lat, lon = row.get("latitude"), row.get("longitude")
     south, north, west, east = BOUNDS[county]
@@ -124,6 +125,11 @@ def main():
     if len(existing) != len(current):
         raise ValueError("Duplicate IDs in production")
     retired = {row["projectId"] for row in feed.get("displayExclusions", [])}
+    retired.update(row["projectId"] for row in exclusions())
+    # Remove only sourced retirements and explicit dispositions, never a missing snapshot.
+    retained = [p for p in current if p["projectId"] not in retired and not any(
+        disposition(p.get(field)) for field in ("status", "constructionStatus", "applicationDisposition", "applicationStatus"))]
+    removed = len(current) - len(retained)
     features = {}
     if args.legacy_gis:
         for feature in json.loads(args.legacy_gis.read_text())["features"]:
@@ -140,14 +146,14 @@ def main():
         public = {key: value for key, value in row.items() if key in PUBLIC_FIELDS}
         public.update(reviewOnly=False, publicationAllowed=True)
         additions.append(public)
-    published = current + additions
+    published = retained + additions
     confirmations = json.loads(args.confirmed_tenants.read_text()) if args.confirmed_tenants.exists() else []
     enriched = apply_confirmed_tenants(published, confirmations)
     from bba_road_alignment import apply_clay_alignments
     route_updates = apply_clay_alignments(published, checked_at)
-    if args.write and (additions or enriched or route_updates):
+    if args.write and (removed or additions or enriched or route_updates):
         args.production.write_text(json.dumps(published, ensure_ascii=False, indent=2) + "\n")
-    print(json.dumps({"retained": len(current), "added": len(additions), "tenantAliasesUpdated": enriched, "roadAlignmentsAdded": route_updates, "held": held}, indent=2))
+    print(json.dumps({"retained": len(retained), "removed": removed, "added": len(additions), "tenantAliasesUpdated": enriched, "roadAlignmentsAdded": route_updates, "held": held}, indent=2))
 
 
 if __name__ == "__main__":
