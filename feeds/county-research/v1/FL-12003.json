@@ -3,80 +3,10 @@
   "audience": "bba-county-research-v1",
   "countyID": "FL-12003",
   "countyName": "Baker County",
-  "generatedAt": "2026-12-31T21:00:36.169103+00:00",
+  "generatedAt": "2027-01-01T21:26:59.786587+00:00",
   "coverageComplete": false,
   "mapPublicationAllowed": false,
   "records": [
-    {
-      "id": "FL-12003:sjrwmd:112677:12",
-      "county_id": "FL-12003",
-      "state": "FL",
-      "title": "Plant-AS Phase 1",
-      "description": "Application milestones do not establish physical construction or completion.",
-      "status": "Pending",
-      "source_urls": [
-        "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=112677&seqNo=12"
-      ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
-      "record_number": "112677/12",
-      "record_type": "sjrwmd-erp",
-      "authority": "St. Johns River Water Management District",
-      "applicationNumber": "IND-003-112677-12",
-      "applicationEvents": [
-        {
-          "kind": "application_received",
-          "date": "2025-06-24",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=112677&seqNo=12",
-          "physicalWorkDate": false
-        }
-      ],
-      "sourceUpdatedAt": "2026-12-10",
-      "sourceStatusCurrent": false,
-      "activeListObserved": false,
-      "permitStage": "In Routing (Craig McCammon)",
-      "coordinates": null,
-      "physicalWorkStatus": "unknown",
-      "physicalWorkDates": null,
-      "publication_eligible": false
-    },
-    {
-      "id": "FL-12003:sjrwmd:114589:3",
-      "county_id": "FL-12003",
-      "state": "FL",
-      "title": "Barber Pointe Subdivision",
-      "description": "Application milestones do not establish physical construction or completion.",
-      "status": "Issued",
-      "source_urls": [
-        "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=114589&seqNo=3"
-      ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
-      "record_number": "114589/3",
-      "record_type": "sjrwmd-erp",
-      "authority": "St. Johns River Water Management District",
-      "applicationNumber": "IND-003-114589-3",
-      "applicationEvents": [
-        {
-          "kind": "application_received",
-          "date": "2025-08-13",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=114589&seqNo=3",
-          "physicalWorkDate": false
-        },
-        {
-          "kind": "permit_decision",
-          "date": "2025-11-06",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=114589&seqNo=3",
-          "physicalWorkDate": false
-        }
-      ],
-      "sourceUpdatedAt": "2026-12-10",
-      "sourceStatusCurrent": false,
-      "activeListObserved": false,
-      "permitStage": "Compliance",
-      "coordinates": null,
-      "physicalWorkStatus": "unknown",
-      "physicalWorkDates": null,
-      "publication_eligible": false
-    },
     {
       "id": "FL-12003:sjrwmd:131729:1",
       "county_id": "FL-12003",
@@ -87,7 +17,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=131729&seqNo=1"
       ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
+      "checked_at": "2027-01-01T21:26:59.786587+00:00",
       "record_number": "131729/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -125,7 +55,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=132484&seqNo=1"
       ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
+      "checked_at": "2027-01-01T21:26:59.786587+00:00",
       "record_number": "132484/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -163,7 +93,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=135830&seqNo=1"
       ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
+      "checked_at": "2027-01-01T21:26:59.786587+00:00",
       "record_number": "135830/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -201,7 +131,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=135982&seqNo=1"
       ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
+      "checked_at": "2027-01-01T21:26:59.786587+00:00",
       "record_number": "135982/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -239,7 +169,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=139868&seqNo=1"
       ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
+      "checked_at": "2027-01-01T21:26:59.786587+00:00",
       "record_number": "139868/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -277,7 +207,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=140146&seqNo=1"
       ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
+      "checked_at": "2027-01-01T21:26:59.786587+00:00",
       "record_number": "140146/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -315,7 +245,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=151212&seqNo=1"
       ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
+      "checked_at": "2027-01-01T21:26:59.786587+00:00",
       "record_number": "151212/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -353,7 +283,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=151213&seqNo=1"
       ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
+      "checked_at": "2027-01-01T21:26:59.786587+00:00",
       "record_number": "151213/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -382,44 +312,6 @@
       "publication_eligible": false
     },
     {
-      "id": "FL-12003:sjrwmd:151487:2",
-      "county_id": "FL-12003",
-      "state": "FL",
-      "title": "Lakes at Woodlawn (Transfer)",
-      "description": "Application milestones do not establish physical construction or completion.",
-      "status": "Issued",
-      "source_urls": [
-        "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=151487&seqNo=2"
-      ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
-      "record_number": "151487/2",
-      "record_type": "sjrwmd-erp",
-      "authority": "St. Johns River Water Management District",
-      "applicationNumber": "IND-003-151487-2",
-      "applicationEvents": [
-        {
-          "kind": "application_received",
-          "date": "2025-01-24",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=151487&seqNo=2",
-          "physicalWorkDate": false
-        },
-        {
-          "kind": "permit_decision",
-          "date": "2025-01-28",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=151487&seqNo=2",
-          "physicalWorkDate": false
-        }
-      ],
-      "sourceUpdatedAt": "2026-12-10",
-      "sourceStatusCurrent": false,
-      "activeListObserved": false,
-      "permitStage": "Compliance",
-      "coordinates": null,
-      "physicalWorkStatus": "unknown",
-      "physicalWorkDates": null,
-      "publication_eligible": false
-    },
-    {
       "id": "FL-12003:sjrwmd:154916:1",
       "county_id": "FL-12003",
       "state": "FL",
@@ -429,7 +321,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=154916&seqNo=1"
       ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
+      "checked_at": "2027-01-01T21:26:59.786587+00:00",
       "record_number": "154916/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -458,44 +350,6 @@
       "publication_eligible": false
     },
     {
-      "id": "FL-12003:sjrwmd:155016:4",
-      "county_id": "FL-12003",
-      "state": "FL",
-      "title": "Island Oaks Premier RV Park - Phase 1 Revisions",
-      "description": "Application milestones do not establish physical construction or completion.",
-      "status": "Issued",
-      "source_urls": [
-        "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=155016&seqNo=4"
-      ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
-      "record_number": "155016/4",
-      "record_type": "sjrwmd-erp",
-      "authority": "St. Johns River Water Management District",
-      "applicationNumber": "IND-003-155016-4",
-      "applicationEvents": [
-        {
-          "kind": "application_received",
-          "date": "2025-01-03",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=155016&seqNo=4",
-          "physicalWorkDate": false
-        },
-        {
-          "kind": "permit_decision",
-          "date": "2025-01-31",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=155016&seqNo=4",
-          "physicalWorkDate": false
-        }
-      ],
-      "sourceUpdatedAt": "2026-12-10",
-      "sourceStatusCurrent": false,
-      "activeListObserved": false,
-      "permitStage": "Compliance",
-      "coordinates": null,
-      "physicalWorkStatus": "unknown",
-      "physicalWorkDates": null,
-      "publication_eligible": false
-    },
-    {
       "id": "FL-12003:sjrwmd:162639:1",
       "county_id": "FL-12003",
       "state": "FL",
@@ -505,7 +359,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=162639&seqNo=1"
       ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
+      "checked_at": "2027-01-01T21:26:59.786587+00:00",
       "record_number": "162639/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -534,120 +388,6 @@
       "publication_eligible": false
     },
     {
-      "id": "FL-12003:sjrwmd:162639:3",
-      "county_id": "FL-12003",
-      "state": "FL",
-      "title": "George Taber Memorial Park at Fire Rescue Station 50",
-      "description": "Application milestones do not establish physical construction or completion.",
-      "status": "Issued",
-      "source_urls": [
-        "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=162639&seqNo=3"
-      ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
-      "record_number": "162639/3",
-      "record_type": "sjrwmd-erp",
-      "authority": "St. Johns River Water Management District",
-      "applicationNumber": "IND-003-162639-3",
-      "applicationEvents": [
-        {
-          "kind": "application_received",
-          "date": "2025-09-23",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=162639&seqNo=3",
-          "physicalWorkDate": false
-        },
-        {
-          "kind": "permit_decision",
-          "date": "2025-10-21",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=162639&seqNo=3",
-          "physicalWorkDate": false
-        }
-      ],
-      "sourceUpdatedAt": "2026-12-10",
-      "sourceStatusCurrent": false,
-      "activeListObserved": false,
-      "permitStage": "Compliance",
-      "coordinates": null,
-      "physicalWorkStatus": "unknown",
-      "physicalWorkDates": null,
-      "publication_eligible": false
-    },
-    {
-      "id": "FL-12003:sjrwmd:172480:4",
-      "county_id": "FL-12003",
-      "state": "FL",
-      "title": "S2A Modular (Transfer)",
-      "description": "Application milestones do not establish physical construction or completion.",
-      "status": "Issued",
-      "source_urls": [
-        "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=172480&seqNo=4"
-      ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
-      "record_number": "172480/4",
-      "record_type": "sjrwmd-erp",
-      "authority": "St. Johns River Water Management District",
-      "applicationNumber": "IND-003-172480-4",
-      "applicationEvents": [
-        {
-          "kind": "application_received",
-          "date": "2025-08-06",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=172480&seqNo=4",
-          "physicalWorkDate": false
-        },
-        {
-          "kind": "permit_decision",
-          "date": "2025-08-12",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=172480&seqNo=4",
-          "physicalWorkDate": false
-        }
-      ],
-      "sourceUpdatedAt": "2026-12-10",
-      "sourceStatusCurrent": false,
-      "activeListObserved": false,
-      "permitStage": "Compliance",
-      "coordinates": null,
-      "physicalWorkStatus": "unknown",
-      "physicalWorkDates": null,
-      "publication_eligible": false
-    },
-    {
-      "id": "FL-12003:sjrwmd:172480:5",
-      "county_id": "FL-12003",
-      "state": "FL",
-      "title": "S2A Modular (Mass Grading)(Transfer)",
-      "description": "Application milestones do not establish physical construction or completion.",
-      "status": "Issued",
-      "source_urls": [
-        "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=172480&seqNo=5"
-      ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
-      "record_number": "172480/5",
-      "record_type": "sjrwmd-erp",
-      "authority": "St. Johns River Water Management District",
-      "applicationNumber": "IND-003-172480-5",
-      "applicationEvents": [
-        {
-          "kind": "application_received",
-          "date": "2025-08-06",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=172480&seqNo=5",
-          "physicalWorkDate": false
-        },
-        {
-          "kind": "permit_decision",
-          "date": "2025-08-12",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=172480&seqNo=5",
-          "physicalWorkDate": false
-        }
-      ],
-      "sourceUpdatedAt": "2026-12-10",
-      "sourceStatusCurrent": false,
-      "activeListObserved": false,
-      "permitStage": "Compliance",
-      "coordinates": null,
-      "physicalWorkStatus": "unknown",
-      "physicalWorkDates": null,
-      "publication_eligible": false
-    },
-    {
       "id": "FL-12003:sjrwmd:178848:1",
       "county_id": "FL-12003",
       "state": "FL",
@@ -657,7 +397,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=178848&seqNo=1"
       ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
+      "checked_at": "2027-01-01T21:26:59.786587+00:00",
       "record_number": "178848/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -695,7 +435,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=179542&seqNo=1"
       ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
+      "checked_at": "2027-01-01T21:26:59.786587+00:00",
       "record_number": "179542/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -733,7 +473,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=192234&seqNo=1"
       ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
+      "checked_at": "2027-01-01T21:26:59.786587+00:00",
       "record_number": "192234/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -762,44 +502,6 @@
       "publication_eligible": false
     },
     {
-      "id": "FL-12003:sjrwmd:217762:2",
-      "county_id": "FL-12003",
-      "state": "FL",
-      "title": "Sadie Pines",
-      "description": "Application milestones do not establish physical construction or completion.",
-      "status": "Issued",
-      "source_urls": [
-        "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=217762&seqNo=2"
-      ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
-      "record_number": "217762/2",
-      "record_type": "sjrwmd-erp",
-      "authority": "St. Johns River Water Management District",
-      "applicationNumber": "IND-003-217762-2",
-      "applicationEvents": [
-        {
-          "kind": "application_received",
-          "date": "2025-03-26",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=217762&seqNo=2",
-          "physicalWorkDate": false
-        },
-        {
-          "kind": "permit_decision",
-          "date": "2025-07-22",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=217762&seqNo=2",
-          "physicalWorkDate": false
-        }
-      ],
-      "sourceUpdatedAt": "2026-12-10",
-      "sourceStatusCurrent": false,
-      "activeListObserved": false,
-      "permitStage": "Compliance",
-      "coordinates": null,
-      "physicalWorkStatus": "unknown",
-      "physicalWorkDates": null,
-      "publication_eligible": false
-    },
-    {
       "id": "FL-12003:sjrwmd:228134:3",
       "county_id": "FL-12003",
       "state": "FL",
@@ -809,7 +511,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=228134&seqNo=3"
       ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
+      "checked_at": "2027-01-01T21:26:59.786587+00:00",
       "record_number": "228134/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -832,146 +534,6 @@
       "publication_eligible": false
     },
     {
-      "id": "FL-12003:sjrwmd:231066:3",
-      "county_id": "FL-12003",
-      "state": "FL",
-      "title": "Baker County Hwy 90 Industrial Park",
-      "description": "Application milestones do not establish physical construction or completion.",
-      "status": "Pending",
-      "source_urls": [
-        "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=231066&seqNo=3"
-      ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
-      "record_number": "231066/3",
-      "record_type": "sjrwmd-erp",
-      "authority": "St. Johns River Water Management District",
-      "applicationNumber": "FWD-003-231066-3",
-      "applicationEvents": [
-        {
-          "kind": "application_received",
-          "date": "2025-01-31",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=231066&seqNo=3",
-          "physicalWorkDate": false
-        }
-      ],
-      "sourceUpdatedAt": "2026-12-10",
-      "sourceStatusCurrent": false,
-      "activeListObserved": false,
-      "permitStage": "Review",
-      "coordinates": null,
-      "physicalWorkStatus": "unknown",
-      "physicalWorkDates": null,
-      "publication_eligible": false
-    },
-    {
-      "id": "FL-12003:sjrwmd:231066:4",
-      "county_id": "FL-12003",
-      "state": "FL",
-      "title": "Enterprise East Industrial Park",
-      "description": "Application milestones do not establish physical construction or completion.",
-      "status": "Pending",
-      "source_urls": [
-        "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=231066&seqNo=4"
-      ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
-      "record_number": "231066/4",
-      "record_type": "sjrwmd-erp",
-      "authority": "St. Johns River Water Management District",
-      "applicationNumber": "IND-003-231066-4",
-      "applicationEvents": [
-        {
-          "kind": "application_received",
-          "date": "2025-12-04",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=231066&seqNo=4",
-          "physicalWorkDate": false
-        }
-      ],
-      "sourceUpdatedAt": "2026-12-10",
-      "sourceStatusCurrent": false,
-      "activeListObserved": false,
-      "permitStage": "Review",
-      "coordinates": null,
-      "physicalWorkStatus": "unknown",
-      "physicalWorkDates": null,
-      "publication_eligible": false
-    },
-    {
-      "id": "FL-12003:sjrwmd:233058:1",
-      "county_id": "FL-12003",
-      "state": "FL",
-      "title": "Baker County High School - Drop Off Loop",
-      "description": "Application milestones do not establish physical construction or completion.",
-      "status": "Issued",
-      "source_urls": [
-        "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=233058&seqNo=1"
-      ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
-      "record_number": "233058/1",
-      "record_type": "sjrwmd-erp",
-      "authority": "St. Johns River Water Management District",
-      "applicationNumber": "IND-003-233058-1",
-      "applicationEvents": [
-        {
-          "kind": "application_received",
-          "date": "2025-03-14",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=233058&seqNo=1",
-          "physicalWorkDate": false
-        },
-        {
-          "kind": "permit_decision",
-          "date": "2025-07-22",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=233058&seqNo=1",
-          "physicalWorkDate": false
-        }
-      ],
-      "sourceUpdatedAt": "2026-12-10",
-      "sourceStatusCurrent": false,
-      "activeListObserved": false,
-      "permitStage": "Compliance",
-      "coordinates": null,
-      "physicalWorkStatus": "unknown",
-      "physicalWorkDates": null,
-      "publication_eligible": false
-    },
-    {
-      "id": "FL-12003:sjrwmd:23510:2",
-      "county_id": "FL-12003",
-      "state": "FL",
-      "title": "King Manor",
-      "description": "Application milestones do not establish physical construction or completion.",
-      "status": "Issued",
-      "source_urls": [
-        "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=23510&seqNo=2"
-      ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
-      "record_number": "23510/2",
-      "record_type": "sjrwmd-erp",
-      "authority": "St. Johns River Water Management District",
-      "applicationNumber": "IND-003-23510-2",
-      "applicationEvents": [
-        {
-          "kind": "application_received",
-          "date": "2025-06-26",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=23510&seqNo=2",
-          "physicalWorkDate": false
-        },
-        {
-          "kind": "permit_decision",
-          "date": "2026-09-28",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=23510&seqNo=2",
-          "physicalWorkDate": false
-        }
-      ],
-      "sourceUpdatedAt": "2026-12-10",
-      "sourceStatusCurrent": false,
-      "activeListObserved": false,
-      "permitStage": "Compliance",
-      "coordinates": null,
-      "physicalWorkStatus": "unknown",
-      "physicalWorkDates": null,
-      "publication_eligible": false
-    },
-    {
       "id": "FL-12003:sjrwmd:238107:3",
       "county_id": "FL-12003",
       "state": "FL",
@@ -981,7 +543,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=238107&seqNo=3"
       ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
+      "checked_at": "2027-01-01T21:26:59.786587+00:00",
       "record_number": "238107/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1010,44 +572,6 @@
       "publication_eligible": false
     },
     {
-      "id": "FL-12003:sjrwmd:241842:1",
-      "county_id": "FL-12003",
-      "state": "FL",
-      "title": "All-In-Storage North #2",
-      "description": "Application milestones do not establish physical construction or completion.",
-      "status": "Issued",
-      "source_urls": [
-        "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=241842&seqNo=1"
-      ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
-      "record_number": "241842/1",
-      "record_type": "sjrwmd-erp",
-      "authority": "St. Johns River Water Management District",
-      "applicationNumber": "IND-003-241842-1",
-      "applicationEvents": [
-        {
-          "kind": "application_received",
-          "date": "2025-09-22",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=241842&seqNo=1",
-          "physicalWorkDate": false
-        },
-        {
-          "kind": "permit_decision",
-          "date": "2025-10-15",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=241842&seqNo=1",
-          "physicalWorkDate": false
-        }
-      ],
-      "sourceUpdatedAt": "2026-12-10",
-      "sourceStatusCurrent": false,
-      "activeListObserved": false,
-      "permitStage": "Compliance",
-      "coordinates": null,
-      "physicalWorkStatus": "unknown",
-      "physicalWorkDates": null,
-      "publication_eligible": false
-    },
-    {
       "id": "FL-12003:sjrwmd:246926:2",
       "county_id": "FL-12003",
       "state": "FL",
@@ -1057,7 +581,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=246926&seqNo=2"
       ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
+      "checked_at": "2027-01-01T21:26:59.786587+00:00",
       "record_number": "246926/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1095,7 +619,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=250646&seqNo=1"
       ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
+      "checked_at": "2027-01-01T21:26:59.786587+00:00",
       "record_number": "250646/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1133,7 +657,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=252778&seqNo=1"
       ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
+      "checked_at": "2027-01-01T21:26:59.786587+00:00",
       "record_number": "252778/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1171,7 +695,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=252778&seqNo=2"
       ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
+      "checked_at": "2027-01-01T21:26:59.786587+00:00",
       "record_number": "252778/2",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1203,7 +727,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=257686&seqNo=1"
       ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
+      "checked_at": "2027-01-01T21:26:59.786587+00:00",
       "record_number": "257686/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1235,7 +759,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=258746&seqNo=1"
       ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
+      "checked_at": "2027-01-01T21:26:59.786587+00:00",
       "record_number": "258746/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1267,7 +791,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=259705&seqNo=1"
       ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
+      "checked_at": "2027-01-01T21:26:59.786587+00:00",
       "record_number": "259705/1",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1299,7 +823,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=31725&seqNo=3"
       ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
+      "checked_at": "2027-01-01T21:26:59.786587+00:00",
       "record_number": "31725/3",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1337,7 +861,7 @@
       "source_urls": [
         "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=31731&seqNo=6"
       ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
+      "checked_at": "2027-01-01T21:26:59.786587+00:00",
       "record_number": "31731/6",
       "record_type": "sjrwmd-erp",
       "authority": "St. Johns River Water Management District",
@@ -1358,44 +882,6 @@
       "physicalWorkStatus": "unknown",
       "physicalWorkDates": null,
       "publication_eligible": false
-    },
-    {
-      "id": "FL-12003:sjrwmd:98767:4",
-      "county_id": "FL-12003",
-      "state": "FL",
-      "title": "Creekwood",
-      "description": "Application milestones do not establish physical construction or completion.",
-      "status": "Issued",
-      "source_urls": [
-        "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=98767&seqNo=4"
-      ],
-      "checked_at": "2026-12-31T21:00:36.169103+00:00",
-      "record_number": "98767/4",
-      "record_type": "sjrwmd-erp",
-      "authority": "St. Johns River Water Management District",
-      "applicationNumber": "IND-003-98767-4",
-      "applicationEvents": [
-        {
-          "kind": "application_received",
-          "date": "2025-12-01",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=98767&seqNo=4",
-          "physicalWorkDate": false
-        },
-        {
-          "kind": "permit_decision",
-          "date": "2026-08-03",
-          "sourceURL": "https://permitting.sjrwmd.com/ep/#/prmtInfo?offclId=98767&seqNo=4",
-          "physicalWorkDate": false
-        }
-      ],
-      "sourceUpdatedAt": "2026-12-10",
-      "sourceStatusCurrent": false,
-      "activeListObserved": false,
-      "permitStage": "Compliance",
-      "coordinates": null,
-      "physicalWorkStatus": "unknown",
-      "physicalWorkDates": null,
-      "publication_eligible": false
     }
   ],
   "sources": [
@@ -1407,6 +893,26 @@
       "source": "https://www.bakercountyfl.org/communitydevelopment.php",
       "status": "failed",
       "error": "403 Client Error: Forbidden for url: https://www.bakercountyfl.org/communitydevelopment.php"
+    },
+    {
+      "source": "official-or-developer-lead",
+      "status": "search_index_only"
+    },
+    {
+      "source": "official-or-developer-lead",
+      "status": "search_index_only"
+    },
+    {
+      "source": "official-or-developer-lead",
+      "status": "search_index_only"
+    },
+    {
+      "source": "official-or-developer-lead",
+      "status": "search_index_only"
+    },
+    {
+      "source": "official-or-developer-lead",
+      "status": "search_index_only"
     },
     {
       "source": "news",
@@ -1512,13 +1018,13 @@
       "source": "sjrwmd-erp",
       "status": "snapshot_checked",
       "sourceURL": "https://services.arcgis.com/s8wtJX9suxFen6TA/arcgis/rest/services/Environmental_Resource_Permit_ERP/FeatureServer/0",
-      "checkedAt": "2026-12-31T21:00:36.169103+00:00",
+      "checkedAt": "2027-01-01T21:26:59.786587+00:00",
       "sourceUpdatedAt": "2026-12-10",
-      "sourceAgeDays": 21.0,
-      "sourceSHA256": "8bea8c64b6418e3190843041ab7fe07d2a7caec2ed0649a6b7b79b7e6de07639",
-      "records": 38,
-      "withheld": 26,
-      "where": "COUNTY='Baker' AND (RECV_DT >= DATE '2025-01-01' OR EDIT_DATE >= DATE '2025-01-01')",
+      "sourceAgeDays": 22.0,
+      "sourceSHA256": "65637543d22e30915a225339d6fec8e78a334a808fd034af692f63d40556fa71",
+      "records": 24,
+      "withheld": 10,
+      "where": "COUNTY='Baker' AND (RECV_DT >= DATE '2026-01-01' OR EDIT_DATE >= DATE '2026-01-01')",
       "coverageComplete": false,
       "scope": "Recent received/edited environmental permits in SJRWMD source only; not building permits, physical work or complete western Baker coverage",
       "attempts": 1
@@ -1530,70 +1036,6 @@
     "Private community groups inaccessible"
   ],
   "withheld": [
-    {
-      "id": "FL-12003:sjrwmd:231066:1",
-      "reason": "Administrative closure requires current project-status review"
-    },
-    {
-      "id": "FL-12003:sjrwmd:230946:1",
-      "reason": "Administrative closure requires current project-status review"
-    },
-    {
-      "id": "FL-12003:sjrwmd:231189:1",
-      "reason": "Administrative closure requires current project-status review"
-    },
-    {
-      "id": "FL-12003:sjrwmd:233224:1",
-      "reason": "Administrative closure requires current project-status review"
-    },
-    {
-      "id": "FL-12003:sjrwmd:234709:1",
-      "reason": "Administrative closure requires current project-status review"
-    },
-    {
-      "id": "FL-12003:sjrwmd:237774:1",
-      "reason": "Administrative closure requires current project-status review"
-    },
-    {
-      "id": "FL-12003:sjrwmd:238107:1",
-      "reason": "Administrative closure requires current project-status review"
-    },
-    {
-      "id": "FL-12003:sjrwmd:239496:1",
-      "reason": "Administrative closure requires current project-status review"
-    },
-    {
-      "id": "FL-12003:sjrwmd:238107:2",
-      "reason": "Administrative closure requires current project-status review"
-    },
-    {
-      "id": "FL-12003:sjrwmd:241077:1",
-      "reason": "Administrative closure requires current project-status review"
-    },
-    {
-      "id": "FL-12003:sjrwmd:243156:1",
-      "reason": "Administrative closure requires current project-status review"
-    },
-    {
-      "id": "FL-12003:sjrwmd:237774:2",
-      "reason": "Administrative closure requires current project-status review"
-    },
-    {
-      "id": "FL-12003:sjrwmd:244131:1",
-      "reason": "Administrative closure requires current project-status review"
-    },
-    {
-      "id": "FL-12003:sjrwmd:244132:1",
-      "reason": "Administrative closure requires current project-status review"
-    },
-    {
-      "id": "FL-12003:sjrwmd:245064:1",
-      "reason": "Administrative closure requires current project-status review"
-    },
-    {
-      "id": "FL-12003:sjrwmd:245720:1",
-      "reason": "Administrative closure requires current project-status review"
-    },
     {
       "id": "FL-12003:sjrwmd:246926:1",
       "reason": "Administrative closure requires current project-status review"
@@ -1636,5 +1078,5 @@
     }
   ],
   "notice": "Research inputs only. No new verified pins, construction dates or complete county coverage asserted. Stale snapshots require current source confirmation.",
-  "revision": "8fde2a3d40a7012bb5c3bc98b7ce850be5e7af7b3571041455dc453b8d142a9a"
+  "revision": "64d38c39a3696d5a5eaca28a3fb31e1a7405b7d32b9f14b5776ee781335673bb"
 }
