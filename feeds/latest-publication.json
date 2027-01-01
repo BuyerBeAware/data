@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T18:02:28.059207+00:00",
-  "revision": "9fd03320817a3016928c592134801d100471616567444c98764cb7291668de33",
+  "generatedAt": "2027-01-01T18:26:02.821063+00:00",
+  "revision": "5c457710859098bb020e8be8d4b2a9c2e3c9c01b7e850f611c880302846b1ae3",
   "count": 1036,
   "changes": {
     "added": 78,
@@ -84,10 +84,6 @@
         "reason": "Existing coordinate changed; location review required"
       },
       {
-        "id": "SJC-BP-12612965",
-        "reason": "Existing coordinate changed; location review required"
-      },
-      {
         "id": "SJC-BP-12612685",
         "reason": "Existing coordinate changed; location review required"
       },
@@ -129,7 +125,7 @@
         "projectId": "SUPMAJ2026000013",
         "disposition": "denied",
         "sourceURL": "https://sjcfl.maps.arcgis.com/apps/instant/basic/index.html?appid=3fb1ca4c55be457bb294678067b8c9e6&find=SUPMAJ+2026-013",
-        "checkedAt": "2026-12-31T18:02:49.043889+00:00"
+        "checkedAt": "2027-01-01T18:26:23.086630+00:00"
       },
       {
         "projectId": "NZVAR2022000008",
@@ -4486,7 +4482,7 @@
     ],
     "skipped": [
       {
-        "object_id": 240246,
+        "object_id": 240143,
         "reason": "identical duplicate application row merged"
       }
     ]
