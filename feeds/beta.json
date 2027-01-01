@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "audience": "bba-beta",
-  "generatedAt": "2027-01-01T18:26:02.821063+00:00",
-  "revision": "5c457710859098bb020e8be8d4b2a9c2e3c9c01b7e850f611c880302846b1ae3",
+  "generatedAt": "2027-01-01T20:53:18.652761+00:00",
+  "revision": "e2ce40637177a460313db14d2a04fc0a1c0a38fc5d5dd81ca1c641cf6d0a21d5",
   "counties": [
     "FL-12109",
     "FL-12035"
@@ -11788,7 +11788,14 @@
       "projectHorizon": "unknown",
       "locationSourceRef": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?objectIds=17&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&outSR=4326&f=pjson",
       "agencyProjectPhase": "Not provided",
-      "agencyPhaseStatus": "Not provided"
+      "agencyPhaseStatus": "Not provided",
+      "researchContext": "Timing verification: 2027-01-01 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2027-01-01T20:53:18.168933+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-capital:d2dede89-549f-468d-b864-5df651fdcfd6:20",
@@ -12029,7 +12036,14 @@
       "projectHorizon": "unknown",
       "locationSourceRef": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?objectIds=144&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&outSR=4326&f=pjson",
       "agencyProjectPhase": "Complete",
-      "agencyPhaseStatus": "Complete"
+      "agencyPhaseStatus": "Complete",
+      "researchContext": "Timing verification: 2027-01-01 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2027-01-01T20:53:18.168933+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-capital:7fa45cc0-2c50-4732-80fc-5e17811223fd:145",
@@ -12337,7 +12351,14 @@
       "projectHorizon": "unknown",
       "locationSourceRef": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?objectIds=169&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&outSR=4326&f=pjson",
       "agencyProjectPhase": "Complete",
-      "agencyPhaseStatus": "Complete"
+      "agencyPhaseStatus": "Complete",
+      "researchContext": "Timing verification: 2027-01-01 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2027-01-01T20:53:18.168933+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-capital:16b7b2bb-d175-4882-96a9-3e5d2e9f1acb:170",
@@ -12402,7 +12423,14 @@
       "projectHorizon": "unknown",
       "locationSourceRef": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?objectIds=173&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&outSR=4326&f=pjson",
       "agencyProjectPhase": "Complete",
-      "agencyPhaseStatus": "Complete"
+      "agencyPhaseStatus": "Complete",
+      "researchContext": "Timing verification: 2027-01-01 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2027-01-01T20:53:18.168933+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-capital:f7f50356-6e72-4d55-a654-75746c6b4640:175",
@@ -12715,7 +12743,14 @@
       "projectHorizon": "unknown",
       "locationSourceRef": "https://services1.arcgis.com/tpnsCwhQRDqwL3mq/arcgis/rest/services/InfrastructureProjects_v1_allfundedprojects/FeatureServer/0/query?objectIds=209&outFields=OBJECTID%2CGlobalID%2Cprojid%2Cprojname%2Cprojdesc%2Cprojtype%2Cprojstatus%2Cprojphase%2Cphasestatus%2Cfiscalyr%2Cplanstart%2Cplanend%2Cactstart%2Cactend%2Cpublicnotice%2Cprojupdate%2Cfunded&outSR=4326&f=pjson",
       "agencyProjectPhase": "Complete",
-      "agencyPhaseStatus": "Not provided"
+      "agencyPhaseStatus": "Not provided",
+      "researchContext": "Timing verification: 2027-01-01 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2027-01-01T20:53:18.168933+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-capital:ecfa6fb6-0d43-473a-af6f-1111168381d1:219",
@@ -13389,7 +13424,14 @@
       "agencyPhaseStatus": "In Progress",
       "timingEvidenceConflicts": [
         "Complete phase conflicts with ongoing phase status"
-      ]
+      ],
+      "researchContext": "Timing verification: 2027-01-01 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2027-01-01T20:53:18.168933+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-capital:3b270432-c071-45c2-8e36-53e1428d2112:326",
@@ -13496,7 +13538,14 @@
       "agencyPhaseStatus": "In Progress",
       "timingEvidenceConflicts": [
         "Complete phase conflicts with ongoing phase status"
-      ]
+      ],
+      "researchContext": "Timing verification: 2027-01-01 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2027-01-01T20:53:18.168933+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-capital:49304a98-65b1-4160-a53a-e7de23b95d9b:359",
@@ -15124,7 +15173,14 @@
       "agencyPhaseStatus": "Complete",
       "timingEvidenceConflicts": [
         "Invalid dedicated project date"
-      ]
+      ],
+      "researchContext": "Timing verification: 2027-01-01 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2027-01-01T20:53:18.168933+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "projectId": "FL-12035:palm-coast-capital:87940302-85c1-4978-b0b5-0bf23e406a6c:487",
@@ -28004,7 +28060,14 @@
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12509472&PopUp=1",
           "checkedAt": "2026-12-11T03:44:22.583900+00:00"
         }
-      ]
+      ],
+      "researchContext": "Timing verification: 2027-01-01 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2027-01-01T20:53:18.168933+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "Eve Partners",
@@ -28089,7 +28152,14 @@
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12509064&PopUp=1",
           "checkedAt": "2026-12-11T03:44:22.583900+00:00"
         }
-      ]
+      ],
+      "researchContext": "Timing verification: 2027-01-01 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2027-01-01T20:53:18.168933+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "DWG Clubhouse/Fitness Ctr/Mail Room",
@@ -28818,7 +28888,14 @@
           "sourceURL": "https://webapp.sjcfl.us/WATSWebX/Permit/BLPermit.aspx?PermitNo=12509386&PopUp=1",
           "checkedAt": "2026-12-11T03:44:22.583900+00:00"
         }
-      ]
+      ],
+      "researchContext": "Timing verification: 2027-01-01 — Construction timing still needs verification. Planning events are separate from construction schedules.",
+      "timingVerificationSummary": {
+        "state": "awaiting_ai_research",
+        "checkedAt": "2027-01-01T20:53:18.168933+00:00",
+        "acceptedWorkClaims": 0,
+        "conflicts": []
+      }
     },
     {
       "title": "SHANTI KAVA",
