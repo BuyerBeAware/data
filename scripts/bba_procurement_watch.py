@@ -1,6 +1,9 @@
 """Collect public procurement leads without inferring firm roles or map locations."""
 
 import argparse
+import xml.etree.ElementTree as ET
+from zoneinfo import ZoneInfo
+from bba_planning_review import EARLY_TOPICS, categories
 import json
 import re
 from datetime import datetime, timezone
@@ -9,7 +12,7 @@ from urllib.parse import urljoin, urlsplit
 
 import requests
 from bs4 import BeautifulSoup
-from pypdf.errors import PyPdfError
+from pypdf.errors import DependencyError, PyPdfError
 
 from bba_infrastructure_lifecycle import SOURCES, award_rows, download
 from bba_long_range_sources import pdf_text
@@ -24,7 +27,7 @@ EVIDENCE = {
     "recommended_selection": r"intent to award|intended award|rank order|recommendation of award|request to award|award recommendation",
     "award": r"notice of award|award notice|awarded to|approval of award",
     "contract": r"executed contract|notice to proceed",
-    "solicitation": r"advertisement for bid|invitation to bid|\bbid no\.|request for (?:qualifications|proposals)|\b(?:RFQ|RFP|ITB)\b",
+    "solicitation": r"accepting (?:bids|proposals)|lease and operate|concession(?:aire| stand| agreement)|pre[- ]proposal|advertisement for bid|invitation to bid|\bbid no\.|request for (?:qualifications|proposals)|\b(?:RFQ|RFP|ITB)\b",
 }
 
 
@@ -42,6 +45,87 @@ def board_documents(url, soup):
         ):
             links.setdefault(target, None)
     return list(links)[:3]
+
+
+def early_leads(items, now=None):
+    """Queue site leads only. Procurement stages never prove work or an award."""
+    now = now or datetime.now(timezone.utc)
+    found = {}
+    for title, due in items:
+        title = " ".join(title.split())
+        if title == "RFP, RFQ and Bid Lists Document" or not 12 <= len(title) <= 600 or re.search(
+            r"\b(withdrawn|denied|cancell?ed|expired|closed|awarded|terminated|rejected)\b", title, re.I
+        ):
+            continue
+        if not due and not (re.search(EVIDENCE["solicitation"], title, re.I)
+                            or re.search(r"\b(pre[- ]bid|operator sought|lease opportunity)\b", title, re.I)):
+            continue
+        if due:
+            try:
+                end = datetime.strptime(due, "%m-%d-%Y %I:%M %p").replace(tzinfo=ZoneInfo("America/New_York"))
+            except ValueError:
+                continue
+            if end <= now:
+                continue
+        found[title] = dict(title=title, response_due_local=due, categoryHints=categories(title),
+                            stageHint="Pre-Planning", publicationAllowed=False)
+    return list(found.values())
+
+
+INDEX = "https://www.floridabids.org/data/bids.json"
+EASTERN = ZoneInfo("America/New_York")
+
+
+def indexed_bids(county, data, now):
+    """Secondary index of public portals. Keep source failures visible and require primary review."""
+    matches = [s for s in data["meta"]["sources"] if s.get("county") == county]
+    coverage = [{"agency": s.get("agency"), "status": s.get("status")} for s in matches]
+    items = []
+    for row in data["bids"]:
+        if row.get("county") != county or row.get("status") not in ("Open", "Active"):
+            continue
+        due = row.get("due") or ""
+        title = row.get("title") or ""
+        if not due or re.search(r"\b(withdrawn|denied|cancell?ed|expired|closed|awarded)\b", title, re.I):
+            continue
+        try:
+            cutoff = datetime.fromisoformat(due.replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if len(due) == 10:
+            if cutoff.date() < now.astimezone(EASTERN).date():
+                continue
+        elif (cutoff if cutoff.tzinfo else cutoff.replace(tzinfo=EASTERN)) <= now:
+            continue
+        url = row.get("bid_url") or ""
+        if not url.startswith("https://"):
+            continue
+        items.append(dict(title=title, source=url, reference=row.get("number"), due=due,
+                          categoryHints=categories(title), publicationAllowed=False))
+    return dict(source=INDEX, updated=data["meta"].get("updated_iso"), coverage=coverage,
+                status="review" if items else "no_extractable_leads", notices=items)
+
+
+def index_review(county):
+    try:
+        raw, _ = download(INDEX)
+        return indexed_bids(county, json.loads(raw), datetime.now(timezone.utc))
+    except (requests.RequestException, ValueError, KeyError, TypeError, TimeoutError) as exc:
+        return dict(source=INDEX, status="source_unavailable", error=type(exc).__name__)
+
+
+def early_news(county):
+    from bba_county_discovery import rss_leads
+    results = []
+    with requests.Session() as session:
+        for topic in EARLY_TOPICS:
+            query = f'"{county} County" Florida {topic} when:45d'
+            try:
+                rows = rss_leads(session, {"id": county}, query, "news")
+                results.extend(r for r in rows if early_leads([(r["title"], None)]))
+            except (requests.RequestException, ET.ParseError, ValueError) as exc:
+                results.append(dict(query=query, status="source_unavailable", error=type(exc).__name__))
+    return results
 
 
 def scan(url, html, firms):
@@ -68,6 +152,11 @@ def scan(url, html, firms):
         if types:
             links[target, title] = {"title": title, "url": target, "document_types": types}
 
+    early = early_leads(
+        [(r["title"], r["response_due_local"]) for r in rows] +
+        [(node.get_text(" ", strip=True), None) for node in soup.select(
+            "article p, p, li, h1, h2, h3, a[href], tr:not(:has(td.number))"
+        ) if not node.find_parent("tr")])
     board_links = board_documents(url, soup)
     dated_awards = award_rows(soup)
     visible_text = " ".join(soup.stripped_strings)
@@ -86,8 +175,9 @@ def scan(url, html, firms):
         board_cues = []
     return {
         "source": url,
-        "status": "leads_found" if rows or links or mentions or dated_awards or board_cues or board_links else "no_extractable_leads",
+        "status": "leads_found" if early or rows or links or mentions or dated_awards or board_cues or board_links else "no_extractable_leads",
         "solicitation_rows": rows,
+        "pre_planning_for_review": early,
         "dated_award_rows": dated_awards,
         "evidence_links": list(links.values()),
         "firm_mentions_for_review": mentions,
@@ -129,6 +219,7 @@ def scan_pdf(url, raw, firms):
         "status": "leads_found" if items or mentions else "no_extractable_leads",
         "pages": pages,
         "board_items_for_review": items,
+        "pre_planning_for_review": early_leads((line, None) for line in text.splitlines()),
         "firm_mentions_for_review": mentions,
     }
 
@@ -292,7 +383,7 @@ def collect(url, firms):
         if url == PUTNAM:
             result["bardin_27_03"] = putnam_bardin(firms)
         return result
-    except (requests.RequestException, ValueError, TimeoutError, KeyError, PyPdfError) as error:
+    except (requests.RequestException, ValueError, TimeoutError, KeyError, PyPdfError, DependencyError) as error:
         return {"source": url, "status": "source_unavailable", "error": type(error).__name__}
 
 
@@ -307,6 +398,8 @@ def main():
         "county": args.county,
         "checked_at": datetime.now(timezone.utc).isoformat(),
         "review_only": True,
+        "bid_index_for_review": index_review(args.county),
+        "pre_planning_news_for_review": early_news(args.county),
         "sources": [collect(url, args.firm) for url in sources[args.county]],
     }
     regional_award_sources = dict.fromkeys(

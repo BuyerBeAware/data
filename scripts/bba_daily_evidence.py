@@ -9,7 +9,8 @@ from pypdf import PdfReader
 ROOT=Path(__file__).resolve().parents[1]
 FORECAST='https://www.jacksonville.gov/getContentAsset/0d0a9ad3-c799-41aa-b7cb-033c78708c71/135b97c9-84fa-4e82-b956-0fbccec4aa1f/PWEN-2026-Professional-Services-Forecast.pdf?language=en'
 WATCHES={'FL-12109':['https://www.sjcfl.us/active-bids/'],'FL-12031':['https://www.jacksonville.gov/departments/office-of-administrative-services/procurement/jacksonville-area-bidding-opportunities',FORECAST],'FL-12019':['https://www.claycountygov.com/government/purchasing/formal-bid-solicitations']}
-TOPICS=['construction bid solicitation award engineering design forecast','planning zoning staff report development agreement','developer builder site plan phase opening schedule']
+from bba_planning_review import EARLY_TOPICS
+TOPICS=[*EARLY_TOPICS,'construction bid solicitation award engineering design forecast','planning zoning staff report development agreement','developer builder site plan phase opening schedule']
 def stamp():return datetime.now(timezone.utc).isoformat()
 def digest(value):return hashlib.sha256(json.dumps(value,sort_keys=True,separators=(',',':')).encode()).hexdigest()
 def write(path,value):

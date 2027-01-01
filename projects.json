@@ -82389,5 +82389,217 @@
     "reviewOnly": false,
     "publicationAllowed": true,
     "applicationIssuedDate": "2026-06-29"
+  },
+  {
+    "projectId": "FL-12109:procurement:rfp-3221",
+    "countyID": "FL-12109",
+    "title": "Vilano Bait Shack — Operator Search",
+    "type": "Commercial Lease and Park Concession",
+    "status": "Pre-Planning · Lease proposals requested",
+    "plannedYear": "Not provided",
+    "latitude": 29.912613,
+    "longitude": -81.30934,
+    "address": "101 Vilano Causeway, St. Augustine, FL 32084",
+    "details": "St. Johns County is seeking an operator to lease and run the existing bait shop and concession stand at the Vilano Beach Boat Ramp. The notice does not establish an operator selection, new construction or an opening date.",
+    "schedule": "RFP 3221. Optional site visit January 6, 2027 at 10 a.m. Questions due January 8 at 2 p.m. Proposals due January 21 at 4 p.m. Eastern.",
+    "sourceURL": "https://www.demandstar.com/app/limited/bids/561285/details",
+    "locationPrecision": "estimated",
+    "locationSourceKind": "public_facility",
+    "locationEstimateBasis": "County address point at the boat ramp property. The pin represents the facility, not a surveyed shop footprint.",
+    "locationReviewedAt": "2027-01-01T15:44:34+00:00",
+    "locationEvidenceURLs": [
+      "https://www.demandstar.com/app/limited/bids/561285/details",
+      "https://www.sjcfl.us/boat-ramps/",
+      "https://www.sjcfl.us/active-bids/"
+    ],
+    "locationSourceRef": "St. Johns County Address Sites 104237",
+    "buyerCategories": [
+      "businesses",
+      "community"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false,
+    "opportunityClosesAt": "2027-01-21T21:00:00Z"
+  },
+  {
+    "projectId": "FL-12107:procurement:bid-27-04",
+    "countyID": "FL-12107",
+    "title": "Putnam County Veterans Services and IT Office Renovation",
+    "type": "Public Building Renovation",
+    "status": "Pre-Planning · Renovation bids requested",
+    "plannedYear": "Not provided",
+    "latitude": 29.640241,
+    "longitude": -81.657329,
+    "address": "2509 Crill Avenue, Palatka, FL 32177",
+    "details": "Putnam County is seeking bids to renovate 8,361 square feet at the government complex into separate Veterans Services and Information Technology suites. No work start has been verified.",
+    "schedule": "Bid 27-04. Addendum 2 lists questions due January 12, 2027 and bids due January 19, both at 2 p.m. Eastern.",
+    "sourceURL": "https://apps.putnam-fl.com/imagetmp/613233.pdf",
+    "locationPrecision": "estimated",
+    "locationSourceKind": "public_facility",
+    "locationEstimateBasis": "Government complex address in the bid specifications matched to the building using aerial imagery. The exact suites are approximate.",
+    "locationReviewedAt": "2027-01-01T15:44:34+00:00",
+    "locationEvidenceURLs": [
+      "https://apps.putnam-fl.com/imagetmp/613233.pdf",
+      "https://apps.putnam-fl.com/bocc/callForBidsViewer/",
+      "https://apps.putnam-fl.com/imagetmp/613918.pdf"
+    ],
+    "locationSourceRef": "Putnam County Bid 27-04, scope of work",
+    "buyerCategories": [
+      "community",
+      "construction"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false,
+    "opportunityClosesAt": "2027-01-19T19:00:00Z"
+  },
+  {
+    "projectId": "FL-12107:procurement:bid-27-08",
+    "countyID": "FL-12107",
+    "title": "West Putnam Athletic Complex — Field Lighting",
+    "type": "Park and Recreation Improvements",
+    "status": "Pre-Planning · Lighting bids requested",
+    "plannedYear": "Not provided",
+    "latitude": 29.65392,
+    "longitude": -81.89451,
+    "address": "127 SE 3rd Avenue, Interlachen, FL 32148",
+    "details": "Putnam County is seeking bids for LED sports lights on four fields, including new junction box connections and rewiring on existing poles. No installation date has been verified.",
+    "schedule": "Bid 27-08. Mandatory pre-bid meeting January 11, 2027 at 11 a.m. Bids due February 3 at 2 p.m. Eastern.",
+    "sourceURL": "https://apps.putnam-fl.com/imagetmp/613949.pdf",
+    "locationPrecision": "estimated",
+    "locationSourceKind": "public_facility",
+    "locationEstimateBasis": "Approximate center of the four diamonds visible in aerial imagery at the county park on SE 3rd Avenue.",
+    "locationReviewedAt": "2027-01-01T15:44:34+00:00",
+    "locationEvidenceURLs": [
+      "https://apps.putnam-fl.com/imagetmp/613949.pdf",
+      "https://apps.putnam-fl.com/bocc/callForBidsViewer/",
+      "https://www.putnam-fl.gov/departments/general-services/parks-recreation/county-parks/"
+    ],
+    "locationSourceRef": "Putnam County Bid 27-08, page 3",
+    "buyerCategories": [
+      "community"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false,
+    "opportunityClosesAt": "2027-02-03T19:00:00Z"
+  },
+  {
+    "projectId": "FL-12109:procurement:rfq-2987",
+    "countyID": "FL-12109",
+    "title": "Florida Museum of Black History — Site Planning",
+    "type": "Museum and Cultural Facility",
+    "status": "Pre-Planning · Planning qualifications requested",
+    "plannedYear": "Not provided",
+    "latitude": 29.87745,
+    "longitude": -81.36267,
+    "address": "Tocoi Road (CR 214), West Augustine, FL",
+    "details": "St. Johns County is seeking a team for feasibility studies and concept planning on the proposed museum site. Later design and construction services depend on further decisions and funding.",
+    "schedule": "RFQ 2987. Qualifications due January 21, 2027 at 4 p.m. Eastern. No construction or opening date has been verified.",
+    "sourceURL": "https://www.demandstar.com/app/limited/bids/560823/details",
+    "locationPrecision": "estimated",
+    "locationSourceKind": "public_facility",
+    "locationEstimateBasis": "Estimated point inside the parcel identified in the planning request. Building placement remains undecided.",
+    "locationReviewedAt": "2027-01-01T15:50:25+00:00",
+    "locationEvidenceURLs": [
+      "https://www.demandstar.com/app/limited/bids/560823/details",
+      "https://www.sjcfl.us/wp-content/uploads/2024/09/florida-museum-of-black-history.pdf",
+      "https://civiciq.com/public-rfp/st-johns-county-planning-design-and-construction-administration-services-rfq-2987-2026"
+    ],
+    "locationSourceRef": "St. Johns County GIS parcel 095830 0000",
+    "buyerCategories": [
+      "community"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false,
+    "opportunityClosesAt": "2027-01-21T21:00:00Z"
+  },
+  {
+    "projectId": "FL-12109:procurement:bid-3177",
+    "countyID": "FL-12109",
+    "title": "Northwest Water Treatment Plant — 12 MG Expansion",
+    "type": "Water Utility Expansion",
+    "status": "Pre-Planning · Expansion bids requested",
+    "plannedYear": "Not provided",
+    "latitude": 29.97172,
+    "longitude": -81.48507,
+    "address": "3390 International Golf Parkway, St. Augustine, FL",
+    "details": "St. Johns County is seeking bids to expand treatment capacity at the existing water plant. This request covers treatment equipment and related improvements, separate from the office building permit.",
+    "schedule": "Bid 3177. Bids due January 20, 2027 at 2 p.m. Eastern. A work start date has not been verified.",
+    "sourceURL": "https://www.demandstar.com/app/limited/bids/561251/details",
+    "locationPrecision": "estimated",
+    "locationSourceKind": "public_facility",
+    "locationEstimateBasis": "Approximate treatment plant location based on the advertised address and visible tanks near the county address point. Specific equipment locations may vary.",
+    "locationReviewedAt": "2027-01-01T15:50:25+00:00",
+    "locationEvidenceURLs": [
+      "https://www.demandstar.com/app/limited/bids/561251/details",
+      "https://classifieds.gannettclassifieds.com/marketplace/sag/advert/-retail_1550015",
+      "https://www.sjcfl.us/active-bids/"
+    ],
+    "locationSourceRef": "St. Johns County Address Sites 1194459 and plant aerial imagery",
+    "buyerCategories": [
+      "utilities"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false,
+    "opportunityClosesAt": "2027-01-20T19:00:00Z"
+  },
+  {
+    "projectId": "FL-12019:procurement:itb-26-27-a02",
+    "countyID": "FL-12019",
+    "title": "Miller Street Water Reclamation Facility Upgrades",
+    "type": "Wastewater Utility Improvements",
+    "status": "Pre-Planning · Upgrade bids requested",
+    "plannedYear": "Not provided",
+    "latitude": 30.178326,
+    "longitude": -81.713387,
+    "address": "1601 Bartlett Avenue, Orange Park, FL 32073",
+    "details": "Clay County Utility Authority is seeking a contractor for treatment, electrical and control system upgrades at the existing wastewater facility. No physical work start has been confirmed.",
+    "schedule": "ITB 2026/2027-A02. Bids due January 22, 2027 at 2 p.m. Eastern.",
+    "sourceURL": "https://procurement.opengov.com/portal/clayutility/projects/328673",
+    "locationPrecision": "estimated",
+    "locationSourceKind": "public_facility",
+    "locationEstimateBasis": "Facility address matched to the treatment grounds on aerial imagery. The project may affect several parts of the site.",
+    "locationReviewedAt": "2027-01-01T15:50:25+00:00",
+    "locationEvidenceURLs": [
+      "https://procurement.opengov.com/portal/clayutility/projects/328673",
+      "https://www.highergov.com/sl/contract-opportunity/fl-miller-street-water-reclamation-facility-77690025/",
+      "https://sledatlas.com/bid/fl-clay-county-utility-authority-330190-miller-street-water-reclamation-facility-wrf-upgrades"
+    ],
+    "locationSourceRef": "CCUA Miller Street WRF project manual",
+    "buyerCategories": [
+      "utilities"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false,
+    "opportunityClosesAt": "2027-01-22T19:00:00Z"
+  },
+  {
+    "projectId": "FL-12031:procurement:rfp-11-27-part-ii",
+    "countyID": "FL-12031",
+    "title": "New Baldwin Middle and High School — Design-Build Selection",
+    "type": "Public School",
+    "status": "Pre-Planning · Part II proposals requested",
+    "plannedYear": "Not provided",
+    "latitude": 30.3064,
+    "longitude": -81.9854,
+    "address": "Near US 90 and US 301, Baldwin, FL",
+    "details": "Duval County Public Schools is seeking design-build proposals for a new school serving about 1,930 students. The preliminary site adjoins the Mamie Agnes Jones Elementary campus. Final building placement is unconfirmed.",
+    "schedule": "Part II, RFP 11-27. Responses due January 15, 2027 at 2 p.m. Eastern. This is a procurement deadline. Physical work has not been verified.",
+    "sourceURL": "https://www.demandstar.com/app/limited/bids/561615/details",
+    "locationPrecision": "estimated",
+    "locationSourceKind": "public_facility",
+    "locationEstimateBasis": "Estimated preliminary site on undeveloped school land west of the elementary campus near US 90 and US 301. The marker does not establish a final footprint.",
+    "locationReviewedAt": "2027-01-01T15:50:25+00:00",
+    "locationEvidenceURLs": [
+      "https://www.demandstar.com/app/limited/bids/561615/details",
+      "https://maps.coj.net/DuvalProperty/",
+      "https://bidscopeai.com/opportunities/92121a98-702e-4721-adb1-80d54ad0260f"
+    ],
+    "locationSourceRef": "Duval County school land RE 000052 0070",
+    "buyerCategories": [
+      "community"
+    ],
+    "publicationAllowed": true,
+    "reviewOnly": false,
+    "opportunityClosesAt": "2027-01-15T19:00:00Z"
   }
 ]

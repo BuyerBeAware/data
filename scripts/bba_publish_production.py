@@ -108,6 +108,15 @@ def apply_confirmed_tenants(projects, confirmations):
     return updated
 
 
+def opportunity_ended(row, now):
+    # Only opportunity-only pins expire at bid close. Retain independent projects.
+    deadline = row.get("opportunityClosesAt")
+    if not deadline:
+        return False
+    end = dt.datetime.fromisoformat(deadline.replace("Z", "+00:00"))
+    return end <= now
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--production", type=Path, default=Path("projects.json"))
@@ -126,6 +135,8 @@ def main():
         raise ValueError("Duplicate IDs in production")
     retired = {row["projectId"] for row in feed.get("displayExclusions", [])}
     retired.update(row["projectId"] for row in exclusions())
+    now = dt.datetime.now(dt.timezone.utc)
+    retired.update(r["projectId"] for r in current if opportunity_ended(r, now))
     # Remove only sourced retirements and explicit dispositions, never a missing snapshot.
     retained = [p for p in current if p["projectId"] not in retired and not any(
         disposition(p.get(field)) for field in ("status", "constructionStatus", "applicationDisposition", "applicationStatus"))]
@@ -137,13 +148,15 @@ def main():
     checked_at = dt.datetime.now(dt.timezone.utc).isoformat()
     additions, held = [], []
     for raw in rows:
-        if raw["projectId"] in existing or raw["projectId"] in retired:
+        if raw["projectId"] in existing or raw["projectId"] in retired or opportunity_ended(raw, now):
             continue
         row = raw if raw.get("locationPrecision") else point_evidence(raw, features, checked_at)
         if not ready(row):
             held.append(raw["projectId"])
             continue
         public = {key: value for key, value in row.items() if key in PUBLIC_FIELDS}
+        if raw.get("opportunityClosesAt"):
+            public["opportunityClosesAt"] = raw["opportunityClosesAt"]
         public.update(reviewOnly=False, publicationAllowed=True)
         additions.append(public)
     published = retained + additions

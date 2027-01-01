@@ -2,12 +2,17 @@
 import re
 from bba_display_policy import disposition
 
+EARLY_TOPICS = (
+    '("accepting bids" OR RFP OR "request for proposals") (lease OR concession OR operator)',
+    '("pre-bid" OR "invitation to bid" OR RFQ OR "pre-proposal") (renovation OR construction OR design OR improvements)',
+)
 TOPICS = (
+    *EARLY_TOPICS,
     'planning zoning board agenda minutes cases land use rezoning site plan',
     'variance special exception overlay tree removal dock setback parking public hearing',
     'subdivision plat development review proposed land use application decision withdrawn',
 )
-CHECKS = ['latest agenda and minutes', 'decision and later filings', 'exact site and jurisdiction',
+CHECKS = ['verify current solicitation, amendments and closing time, site versus meeting venue, and any later award', 'latest agenda and minutes', 'decision and later filings', 'exact site and jurisdiction',
           'live ID, alias, parcel and nearby duplicates', 'category and timing filters',
           'exclude inactive cases and personal information', 'separate permits from physical work']
 
@@ -16,11 +21,13 @@ def categories(text):
         'plans': r'rezon|land use|zoning map|planned unit development',
         'roads': r'road widening|turn lane|intersection|traffic signal|crosswalk|sidewalk',
         'homes': r'apartment|subdivision|townho|residential|single.family|dwelling',
-        'businesses': r'commercial|retail|warehouse|restaurant|office|tavern|hotel|bakery|self.storage|event venue',
-        'community': r'school|museum|park\b|library|hospital|community center|amphitheat',
-        'utilities': r'stormwater|sewer|drainage|water treatment|utility|substation',
-        'property': r'setback|dock|tree|canopy|pool|accessory|fence|variance|retaining wall',
+        'businesses': r'concession|bait (?:shop|shack)|commercial|retail|warehouse|restaurant|office|tavern|hotel|bakery|self.storage|event venue',
+        'community': r'boat ramp|athletic complex|government complex|school|museum|\bpark\b|library|hospital|community center|amphitheat',
+        'utilities': r'stormwater|sewer|drainage|water reclamation|water treatment|utility|substation',
+        'property': r'setback|dock|\btrees?\b|canopy|pool|accessory|fence|variance|retaining wall',
     }
+    if re.search(r"veteran.s services.*office renovation", text, re.I):
+        return ["community", "construction"]
     return [k for k,v in rules.items() if re.search(v, text, re.I)] or ['other']
 
 def review(rows, production, authority):
