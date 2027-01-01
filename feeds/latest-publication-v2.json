@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-31T18:03:27.401970+00:00",
+  "generatedAt": "2027-01-01T18:26:54.023117+00:00",
   "count": 1386,
-  "revision": "5e116c8a714d1d1fd75c4539f1d1a35a2ae9020e0099c374b92c5111cd07244c",
+  "revision": "0c5b45893962d1b9daa4be1facd8b942cafc565730880f8a82e467934c7d0186",
   "changes": {
     "added": 0,
-    "updated": 65,
+    "updated": 45,
     "retained": 1386,
     "withheld": [],
     "retirements": []
@@ -22,7 +22,7 @@
     "retirements": []
   },
   "clay": {
-    "accepted": 66,
+    "accepted": 46,
     "withheld": [],
     "scope": "Current/prior two ordinance years plus public bonded road project alignments; not full permit/pending case coverage",
     "documentRechecks": [
